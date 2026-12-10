@@ -1,0 +1,213 @@
+[
+  {
+    "id": "stop-01-trier",
+    "order": 1,
+    "place_id": "place-trier",
+    "era_id": "era-rhineland",
+    "year_start": 1818,
+    "year_end": 1835,
+    "period_label": "1818–1835",
+    "title_zh": "① 特里尔 · 莱茵兰启蒙摇篮",
+    "narrative": "诞生于拿破仑法典余韵犹存的莱茵古城特里尔。在父亲海因里希的启蒙法理熏陶与威斯特华伦的文学与圣西门启蒙下，17岁立志「为人类福利而劳动」。",
+    "key_event_ids": ["event-1818-birth-trier", "event-1835-gymnasium-essay"],
+    "key_work_ids": []
+  },
+  {
+    "id": "stop-02-bonn",
+    "order": 2,
+    "place_id": "place-bonn",
+    "era_id": "era-rhineland",
+    "year_start": 1835,
+    "year_end": 1836,
+    "period_label": "1835–1836",
+    "title_zh": "② 波恩 · 大学初年与秘密订婚",
+    "narrative": "入读波恩大学法学系，沉醉古典诗学与莱茵学生活动；1836年夏返乡与燕妮·冯·威斯特华伦冲破贵族门第秘密订婚。",
+    "key_event_ids": ["event-1835-bonn-university"],
+    "key_work_ids": []
+  },
+  {
+    "id": "stop-03-berlin",
+    "order": 3,
+    "place_id": "place-berlin",
+    "era_id": "era-rhineland",
+    "year_start": 1836,
+    "year_end": 1841,
+    "period_label": "1836–1841",
+    "title_zh": "③ 柏林 · 博士俱乐部与黑格尔洗礼",
+    "narrative": "转入柏林大学师从甘斯，加入青年黑格尔派「博士俱乐部」，从浪漫理想主义跃向辩证法，写就探讨原子偏斜与自由意志的博士论文（1841年由耶拿大学授学位）。",
+    "key_event_ids": ["event-1836-berlin-young-hegelians", "event-1841-jena-phd"],
+    "key_work_ids": ["work-doctoral-dissertation"]
+  },
+  {
+    "id": "stop-04-cologne-1",
+    "order": 4,
+    "place_id": "place-cologne",
+    "era_id": "era-rhineland",
+    "year_start": 1842,
+    "year_end": 1843,
+    "period_label": "1842–1843",
+    "title_zh": "④ 科隆 · 《莱茵报》直面物质利益",
+    "narrative": "大学教职受阻后执掌科隆《莱茵报》，借林木盗窃法与摩泽尔农民贫困报道首次撞见「物质利益」铁壁，黑格尔「理性国家」神话开始崩裂。",
+    "key_event_ids": ["event-1842-rheinische-zeitung"],
+    "key_work_ids": ["work-wood-theft"]
+  },
+  {
+    "id": "stop-05-kreuznach",
+    "order": 5,
+    "place_id": "place-bad-kreuznach",
+    "era_id": "era-rhineland",
+    "year_start": 1843,
+    "year_end": 1843,
+    "period_label": "1843.06–10",
+    "title_zh": "⑤ 巴特克罗伊茨纳赫 · 大婚与法哲学批判",
+    "narrative": "1843年6月与燕妮完婚，闭门数月精读欧洲革命史并写下《黑格尔法哲学批判》，确立「市民社会决定国家」的根本颠倒。",
+    "key_event_ids": ["event-1843-marriage-kreuznach"],
+    "key_work_ids": ["work-critique-hegel-right"]
+  },
+  {
+    "id": "stop-06-paris",
+    "order": 6,
+    "place_id": "place-paris",
+    "era_id": "era-paris-brussels",
+    "year_start": 1843,
+    "year_end": 1845,
+    "period_label": "1843.10–1845.02",
+    "title_zh": "⑥ 巴黎 · 会晤恩格斯与《1844手稿》",
+    "narrative": "在巴黎办《德法年鉴》、研读斯密与李嘉图、写就异化劳动名篇《1844年手稿》；1844年8月在摄政咖啡馆会晤恩格斯十日，开启39年传奇并肩。",
+    "key_event_ids": [
+      "event-1843-move-paris",
+      "event-1844-paris-manuscripts",
+      "event-1844-meet-engels"
+    ],
+    "key_work_ids": [
+      "work-jewish-question",
+      "work-hegel-right-intro",
+      "work-1844-manuscripts",
+      "work-holy-family"
+    ]
+  },
+  {
+    "id": "stop-07-brussels",
+    "order": 7,
+    "place_id": "place-brussels",
+    "era_id": "era-paris-brussels",
+    "year_start": 1845,
+    "year_end": 1848,
+    "period_label": "1845.02–1848.03",
+    "title_zh": "⑦ 布鲁塞尔 · 历史唯物主义与《共产党宣言》",
+    "narrative": "遭法国驱逐后成为无国籍政治流亡者；三年间在布鲁塞尔密集写就《费尔巴哈提纲》《德意志意识形态》《哲学的贫困》与《共产党宣言》，完成理论大厦奠基。",
+    "key_event_ids": [
+      "event-1845-expelled-to-brussels",
+      "event-1846-german-ideology",
+      "event-1847-poverty-philosophy",
+      "event-1848-communist-manifesto"
+    ],
+    "key_work_ids": [
+      "work-theses-feuerbach",
+      "work-german-ideology",
+      "work-poverty-philosophy",
+      "work-communist-manifesto"
+    ]
+  },
+  {
+    "id": "stop-08-manchester",
+    "order": 8,
+    "place_id": "place-manchester",
+    "era_id": "era-paris-brussels",
+    "year_start": 1845,
+    "year_end": 1845,
+    "period_label": "1845.07–08",
+    "title_zh": "⑧ 曼彻斯特 · 工业心脏与切塔姆图书馆",
+    "narrative": "随恩格斯深入19世纪世界棉纺之都曼彻斯特考察六周，两人在切塔姆图书馆靠窗壁龛日夜共读古典政治经济学原典。",
+    "key_event_ids": ["event-1845-manchester-study"],
+    "key_work_ids": []
+  },
+  {
+    "id": "stop-09-cologne-2",
+    "order": 9,
+    "place_id": "place-cologne",
+    "era_id": "era-revolution-soho",
+    "year_start": 1848,
+    "year_end": 1849,
+    "period_label": "1848.04–1849.05",
+    "title_zh": "⑨ 重返科隆 · 《新莱茵报》红字终刊",
+    "narrative": "1848年欧洲革命爆发后重返科隆创办《新莱茵报》共301期，连载《雇佣劳动与资本》；革命退潮后于1849年5月19日以全红油墨绝响终刊，再度遭驱逐。",
+    "key_event_ids": ["event-1848-neue-rheinische-zeitung"],
+    "key_work_ids": ["work-wage-labour-capital"]
+  },
+  {
+    "id": "stop-10-london-soho",
+    "order": 10,
+    "place_id": "place-london",
+    "era_id": "era-revolution-soho",
+    "year_start": 1849,
+    "year_end": 1867,
+    "period_label": "1849–1867",
+    "title_zh": "⑩ 伦敦 · 索霍赤贫、大英博物馆与《资本论》",
+    "narrative": "永久流亡伦敦。在索霍区迪恩街极度赤贫与丧子之痛中，凭大英博物馆数十年苦研与《纽约每日论坛报》通讯，写就《雾月十八日》《大纲》《1859序言》，并在汉堡出版《资本论》第一卷。",
+    "key_event_ids": [
+      "event-1849-london-exile",
+      "event-1850-soho-poverty-museum",
+      "event-1851-nyt-correspondent",
+      "event-1852-18th-brumaire",
+      "event-1857-grundrisse-crisis",
+      "event-1859-preface-published",
+      "event-1864-first-international",
+      "event-1867-capital-v1-published"
+    ],
+    "key_work_ids": [
+      "work-class-struggles-france",
+      "work-18th-brumaire",
+      "work-grundrisse",
+      "work-1859-preface",
+      "work-iwa-address",
+      "work-value-price-profit",
+      "work-capital-v1"
+    ]
+  },
+  {
+    "id": "stop-11-hague",
+    "order": 11,
+    "place_id": "place-the-hague",
+    "era_id": "era-capital-late",
+    "year_start": 1872,
+    "year_end": 1872,
+    "period_label": "1872.09",
+    "title_zh": "⑪ 海牙 · 第一国际与巴枯宁决裂",
+    "narrative": "巴黎公社后亲赴海牙出席第一国际第五次代表大会，围绕国家与独立工人政党路线同巴枯宁派决裂；随后写就《哥达纲领批判》与晚年《人类学笔记》。",
+    "key_event_ids": [
+      "event-1871-paris-commune",
+      "event-1872-hague-congress",
+      "event-1874-karlsbad-cure",
+      "event-1875-gotha-critique",
+      "event-1881-zasulich-ethnology"
+    ],
+    "key_work_ids": ["work-civil-war-france", "work-gotha-programme", "work-zasulich-ethnological"]
+  },
+  {
+    "id": "stop-12-algiers",
+    "order": 12,
+    "place_id": "place-algiers",
+    "era_id": "era-capital-late",
+    "year_start": 1882,
+    "year_end": 1882,
+    "period_label": "1882.02–05",
+    "title_zh": "⑫ 阿尔及尔 · 一生唯一踏出欧洲大陆",
+    "narrative": "燕妮辞世后重病南下北非阿尔及尔避寒疗养两个半月，在殖民地风土与阿拉伯人的平等风度中留下晚年最后一批炽热书信。",
+    "key_event_ids": ["event-1882-algiers-journey"],
+    "key_work_ids": []
+  },
+  {
+    "id": "stop-13-highgate",
+    "order": 13,
+    "place_id": "place-highgate",
+    "era_id": "era-capital-late",
+    "year_start": 1883,
+    "year_end": 1884,
+    "period_label": "1883.03",
+    "title_zh": "⑬ 海格特公墓 · 思想永续与百年回响",
+    "narrative": "1883年3月14日在梅特兰公园路41号辞世，安葬于北伦敦海格特公墓。恩格斯致传世悼词并整理出版《资本论》第二、三卷，其思想开启跨越三个世纪的全球回响。",
+    "key_event_ids": ["event-1883-death-highgate"],
+    "key_work_ids": ["work-capital-v3"]
+  }
+]

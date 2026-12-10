@@ -1,0 +1,308 @@
+[
+  {
+    "id": "letter-1837-father",
+    "type": "letter",
+    "name_zh": "致父亲海因里希·马克思（论柏林转向黑格尔哲学）",
+    "name_orig": "Brief an den Vater (10.–11. November 1837)",
+    "aliases": ["1837致父亲信", "致父亲", "Letter to His Father", "柏林思想危机"],
+    "date_label": "1837-11-10",
+    "year": 1837,
+    "sender_id": "person-marx",
+    "recipient_name_zh": "海因里希·马克思",
+    "recipient_name_orig": "Heinrich Marx",
+    "recipient_id": "person-heinrich-marx",
+    "place_id": "place-berlin",
+    "era_id": "era-rhineland",
+    "mega_ref": "MEGA² III/1, S. 9–18",
+    "historical_context": "19岁的马克思转入柏林大学法学系一年后，经历剧烈的精神危机与失眠病痛。他先沉迷浪漫主义抒情诗与康德—费希特式的「实然与应然」二元对立，起草了长达三百页的法哲学体系却彻底推翻，最终在柏林郊外施特拉劳村休养期间通读黑格尔全集，向病重的父亲长信剖析自己的思想蜕变。",
+    "theoretical_significance": "这是青年马克思现存最重要的思想自白书。它记录了马克思告别康德—费希特抽象理想主义、转向在现实世界内部寻找理性根据的决定性时刻，并首次提出「在现实本身中寻找理念」的哲学方法论自觉。",
+    "primary_quote": {
+      "zh": "如果说过去众神曾居住在大地之上，那么现在他们已成为大地的中心了。……我抛弃了那种把「现有的东西」和「应有的东西」对立起来的唯心主义，转而力求在现实本身中去寻找理念。",
+      "orig": "Wenn die Götter früher über der Erde gewohnt hatten, so waren sie jetzt das Zentrum derselben geworden. … Vom Idealismus … geriet ich dazu, im Wirklichen selbst die Idee zu suchen.",
+      "orig_lang": "de",
+      "source_ref": "MEGA² III/1, S. 15 / 《马克思恩格斯全集》中文第2版第47卷",
+      "citation_url": "https://www.marxists.org/archive/marx/works/1837-pre/letters/37_11_10.htm"
+    },
+    "related_work_ids": ["work-doctoral-dissertation"],
+    "concept_ids": ["concept-praxis"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1837-pre/letters/37_11_10.htm",
+      "https://www.fes.de/museum-karl-marx-haus"
+    ]
+  },
+  {
+    "id": "letter-1843-ruge",
+    "type": "letter",
+    "name_zh": "致阿诺德·卢格（论「对现存一切进行无情的批判」）",
+    "name_orig": "Brief an Arnold Ruge (September 1843)",
+    "aliases": ["1843致卢格信", "致阿诺德·卢格", "无情的批判", "Letter to Ruge"],
+    "date_label": "1843-09",
+    "year": 1843,
+    "sender_id": "person-marx",
+    "recipient_name_zh": "阿诺德·卢格",
+    "recipient_name_orig": "Arnold Ruge",
+    "recipient_id": "person-ruge",
+    "place_id": "place-bad-kreuznach",
+    "era_id": "era-rhineland",
+    "mega_ref": "MEGA² I/2, S. 486–489",
+    "historical_context": "《莱茵报》被普鲁士当局查封后，马克思在巴特克罗伊茨纳赫与阿诺德·卢格筹备移师巴黎创办《德法年鉴》。针对当时流亡激进派热衷于构造各种封闭的空想社会主义蓝图，马克思以此信确立新刊物的批判纲领，并于1844年2月公开刊于《德法年鉴》卷首。",
+    "theoretical_significance": "确立了贯穿马克思一生的「内在批判（immanent critique）」方法论：绝不以教条主义旗帜向世界高喊「真理在这里，跪下吧」，而是通过解剖旧世界自身的内在矛盾去发现新世界，使世界意识到自身早已怀有的解放梦想。",
+    "primary_quote": {
+      "zh": "如果我们没有任务去构想未来并使它一劳永逸地固定下来，那么我们现在所要做的事情就更加明确了：我指的就是要对现存的一切进行无情的批判，所谓无情，意义有二：这种批判不怕自己所作的结论，临到触犯当权者时也不退缩。",
+      "orig": "Ist die Konstruktion der Zukunft und das Fertigwerden für alle Zeiten nicht unsere Sache, so ist desto gewisser, was wir gegenwärtig zu vollbringen haben, ich meine die rücksichtslose Kritik alles Bestehenden, rücksichtslos sowohl in dem Sinne, daß die Kritik sich nicht vor ihren Resultaten fürchtet und ebensowenig vor dem Konflikte mit den vorhandenen Mächten.",
+      "orig_lang": "de",
+      "source_ref": "MEGA² I/2, S. 487 / 《马克思恩格斯全集》中文第1版第1卷第416页",
+      "citation_url": "https://www.marxists.org/archive/marx/works/1843/letters/43_09.htm"
+    },
+    "related_work_ids": ["work-critique-hegel-right", "work-hegel-right-intro"],
+    "concept_ids": ["concept-praxis", "concept-ideology", "concept-communism"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1843/letters/43_09.htm",
+      "https://www.marxists.org/chinese/marx-engels/01/index.htm"
+    ]
+  },
+  {
+    "id": "letter-1846-annenkov",
+    "type": "letter",
+    "name_zh": "致帕·瓦·安年科夫（评蒲鲁东与历史唯物主义精要）",
+    "name_orig": "Lettre à Pavel Vassilievitch Annenkov (28 décembre 1846)",
+    "aliases": ["1846致安年科夫信", "致安年科夫", "Letter to Annenkov", "社会是什么"],
+    "date_label": "1846-12-28",
+    "year": 1846,
+    "sender_id": "person-marx",
+    "recipient_name_zh": "帕维尔·安年科夫",
+    "recipient_name_orig": "Pavel Vasilyevich Annenkov",
+    "place_id": "place-brussels",
+    "era_id": "era-paris-brussels",
+    "mega_ref": "MEGA² III/2, S. 70–80",
+    "historical_context": "流亡布鲁塞尔的马克思刚刚读完蒲鲁东的新著《贫困的哲学》（1846年10月出版），应俄国自由派作家安年科夫来信询问，彻夜用法文写下这封长达十余页的精辟评述——它成为数月后发表的名著《哲学的贫困》的直接理论雏形。",
+    "theoretical_significance": "首次以极其明晰的语言正面阐明生产力、交往形式与社会制度的历史辩证法：人们不能自由选择自己的生产力，因为生产力是前一代人创造的既得历史力量；经济范畴不过是特定社会生产关系的暂时历史抽象，绝非蒲鲁东幻想的永恒理性。",
+    "primary_quote": {
+      "zh": "社会——不管其形式如何——究竟是什么呢？是人们交互活动的产物。人们能否自由选择某一社会形式呢？决不能。在人们的生产力发展的一定状况下，就会有一定的交换和消费形式。",
+      "orig": "Qu'est-ce que la société, quelle que soit sa forme ? Le produit de l'action réciproque des hommes. Les hommes sont-ils libres de choisir telle ou telle forme sociale ? Pas du tout. Posez un certain état de développement des facultés productives des hommes et vous aurez une telle forme de commerce et de consommation.",
+      "orig_lang": "fr",
+      "source_ref": "MEGA² III/2, S. 71 / 《马克思恩格斯文集》第10卷第42–43页",
+      "citation_url": "https://www.marxists.org/archive/marx/works/1846/letters/46_12_28.htm"
+    },
+    "related_work_ids": ["work-poverty-philosophy", "work-german-ideology"],
+    "concept_ids": ["concept-historical-materialism", "concept-base-superstructure"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1846/letters/46_12_28.htm",
+      "https://www.marxists.org/archive/marx/works/1847/poverty-philosophy/index.htm"
+    ]
+  },
+  {
+    "id": "letter-1852-weydemeyer",
+    "type": "letter",
+    "name_zh": "致约瑟夫·魏德迈（论阶级斗争学说的真正独创性）",
+    "name_orig": "Brief an Joseph Weydemeyer (5. März 1852)",
+    "aliases": ["1852致魏德迈信", "致魏德迈", "Letter to Weydemeyer", "新证明三条"],
+    "date_label": "1852-03-05",
+    "year": 1852,
+    "sender_id": "person-marx",
+    "recipient_name_zh": "约瑟夫·魏德迈",
+    "recipient_name_orig": "Joseph Weydemeyer",
+    "place_id": "place-london",
+    "era_id": "era-revolution-soho",
+    "mega_ref": "MEGA² III/5, S. 74–77",
+    "historical_context": "1852年春，流亡伦敦索霍区的马克思正把《雾月十八日》手稿寄给流亡美国的战友魏德迈出版。针对流亡圈中把「发现阶级斗争」归于马克思或指责其煽动阶级仇恨的议论，马克思以高度学术严谨性划清自己与资产阶级史学家及经济学家的理论边界。",
+    "theoretical_significance": "这是马克思主义阶级理论最具权威性的自我界定：马克思坦承现代阶级与阶级斗争的发现权属于基佐、梯叶里等资产阶级史学家与李嘉图等经济学家，而他本人的三项真正贡献在于揭示阶级的历史暂时性、过渡期政治形态以及通向无阶级社会的必然趋势。",
+    "primary_quote": {
+      "zh": "无论是发现现代社会中有阶级存在或发现各阶级间的斗争，都不是我的功劳。……我所加上的新内容就是证明了下列几点：(1) 阶级的存在仅仅同生产发展的一定历史阶段相联系；(2) 阶级斗争必然导致无产阶级专政；(3) 这个专政不过是达到消灭一切阶级和进入无阶级社会的过渡。",
+      "orig": "Was mich nun betrifft, so gebührt mir nicht das Verdienst, weder die Existenz der Klassen in der modernen Gesellschaft noch ihren Kampf unter sich entdeckt zu haben. … Was ich neu tat, war 1. nachzuweisen, daß die Existenz der Klassen bloß an bestimmte historische Entwicklungsphasen der Produktion gebunden ist; 2. daß der Klassenkampf notwendig zur Diktatur des Proletariats führt; 3. daß diese Diktatur selbst nur den Übergang zur Aufhebung aller Klassen und zu einer klassenlosen Gesellschaft bildet.",
+      "orig_lang": "de",
+      "source_ref": "MEGA² III/5, S. 76 / 《马克思恩格斯文集》第10卷第106页",
+      "citation_url": "https://www.marxists.org/archive/marx/works/1852/letters/52_03_05.htm"
+    },
+    "related_work_ids": ["work-18th-brumaire", "work-communist-manifesto"],
+    "concept_ids": ["concept-class-struggle", "concept-state-revolution", "concept-communism"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1852/letters/52_03_05.htm",
+      "https://www.marxists.org/archive/marx/works/1852/letters/52_03_05-ab.htm"
+    ]
+  },
+  {
+    "id": "letter-1858-engels-hegel",
+    "type": "letter",
+    "name_zh": "致弗里德里希·恩格斯（重读黑格尔《逻辑学》与《大纲》方法论）",
+    "name_orig": "Brief an Friedrich Engels (ca. 16. Januar 1858)",
+    "aliases": ["1858致恩格斯信", "黑格尔逻辑学信", "Letter to Engels 1858", "两个印张辩证法"],
+    "date_label": "1858-01-16",
+    "year": 1858,
+    "sender_id": "person-marx",
+    "recipient_name_zh": "弗里德里希·恩格斯",
+    "recipient_name_orig": "Friedrich Engels",
+    "recipient_id": "person-engels",
+    "place_id": "place-london",
+    "era_id": "era-revolution-soho",
+    "mega_ref": "MEGA² III/8, S. 253–254",
+    "historical_context": "1857年底世界经济危机爆发，马克思在伦敦通宵达旦撰写《1857–1858年经济学手稿》（《大纲》）。恰在此时，诗人弗莱里格拉特偶然淘到几卷原属巴枯宁旧藏的黑格尔著作赠予马克思，令正在苦思利润理论与范畴推演逻辑的马克思豁然开朗。",
+    "theoretical_significance": "直接证伪了「成熟马克思彻底抛弃黑格尔哲学」的机械断裂论。马克思明确承认黑格尔《逻辑学》对《大纲》与《资本论》从抽象上升到具体的方法论起到了巨大助益，并立愿用两三个印张向普通读者阐明黑格尔所发现却又神秘化了的辩证法合理内核。",
+    "primary_quote": {
+      "zh": "在研究方法上，我完全偶然地把黑格尔的《逻辑学》又浏览了一遍，这帮了我很大的忙（弗莱里格拉特发现了几卷原本属于巴枯宁的黑格尔著作并送给了我）。如果以后再有功夫做这类工作的话，我很愿意用两三个印张把黑格尔所发现、但同时又加以神秘化的方法中所存在的合理的东西阐述一番，使一般人都能够理解。",
+      "orig": "In der Methode des Bearbeitens hat es mir großen Dienst geleistet, daß ich by mere accident Hegels ‚Logik‘ wieder durchgeblättert hatte (Freiligrath fand einige ursprünglich Bakunin gehörige Bände Hegels und schickte sie mir als Präsent). Wenn je wieder Zeit für solche Arbeiten kommt, hätte ich große Lust, in 2 oder 3 Druckbogen das Rationelle an der Methode, die Hegel entdeckt, aber zugleich mystifiziert hat, dem gemeinen Menschenverstand zugänglich zu machen.",
+      "orig_lang": "de",
+      "source_ref": "MEGA² III/8, S. 253 / 《马克思恩格斯文集》第10卷第153页",
+      "citation_url": "https://www.marxists.org/archive/marx/works/1858/letters/58_01_16.htm"
+    },
+    "related_work_ids": ["work-grundrisse", "work-capital-v1"],
+    "concept_ids": ["concept-surplus-value", "concept-commodity-dual-labor"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1858/letters/58_01_16.htm",
+      "https://www.marxists.org/archive/marx/works/1857/grundrisse/index.htm"
+    ]
+  },
+  {
+    "id": "letter-1867-engels-capital",
+    "type": "letter",
+    "name_zh": "致弗里德里希·恩格斯（凌晨两点《资本论》第一卷终校告成）",
+    "name_orig": "Brief an Friedrich Engels (16. August 1867, 2 Uhr nachts)",
+    "aliases": ["1867致恩格斯信", "资本论校样完毕", "凌晨两点信", "Letter to Engels 1867"],
+    "date_label": "1867-08-16",
+    "year": 1867,
+    "sender_id": "person-marx",
+    "recipient_name_zh": "弗里德里希·恩格斯",
+    "recipient_name_orig": "Friedrich Engels",
+    "recipient_id": "person-engels",
+    "place_id": "place-london",
+    "era_id": "era-capital-late",
+    "mega_ref": "MEGA² III/15",
+    "historical_context": "历经近二十年的大英博物馆苦研、贫病交迫与债主逼门，1867年8月16日凌晨两点，马克思在伦敦书房刚刚校阅完毕《资本论》第一卷第49张、即最后一个印张的清样。在极度疲惫与激动之中，他立刻提笔向远在曼彻斯特二十年如一日资助自己的恩格斯报喜。",
+    "theoretical_significance": "思想史上最动人的友谊丰碑之一，揭示了《资本论》这部批判巨著背后鲜活的人性支撑——没有恩格斯甘愿留在曼彻斯特商行忍受「该死的商业」并持续提供物质与思想支持，《资本论》根本不可能问世。",
+    "primary_quote": {
+      "zh": "亲爱的弗雷德：刚刚校完这一卷的最后一个印张（第49印张）。……总算这一卷完成了。这完全归功于你！没有你为我作的牺牲，我是决不可能完成这三卷书的巨大工作的。我满怀感激的心情拥抱你！",
+      "orig": "Dear Fred, Eben den letzten Bogen (49.) des Buchs fertig korrigiert. … Also dieser Band ist fertig. Bloß Dir verdanke ich es, daß dies möglich war! Ohne Deine Aufopferung für mich konnte ich unmöglich die ungeheuren Arbeiten zu den 3 Bänden machen. I embrace you, full of thanks!",
+      "orig_lang": "de",
+      "source_ref": "MEW Bd. 31, S. 326 / 《马克思恩格斯文集》第10卷第265页",
+      "citation_url": "https://www.marxists.org/archive/marx/works/1867/letters/67_08_16.htm"
+    },
+    "related_work_ids": ["work-capital-v1"],
+    "concept_ids": ["concept-surplus-value", "concept-commodity-fetishism"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1867/letters/67_08_16.htm",
+      "https://www.marxists.org/archive/marx/works/1867-c1/index.htm"
+    ]
+  },
+  {
+    "id": "letter-1871-kugelmann",
+    "type": "letter",
+    "name_zh": "致路德维希·库格曼（赞颂巴黎公社「冲天」壮举与打碎国家机器）",
+    "name_orig": "Brief an Ludwig Kugelmann (12. April 1871)",
+    "aliases": ["1871致库格曼信", "致库格曼", "冲天壮举", "Letter to Kugelmann"],
+    "date_label": "1871-04-12",
+    "year": 1871,
+    "sender_id": "person-marx",
+    "recipient_name_zh": "路德维希·库格曼",
+    "recipient_name_orig": "Ludwig Kugelmann",
+    "place_id": "place-london",
+    "era_id": "era-capital-late",
+    "mega_ref": "MEW Bd. 33, S. 205–206",
+    "historical_context": "1871年3月18日巴黎公社爆发后，德国汉诺威妇科医生、马克思的挚友库格曼来信怀疑起义过于草率、注定失败。虽然马克思此前也曾警告起义时机尚未成熟，但面对巴黎工人已经挺身迎战梯也尔反动军队的历史事实，他立即回信盛赞其开创性历史主动性。",
+    "theoretical_significance": "本信是马克思国家学说发生决定性转折的原始证言：他明确回溯《雾月十八日》最后一章，宣称欧洲大陆人民革命的先决条件不再是将官僚军事机器从一派手中转交另一派，而是彻底「打碎（zerbrechen）」它——这一论断直接塑造了《法兰西内战》及后世列宁《国家与革命》。",
+    "primary_quote": {
+      "zh": "如果你看一下我的《雾月十八日》的最后一章，你就会看到，我认为法国革命的下一次尝试再不应该像以前那样把官僚军事机器从一些人的手里转到另一些人的手里，而应该把它打碎，这正是大陆上任何一次真正的人民革命的先决条件。我们英勇的巴黎同志们所进行的尝试，正是这样。这些巴黎人，具有何等的灵活性，何等的历史主动性，何等的自我牺牲精神！……历史上还没有过这种英勇奋斗的范例！",
+      "orig": "Wenn Du das letzte Kapitel meines ‚Achtzehnten Brumaire‘ nachsiehst, wirst Du finden, daß ich als nächsten Versuch der französischen Revolution ausspreche, nicht mehr wie bisher die bürokratisch-militärische Maschinerie aus einer Hand in die andre zu übertragen, sondern sie zu zerbrechen, und dies ist die Vorbedingung jeder wirklichen Volksrevolution auf dem Kontinent. Dies ist auch der Versuch unsrer heroischen Pariser Parteigenossen. Welche Elastizität, welche historische Initiative, welche Aufopferungsfähigkeit in diesen Parisern!",
+      "orig_lang": "de",
+      "source_ref": "MEW Bd. 33, S. 205–206 / 《马克思恩格斯文集》第10卷第351–352页",
+      "citation_url": "https://www.marxists.org/archive/marx/works/1871/letters/71_04_12.htm"
+    },
+    "related_work_ids": ["work-civil-war-france", "work-18th-brumaire"],
+    "concept_ids": ["concept-state-revolution", "concept-class-struggle"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1871/letters/71_04_12.htm",
+      "https://www.marxists.org/archive/marx/works/1871/civil-war-france/index.htm"
+    ]
+  },
+  {
+    "id": "letter-1875-bracke",
+    "type": "letter",
+    "name_zh": "致威廉·白拉克（《哥达纲领批判》附信：一步实际运动胜过一打纲领）",
+    "name_orig": "Brief an Wilhelm Bracke (5. Mai 1875)",
+    "aliases": ["1875致白拉克信", "致威廉·白拉克", "一步实际运动", "Letter to Bracke"],
+    "date_label": "1875-05-05",
+    "year": 1875,
+    "sender_id": "person-marx",
+    "recipient_name_zh": "威廉·白拉克",
+    "recipient_name_orig": "Wilhelm Bracke",
+    "place_id": "place-london",
+    "era_id": "era-capital-late",
+    "mega_ref": "MEGA² I/25, S. 5–7",
+    "historical_context": "1875年春，德国社会民主工党（爱森纳赫派）急于同拉萨尔派合并而草拟了充满原则妥协的哥达纲领草案。马克思虽重病在身，仍赶写出逐条尖锐批判稿《对德国工人党纲领的几点意见》，并附此信请不伦瑞克出版家白拉克转交倍倍尔与李卜克内西等党内领导人。",
+    "theoretical_significance": "既展现马克思坚决拒绝以理论原则作政治交易的严正立场，又留下马克思主义政治实践观的传世格言——「一步实际运动比一打纲领更重要」，为后人辨析政治联合与原则底线提供了典范。",
+    "primary_quote": {
+      "zh": "一步实际运动比一打纲领更重要。因此，如果当时没有条件——而且时代情况也不允许——超越爱森纳赫纲领，那就应该只缔结反对共同敌人的行动协议。但是一旦制定原则性纲领（而不是把这留到由较长期的共同活动准备好了的时候），这就是在全世界面前树立起一些可供人们用来衡量党的运动水平的界碑。",
+      "orig": "Jeder Schritt wirklicher Bewegung ist wichtiger als ein Dutzend Programme. Konnte man also nicht — und die Zeitumstände ließen das nicht zu — über das Eisenacher Programm hinausgehn, so hätte man einfach eine Übereinkunft für Aktion gegen den gemeinsamen Feind abschließen sollen. Macht man aber Prinzipienprogramme …, so errichtet man vor aller Welt Marksteine, an denen sie die Höhe der Parteibewegung mißt.",
+      "orig_lang": "de",
+      "source_ref": "MEGA² I/25, S. 6 / 《马克思恩格斯文集》第3卷第426页",
+      "citation_url": "https://www.marxists.org/archive/marx/works/1875/letters/75_05_05.htm"
+    },
+    "related_work_ids": ["work-gotha-programme"],
+    "concept_ids": ["concept-communism", "concept-state-revolution"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1875/letters/75_05_05.htm",
+      "https://www.marxists.org/archive/marx/works/1875/gotha/foreword.htm"
+    ]
+  },
+  {
+    "id": "letter-1881-zasulich",
+    "type": "letter",
+    "name_zh": "致维拉·查苏利奇（复信与四份手稿：破除欧洲中心单线决定论）",
+    "name_orig": "Lettre à Véra Zassoulitch (8 mars 1881)",
+    "aliases": ["1881致查苏利奇信", "查苏利奇复信", "卡夫丁峡谷", "Letter to Zasulich"],
+    "date_label": "1881-03-08",
+    "year": 1881,
+    "sender_id": "person-marx",
+    "recipient_name_zh": "维拉·查苏利奇",
+    "recipient_name_orig": "Vera Zasulich",
+    "recipient_id": "person-zasulich",
+    "place_id": "place-london",
+    "era_id": "era-capital-late",
+    "mega_ref": "MEGA² I/25, S. 219–242",
+    "historical_context": "1881年2月16日，流亡日内瓦的俄国革命家查苏利奇致信马克思，迫切询问：俄国农村公社（община）究竟是否注定按《资本论》描述的西欧路径解体，还是有可能直接成为社会主义的起点？马克思为此反复起草四份长达万字的法文草稿，最终于3月8日寄出字斟句酌的简短定稿。",
+    "theoretical_significance": "20世纪20年代由梁赞诺夫在档案中发掘后震动国际学界。它铁证般宣告：马克思本人坚决反对把《资本论》原始积累分析推广为全人类千篇一律的「历史必然性」单线图式，指出非西方社会在特定世界历史条件下可以跨越资本主义「卡夫丁峡谷」，直接以农村公社作为社会再生的支点。",
+    "primary_quote": {
+      "zh": "我在《资本论》中所作的分析，既没有提供肯定俄国农村公社有生命力的论据，也没有提供否定它有生命力的论据。因为这一运动的「历史必然性」明确地限于西欧各国。……但我根据自己找到的原始材料所进行的专门研究使我深信：这种农村公社是俄国社会新生的支点。",
+      "orig": "Cette « fatalité historique » de ce mouvement est donc expressément restreinte aux pays de l'Europe occidentale. … L'étude spéciale que j'en ai faite, et dont j'ai cherché les matériaux dans les sources originales, m'a convaincu que cette commune est le point d'appui de la régénération sociale en Russie.",
+      "orig_lang": "fr",
+      "source_ref": "MEGA² I/25, S. 241–242 / 《马克思恩格斯文集》第3卷第570–571页",
+      "citation_url": "https://www.marxists.org/archive/marx/works/1881/zasulich/reply.htm"
+    },
+    "related_work_ids": ["work-zasulich-ethnological", "work-capital-v1"],
+    "concept_ids": ["concept-late-multilinear", "concept-historical-materialism"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1881/zasulich/reply.htm",
+      "https://www.marxists.org/archive/marx/works/1881/zasulich/draft-1.htm",
+      "https://www.marxists.org/archive/marx/works/1881/zasulich/index.htm"
+    ]
+  },
+  {
+    "id": "letter-1882-algiers",
+    "type": "letter",
+    "name_zh": "阿尔及尔疗养书简（致劳拉·拉法格与恩格斯：北非殖民观察与阿拉伯平等精神）",
+    "name_orig": "Letter from Algiers to Laura Lafargue (13 April 1882)",
+    "aliases": ["1882阿尔及尔信", "阿尔及尔书信", "致劳拉信", "Algiers Letters 1882"],
+    "date_label": "1882-04-13",
+    "year": 1882,
+    "sender_id": "person-marx",
+    "recipient_name_zh": "劳拉·拉法格（附致恩格斯阿尔及尔通信）",
+    "recipient_name_orig": "Laura Lafargue (& Friedrich Engels)",
+    "place_id": "place-algiers",
+    "era_id": "era-capital-late",
+    "mega_ref": "MECW Vol. 46, pp. 238–243",
+    "historical_context": "1881年12月燕妮辞世后，悲痛与胸膜炎击垮了晚年马克思。在医生与恩格斯力劝下，他于1882年2月至5月远赴法属阿尔及尔避寒疗养——这是他一生唯一一次离开欧洲大陆。期间他在4月8日致恩格斯与4月13日致次女劳拉的书信中，以犀利而温情的笔触记录北非殖民现实、法国殖民法官的刑讯恶行与当地阿拉伯人的社会风尚。",
+    "theoretical_significance": "晚年马克思去欧洲中心主义视野的珍贵亲历证言。他在殖民地第一线热情赞赏阿拉伯穆斯林民众身上拒绝奴性顺从的绝对平等尊严，与《人类学笔记》中对非西方公社与反殖民抵抗的深切关注遥相呼应。",
+    "primary_quote": {
+      "zh": "对于穆斯林来说，根本不存在什么卑微的屈从；他们既不是「臣民」，也不是「被管治者」；除了在政治领域外没有权威可言——这是欧洲人完全未能理解的。",
+      "orig": "For Mussulmans there is no such thing as subordination; they are neither 'subjects' nor 'administrés'; no authority, save in politica, something which Europeans have totally failed to understand.",
+      "orig_lang": "en",
+      "source_ref": "MECW Vol. 46, pp. 240–242 / 1882年4月13日发自阿尔及尔",
+      "citation_url": "https://www.marxists.org/archive/marx/works/1882/letters/82_04_13.htm"
+    },
+    "related_work_ids": ["work-zasulich-ethnological"],
+    "concept_ids": ["concept-late-multilinear"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1882/letters/82_04_13.htm",
+      "https://www.marxists.org/archive/marx/works/1882/letters/index.htm"
+    ]
+  }
+]

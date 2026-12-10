@@ -1,0 +1,1237 @@
+[
+  {
+    "id": "rel-p-001",
+    "source": "person-heinrich-marx",
+    "target": "person-marx",
+    "type": "family",
+    "year": 1818,
+    "note": "生父与启蒙法学引路人"
+  },
+  {
+    "id": "rel-p-002",
+    "source": "person-ludwig-westphalen",
+    "target": "person-marx",
+    "type": "mentor",
+    "year": 1834,
+    "note": "启蒙导师与岳父，最早引介莎士比亚与圣西门"
+  },
+  {
+    "id": "rel-p-003",
+    "source": "person-jenny-marx",
+    "target": "person-marx",
+    "type": "family",
+    "year": 1843,
+    "note": "伴侣、手稿誊抄秘书与风雨同舟的政治战友"
+  },
+  {
+    "id": "rel-p-004",
+    "source": "person-marx",
+    "target": "person-eleanor-marx",
+    "type": "family",
+    "year": 1855,
+    "note": "幼女与晚年贴身研究助手"
+  },
+  {
+    "id": "rel-p-005",
+    "source": "person-marx",
+    "target": "person-engels",
+    "type": "friend_collaborator",
+    "year": 1844,
+    "note": "1844年巴黎会晤开启39年伟大合作与共著"
+  },
+  {
+    "id": "rel-p-006",
+    "source": "person-marx",
+    "target": "person-liebknecht",
+    "type": "friend_collaborator",
+    "year": 1850,
+    "note": "伦敦流亡战友、德国社会民主工党创始人"
+  },
+  {
+    "id": "rel-p-007",
+    "source": "person-marx",
+    "target": "person-bebel",
+    "type": "friend_collaborator",
+    "year": 1869,
+    "note": "德国工人政党重要战友与长期通信者"
+  },
+  {
+    "id": "rel-p-008",
+    "source": "person-epicurus",
+    "target": "person-marx",
+    "type": "influences",
+    "year": 1841,
+    "note": "博士论文核心对象，原子偏斜启发自由与必然之思"
+  },
+  {
+    "id": "rel-p-009",
+    "source": "person-aristotle",
+    "target": "person-marx",
+    "type": "influences",
+    "year": 1867,
+    "note": "价值形式与家政学/货殖术分析启发《资本论》"
+  },
+  {
+    "id": "rel-p-010",
+    "source": "person-hegel",
+    "target": "person-marx",
+    "type": "mentor",
+    "year": 1837,
+    "note": "德国古典哲学首要渊源，马克思批判颠倒并继承其辩证法"
+  },
+  {
+    "id": "rel-p-011",
+    "source": "person-gans",
+    "target": "person-marx",
+    "type": "mentor",
+    "year": 1836,
+    "note": "柏林大学黑格尔派法学导师"
+  },
+  {
+    "id": "rel-p-012",
+    "source": "person-feuerbach",
+    "target": "person-marx",
+    "type": "influences",
+    "year": 1841,
+    "note": "人本唯物论与宗教异化批判成为摆脱黑格尔唯心论的桥梁"
+  },
+  {
+    "id": "rel-p-013",
+    "source": "person-adam-smith",
+    "target": "person-marx",
+    "type": "influences",
+    "year": 1844,
+    "note": "英国古典政治经济学起点，分工与劳动价值雏形"
+  },
+  {
+    "id": "rel-p-014",
+    "source": "person-ricardo",
+    "target": "person-marx",
+    "type": "influences",
+    "year": 1844,
+    "note": "古典劳动价值论完成者，《资本论》最主要经济学对话对象"
+  },
+  {
+    "id": "rel-p-015",
+    "source": "person-saint-simon",
+    "target": "person-marx",
+    "type": "influences",
+    "year": 1835,
+    "note": "法国空想社会主义渊源：工业社会与阶级分析先声"
+  },
+  {
+    "id": "rel-p-016",
+    "source": "person-fourier",
+    "target": "person-marx",
+    "type": "influences",
+    "year": 1844,
+    "note": "法国空想社会主义渊源：文明批判与妇女解放尺度"
+  },
+  {
+    "id": "rel-p-017",
+    "source": "person-owen",
+    "target": "person-marx",
+    "type": "influences",
+    "year": 1845,
+    "note": "英国空想社会主义与合作工厂实验先驱"
+  },
+  {
+    "id": "rel-p-018",
+    "source": "person-bauer",
+    "target": "person-marx",
+    "type": "opponent",
+    "year": 1844,
+    "note": "由柏林挚友转为《论犹太人问题》《神圣家族》论战对象"
+  },
+  {
+    "id": "rel-p-019",
+    "source": "person-stirner",
+    "target": "person-marx",
+    "type": "opponent",
+    "year": 1846,
+    "note": "《德意志意识形态》最大篇幅清算其极端唯我论"
+  },
+  {
+    "id": "rel-p-020",
+    "source": "person-ruge",
+    "target": "person-marx",
+    "type": "opponent",
+    "year": 1844,
+    "note": "合编《德法年鉴》后因民主改良与共产主义分歧决裂"
+  },
+  {
+    "id": "rel-p-021",
+    "source": "person-hess",
+    "target": "person-marx",
+    "type": "influences",
+    "year": 1842,
+    "note": "早期引介共产主义与金钱批判，后在《德意志意识形态》受批判"
+  },
+  {
+    "id": "rel-p-022",
+    "source": "person-proudhon",
+    "target": "person-marx",
+    "type": "opponent",
+    "year": 1847,
+    "note": "《哲学的贫困》全面论战其互助主义与小资产阶级改良"
+  },
+  {
+    "id": "rel-p-023",
+    "source": "person-bakunin",
+    "target": "person-marx",
+    "type": "opponent",
+    "year": 1872,
+    "note": "第一国际海牙代表大会围绕政党与国家彻底决裂"
+  },
+  {
+    "id": "rel-p-024",
+    "source": "person-lassalle",
+    "target": "person-marx",
+    "type": "opponent",
+    "year": 1875,
+    "note": "《哥达纲领批判》痛击其工资铁律与国家资助合作社"
+  },
+  {
+    "id": "rel-p-025",
+    "source": "person-zasulich",
+    "target": "person-marx",
+    "type": "friend_collaborator",
+    "year": 1881,
+    "note": "1881年通信激发晚年马克思关于俄国公社的四稿复信"
+  },
+  {
+    "id": "rel-p-026",
+    "source": "person-morgan",
+    "target": "person-marx",
+    "type": "influences",
+    "year": 1880,
+    "note": "《古代社会》成为晚年《人类学笔记》核心研读对象"
+  },
+  {
+    "id": "rel-p-027",
+    "source": "person-marx",
+    "target": "person-kautsky",
+    "type": "influences",
+    "year": 1881,
+    "note": "第二国际首席理论家，《剩余价值理论》首版编者"
+  },
+  {
+    "id": "rel-p-028",
+    "source": "person-marx",
+    "target": "person-hyndman",
+    "type": "opponent",
+    "year": 1881,
+    "note": "因《全民英国》大段引用《资本论》却隐去马克思大名而绝交"
+  },
+  {
+    "id": "rel-p-029",
+    "source": "person-marx",
+    "target": "person-plekhanov",
+    "type": "influences",
+    "year": 1883,
+    "note": "将马克思主义系统引入俄国"
+  },
+  {
+    "id": "rel-p-030",
+    "source": "person-marx",
+    "target": "person-labriola",
+    "type": "influences",
+    "year": 1895,
+    "note": "开创意大利反机械决定论的「实践哲学」传统"
+  },
+  {
+    "id": "rel-p-031",
+    "source": "person-marx",
+    "target": "person-lenin",
+    "type": "influences",
+    "year": 1902,
+    "note": "发展帝国主义论、先锋队与国家学说"
+  },
+  {
+    "id": "rel-p-032",
+    "source": "person-marx",
+    "target": "person-luxemburg",
+    "type": "influences",
+    "year": 1913,
+    "note": "推进《资本论》外围积累论与革命民主警示"
+  },
+  {
+    "id": "rel-p-033",
+    "source": "person-marx",
+    "target": "person-pannekoek",
+    "type": "influences",
+    "year": 1920,
+    "note": "承接巴黎公社精神发展委员会共产主义"
+  },
+  {
+    "id": "rel-p-034",
+    "source": "person-marx",
+    "target": "person-lukacs",
+    "type": "influences",
+    "year": 1923,
+    "note": "重构物化与总体性辩证法，开启西方马克思主义"
+  },
+  {
+    "id": "rel-p-035",
+    "source": "person-marx",
+    "target": "person-korsch",
+    "type": "influences",
+    "year": 1923,
+    "note": "恢复马克思主义与哲学的革命批判统一"
+  },
+  {
+    "id": "rel-p-036",
+    "source": "person-marx",
+    "target": "person-bloch",
+    "type": "influences",
+    "year": 1954,
+    "note": "以「希望原理」拓展马克思主义的具体乌托邦暖流"
+  },
+  {
+    "id": "rel-p-037",
+    "source": "person-marx",
+    "target": "person-gramsci",
+    "type": "influences",
+    "year": 1933,
+    "note": "创立文化霸权与市民社会阵地战理论"
+  },
+  {
+    "id": "rel-p-038",
+    "source": "person-marx",
+    "target": "person-benjamin",
+    "type": "influences",
+    "year": 1936,
+    "note": "将商品拜物教引入都市媒介美学与反线性历史批判"
+  },
+  {
+    "id": "rel-p-039",
+    "source": "person-marx",
+    "target": "person-marcuse",
+    "type": "influences",
+    "year": 1964,
+    "note": "将异化理论延伸至发达消费社会的单向度批判"
+  },
+  {
+    "id": "rel-p-040",
+    "source": "person-marx",
+    "target": "person-althusser",
+    "type": "influences",
+    "year": 1965,
+    "note": "以结构主义重读《资本论》并提出认识论断裂与ISA"
+  },
+  {
+    "id": "rel-p-041",
+    "source": "person-marx",
+    "target": "person-habermas",
+    "type": "influences",
+    "year": 1976,
+    "note": "引入交往理性重建历史唯物主义与生活世界批判"
+  },
+  {
+    "id": "rel-p-042",
+    "source": "person-marx",
+    "target": "person-jameson",
+    "type": "influences",
+    "year": 1991,
+    "note": "以晚期资本主义文化逻辑剖析后现代性"
+  },
+  {
+    "id": "rel-p-043",
+    "source": "person-marx",
+    "target": "person-harvey",
+    "type": "influences",
+    "year": 1982,
+    "note": "开创马克思主义地理学、时空修复与剥夺性积累"
+  },
+  {
+    "id": "rel-p-044",
+    "source": "person-marx",
+    "target": "person-balibar",
+    "type": "influences",
+    "year": 1993,
+    "note": "重构跨个体本体论与马克思的反哲学遗产"
+  },
+  {
+    "id": "rel-p-045",
+    "source": "person-labriola",
+    "target": "person-gramsci",
+    "type": "influences",
+    "year": 1929,
+    "note": "「实践哲学」概念直接启发葛兰西《狱中札记》"
+  },
+  {
+    "id": "rel-p-046",
+    "source": "person-althusser",
+    "target": "person-balibar",
+    "type": "mentor",
+    "year": 1965,
+    "note": "巴黎高师师徒，合著《读〈资本论〉》"
+  },
+
+  {
+    "id": "rel-w-001",
+    "source": "person-marx",
+    "target": "work-doctoral-dissertation",
+    "type": "authored",
+    "year": 1841
+  },
+  {
+    "id": "rel-w-002",
+    "source": "person-marx",
+    "target": "work-wood-theft",
+    "type": "authored",
+    "year": 1842
+  },
+  {
+    "id": "rel-w-003",
+    "source": "person-marx",
+    "target": "work-critique-hegel-right",
+    "type": "authored",
+    "year": 1843
+  },
+  {
+    "id": "rel-w-004",
+    "source": "person-marx",
+    "target": "work-jewish-question",
+    "type": "authored",
+    "year": 1843
+  },
+  {
+    "id": "rel-w-005",
+    "source": "person-marx",
+    "target": "work-hegel-right-intro",
+    "type": "authored",
+    "year": 1844
+  },
+  {
+    "id": "rel-w-006",
+    "source": "person-marx",
+    "target": "work-1844-manuscripts",
+    "type": "authored",
+    "year": 1844
+  },
+  {
+    "id": "rel-w-007",
+    "source": "person-marx",
+    "target": "work-holy-family",
+    "type": "authored",
+    "year": 1844
+  },
+  {
+    "id": "rel-w-008",
+    "source": "person-engels",
+    "target": "work-holy-family",
+    "type": "authored",
+    "year": 1844
+  },
+  {
+    "id": "rel-w-009",
+    "source": "person-marx",
+    "target": "work-theses-feuerbach",
+    "type": "authored",
+    "year": 1845
+  },
+  {
+    "id": "rel-w-010",
+    "source": "person-marx",
+    "target": "work-german-ideology",
+    "type": "authored",
+    "year": 1846
+  },
+  {
+    "id": "rel-w-011",
+    "source": "person-engels",
+    "target": "work-german-ideology",
+    "type": "authored",
+    "year": 1846
+  },
+  {
+    "id": "rel-w-012",
+    "source": "person-marx",
+    "target": "work-poverty-philosophy",
+    "type": "authored",
+    "year": 1847
+  },
+  {
+    "id": "rel-w-013",
+    "source": "person-marx",
+    "target": "work-communist-manifesto",
+    "type": "authored",
+    "year": 1848
+  },
+  {
+    "id": "rel-w-014",
+    "source": "person-engels",
+    "target": "work-communist-manifesto",
+    "type": "authored",
+    "year": 1848
+  },
+  {
+    "id": "rel-w-015",
+    "source": "person-marx",
+    "target": "work-wage-labour-capital",
+    "type": "authored",
+    "year": 1849
+  },
+  {
+    "id": "rel-w-016",
+    "source": "person-marx",
+    "target": "work-class-struggles-france",
+    "type": "authored",
+    "year": 1850
+  },
+  {
+    "id": "rel-w-017",
+    "source": "person-marx",
+    "target": "work-18th-brumaire",
+    "type": "authored",
+    "year": 1852
+  },
+  {
+    "id": "rel-w-018",
+    "source": "person-marx",
+    "target": "work-grundrisse",
+    "type": "authored",
+    "year": 1858
+  },
+  {
+    "id": "rel-w-019",
+    "source": "person-marx",
+    "target": "work-1859-preface",
+    "type": "authored",
+    "year": 1859
+  },
+  {
+    "id": "rel-w-020",
+    "source": "person-marx",
+    "target": "work-iwa-address",
+    "type": "authored",
+    "year": 1864
+  },
+  {
+    "id": "rel-w-021",
+    "source": "person-marx",
+    "target": "work-value-price-profit",
+    "type": "authored",
+    "year": 1865
+  },
+  {
+    "id": "rel-w-022",
+    "source": "person-marx",
+    "target": "work-capital-v1",
+    "type": "authored",
+    "year": 1867
+  },
+  {
+    "id": "rel-w-023",
+    "source": "person-marx",
+    "target": "work-capital-v3",
+    "type": "authored",
+    "year": 1865
+  },
+  {
+    "id": "rel-w-024",
+    "source": "person-engels",
+    "target": "work-capital-v3",
+    "type": "authored",
+    "year": 1894,
+    "note": "耗时十二年编纂整理马克思遗稿出版第二、三卷"
+  },
+  {
+    "id": "rel-w-025",
+    "source": "person-marx",
+    "target": "work-civil-war-france",
+    "type": "authored",
+    "year": 1871
+  },
+  {
+    "id": "rel-w-026",
+    "source": "person-marx",
+    "target": "work-gotha-programme",
+    "type": "authored",
+    "year": 1875
+  },
+  {
+    "id": "rel-w-027",
+    "source": "person-marx",
+    "target": "work-zasulich-ethnological",
+    "type": "authored",
+    "year": 1881
+  },
+
+  {
+    "id": "rel-c-001",
+    "source": "work-1844-manuscripts",
+    "target": "concept-alienation",
+    "type": "proposed_concept",
+    "year": 1844
+  },
+  {
+    "id": "rel-c-002",
+    "source": "work-theses-feuerbach",
+    "target": "concept-praxis",
+    "type": "proposed_concept",
+    "year": 1845
+  },
+  {
+    "id": "rel-c-003",
+    "source": "work-german-ideology",
+    "target": "concept-historical-materialism",
+    "type": "proposed_concept",
+    "year": 1846
+  },
+  {
+    "id": "rel-c-004",
+    "source": "work-1859-preface",
+    "target": "concept-base-superstructure",
+    "type": "proposed_concept",
+    "year": 1859
+  },
+  {
+    "id": "rel-c-005",
+    "source": "work-german-ideology",
+    "target": "concept-ideology",
+    "type": "proposed_concept",
+    "year": 1846
+  },
+  {
+    "id": "rel-c-006",
+    "source": "work-communist-manifesto",
+    "target": "concept-class-struggle",
+    "type": "proposed_concept",
+    "year": 1848
+  },
+  {
+    "id": "rel-c-007",
+    "source": "work-capital-v1",
+    "target": "concept-commodity-dual-labor",
+    "type": "proposed_concept",
+    "year": 1867
+  },
+  {
+    "id": "rel-c-008",
+    "source": "work-capital-v1",
+    "target": "concept-labor-theory-of-value",
+    "type": "proposed_concept",
+    "year": 1867
+  },
+  {
+    "id": "rel-c-009",
+    "source": "work-grundrisse",
+    "target": "concept-surplus-value",
+    "type": "proposed_concept",
+    "year": 1858
+  },
+  {
+    "id": "rel-c-010",
+    "source": "work-capital-v1",
+    "target": "concept-commodity-fetishism",
+    "type": "proposed_concept",
+    "year": 1867
+  },
+  {
+    "id": "rel-c-011",
+    "source": "work-capital-v1",
+    "target": "concept-capital-accumulation",
+    "type": "proposed_concept",
+    "year": 1867
+  },
+  {
+    "id": "rel-c-012",
+    "source": "work-civil-war-france",
+    "target": "concept-state-revolution",
+    "type": "proposed_concept",
+    "year": 1871
+  },
+  {
+    "id": "rel-c-013",
+    "source": "work-gotha-programme",
+    "target": "concept-communism",
+    "type": "proposed_concept",
+    "year": 1875
+  },
+  {
+    "id": "rel-c-014",
+    "source": "work-zasulich-ethnological",
+    "target": "concept-late-multilinear",
+    "type": "proposed_concept",
+    "year": 1881
+  },
+
+  {
+    "id": "rel-s-001",
+    "source": "person-lukacs",
+    "target": "concept-alienation",
+    "type": "developed_concept",
+    "year": 1923,
+    "note": "物化理论重构异化批判"
+  },
+  {
+    "id": "rel-s-002",
+    "source": "person-lukacs",
+    "target": "concept-commodity-fetishism",
+    "type": "developed_concept",
+    "year": 1923,
+    "note": "将拜物教推展为全社会物化结构"
+  },
+  {
+    "id": "rel-s-003",
+    "source": "person-gramsci",
+    "target": "concept-ideology",
+    "type": "developed_concept",
+    "year": 1933,
+    "note": "以文化霸权与市民社会重构意识形态"
+  },
+  {
+    "id": "rel-s-004",
+    "source": "person-gramsci",
+    "target": "concept-state-revolution",
+    "type": "developed_concept",
+    "year": 1933,
+    "note": "提出阵地战与完整国家"
+  },
+  {
+    "id": "rel-s-005",
+    "source": "person-luxemburg",
+    "target": "concept-capital-accumulation",
+    "type": "developed_concept",
+    "year": 1913,
+    "note": "揭示资本积累对非资本主义外围的依赖"
+  },
+  {
+    "id": "rel-s-006",
+    "source": "person-lenin",
+    "target": "concept-state-revolution",
+    "type": "developed_concept",
+    "year": 1917,
+    "note": "《国家与革命》系统化苏维埃与国家消亡论"
+  },
+  {
+    "id": "rel-s-007",
+    "source": "person-lenin",
+    "target": "concept-capital-accumulation",
+    "type": "developed_concept",
+    "year": 1916,
+    "note": "帝国主义垄断金融资本论"
+  },
+  {
+    "id": "rel-s-008",
+    "source": "person-benjamin",
+    "target": "concept-commodity-fetishism",
+    "type": "developed_concept",
+    "year": 1936,
+    "note": "拱廊街商品幻梦与机械复制美学"
+  },
+  {
+    "id": "rel-s-009",
+    "source": "person-benjamin",
+    "target": "concept-historical-materialism",
+    "type": "developed_concept",
+    "year": 1940,
+    "note": "《历史哲学论纲》猛烈批判线性进步论"
+  },
+  {
+    "id": "rel-s-010",
+    "source": "person-marcuse",
+    "target": "concept-alienation",
+    "type": "developed_concept",
+    "year": 1964,
+    "note": "发达消费社会的单向度舒适异化"
+  },
+  {
+    "id": "rel-s-011",
+    "source": "person-althusser",
+    "target": "concept-ideology",
+    "type": "developed_concept",
+    "year": 1970,
+    "note": "意识形态国家机器（ISA）与主体询唤"
+  },
+  {
+    "id": "rel-s-012",
+    "source": "person-althusser",
+    "target": "concept-historical-materialism",
+    "type": "developed_concept",
+    "year": 1965,
+    "note": "认识论断裂与多元决定"
+  },
+  {
+    "id": "rel-s-013",
+    "source": "person-habermas",
+    "target": "concept-historical-materialism",
+    "type": "developed_concept",
+    "year": 1976,
+    "note": "劳动与交往双范式重建唯物史观"
+  },
+  {
+    "id": "rel-s-014",
+    "source": "person-jameson",
+    "target": "concept-base-superstructure",
+    "type": "developed_concept",
+    "year": 1991,
+    "note": "晚期资本主义文化逻辑"
+  },
+  {
+    "id": "rel-s-015",
+    "source": "person-harvey",
+    "target": "concept-capital-accumulation",
+    "type": "developed_concept",
+    "year": 1982,
+    "note": "时空修复与剥夺性积累"
+  },
+  {
+    "id": "rel-s-016",
+    "source": "person-balibar",
+    "target": "concept-late-multilinear",
+    "type": "developed_concept",
+    "year": 1993,
+    "note": "跨个体本体论与反目的论历史开放性"
+  },
+  {
+    "id": "rel-s-017",
+    "source": "person-bloch",
+    "target": "concept-communism",
+    "type": "developed_concept",
+    "year": 1954,
+    "note": "具体乌托邦与希望原理"
+  },
+  {
+    "id": "rel-s-018",
+    "source": "person-korsch",
+    "target": "concept-praxis",
+    "type": "developed_concept",
+    "year": 1923,
+    "note": "理论与革命实践的批判统一"
+  },
+
+  {
+    "id": "rel-ev-001",
+    "source": "person-marx",
+    "target": "event-1842-rheinische-zeitung",
+    "type": "participated_in",
+    "year": 1842
+  },
+  {
+    "id": "rel-ev-002",
+    "source": "person-marx",
+    "target": "event-1844-meet-engels",
+    "type": "participated_in",
+    "year": 1844
+  },
+  {
+    "id": "rel-ev-003",
+    "source": "person-marx",
+    "target": "event-1848-communist-manifesto",
+    "type": "participated_in",
+    "year": 1848
+  },
+  {
+    "id": "rel-ev-004",
+    "source": "person-marx",
+    "target": "event-1848-neue-rheinische-zeitung",
+    "type": "participated_in",
+    "year": 1848
+  },
+  {
+    "id": "rel-ev-005",
+    "source": "person-marx",
+    "target": "event-1850-soho-poverty-museum",
+    "type": "participated_in",
+    "year": 1850
+  },
+  {
+    "id": "rel-ev-006",
+    "source": "person-marx",
+    "target": "event-1864-first-international",
+    "type": "participated_in",
+    "year": 1864
+  },
+  {
+    "id": "rel-ev-007",
+    "source": "person-marx",
+    "target": "event-1867-capital-v1-published",
+    "type": "participated_in",
+    "year": 1867
+  },
+  {
+    "id": "rel-ev-008",
+    "source": "person-marx",
+    "target": "event-1871-paris-commune",
+    "type": "participated_in",
+    "year": 1871
+  },
+  {
+    "id": "rel-ev-009",
+    "source": "person-marx",
+    "target": "event-1872-hague-congress",
+    "type": "participated_in",
+    "year": 1872
+  },
+  {
+    "id": "rel-ev-010",
+    "source": "person-marx",
+    "target": "event-1881-zasulich-ethnology",
+    "type": "participated_in",
+    "year": 1881
+  },
+
+  {
+    "id": "rel-cl-001",
+    "source": "claim-hegel-02",
+    "target": "claim-marx-01",
+    "type": "disagreement_with",
+    "year": 1843,
+    "note": "马克思在巴特克罗伊茨纳赫彻底颠倒黑格尔：不是国家决定市民社会，而是市民社会决定国家"
+  },
+  {
+    "id": "rel-cl-002",
+    "source": "claim-hegel-01",
+    "target": "claim-marx-34",
+    "type": "disagreement_with",
+    "year": 1873,
+    "note": "以物质生产辩证法将黑格尔倒立的绝对精神辩证法重新正立"
+  },
+  {
+    "id": "rel-cl-003",
+    "source": "claim-hegel-03",
+    "target": "claim-marx-05",
+    "type": "agreement_with",
+    "year": 1844,
+    "note": "吸收黑格尔通过劳动生成自我意识的洞见，转化为资本主义异化劳动分析"
+  },
+  {
+    "id": "rel-cl-004",
+    "source": "claim-feuerbach-01",
+    "target": "claim-marx-03",
+    "type": "agreement_with",
+    "year": 1844,
+    "note": "承接宗教异化批判并推进为改造产生宗教幻觉的现实世界"
+  },
+  {
+    "id": "rel-cl-005",
+    "source": "claim-feuerbach-02",
+    "target": "claim-marx-09",
+    "type": "disagreement_with",
+    "year": 1845,
+    "note": "超越费尔巴哈孤立直观的抽象人性，界定人的本质是一切社会关系总和"
+  },
+  {
+    "id": "rel-cl-006",
+    "source": "claim-bauer-01",
+    "target": "claim-marx-02",
+    "type": "disagreement_with",
+    "year": 1843,
+    "note": "反驳鲍威尔纯神学视角，区分政治解放与人类解放"
+  },
+  {
+    "id": "rel-cl-007",
+    "source": "claim-bauer-01",
+    "target": "claim-marx-07",
+    "type": "disagreement_with",
+    "year": 1844,
+    "note": "《神圣家族》以群众史观痛击鲍威尔少数批判天才史观"
+  },
+  {
+    "id": "rel-cl-008",
+    "source": "claim-owen-01",
+    "target": "claim-marx-08",
+    "type": "disagreement_with",
+    "year": 1845,
+    "note": "《费尔巴哈提纲》第三条指出机械环境决定论忘了「教育者本人也必受教育」"
+  },
+  {
+    "id": "rel-cl-009",
+    "source": "claim-stirner-01",
+    "target": "claim-marx-11",
+    "type": "disagreement_with",
+    "year": 1846,
+    "note": "《德意志意识形态》以具体物质阶级关系取代施蒂纳的孤立「唯一者」"
+  },
+  {
+    "id": "rel-cl-010",
+    "source": "claim-proudhon-02",
+    "target": "claim-marx-13",
+    "type": "disagreement_with",
+    "year": 1847,
+    "note": "《哲学的贫困》驳斥普鲁东把经济范畴永恒化的「好坏两面」改良幻想"
+  },
+  {
+    "id": "rel-cl-011",
+    "source": "claim-smith-01",
+    "target": "claim-marx-23",
+    "type": "agreement_with",
+    "year": 1867,
+    "note": "继承劳动创造财富洞见并精确化为社会必要劳动时间"
+  },
+  {
+    "id": "rel-cl-012",
+    "source": "claim-smith-02",
+    "target": "claim-marx-24",
+    "type": "disagreement_with",
+    "year": 1867,
+    "note": "以商品拜物教揭穿将市场交换视为永恒自然本性的古典神话"
+  },
+  {
+    "id": "rel-cl-013",
+    "source": "claim-ricardo-01",
+    "target": "claim-marx-23",
+    "type": "agreement_with",
+    "year": 1867,
+    "note": "在李嘉图劳动量决定价值基础上建立劳动二重性与价值形式理论"
+  },
+  {
+    "id": "rel-cl-014",
+    "source": "claim-ricardo-02",
+    "target": "claim-marx-25",
+    "type": "agreement_with",
+    "year": 1867,
+    "note": "借「劳动力商品」彻底解开李嘉图未能解开的等价交换下剩余价值之谜"
+  },
+  {
+    "id": "rel-cl-015",
+    "source": "claim-aristotle-01",
+    "target": "claim-marx-22",
+    "type": "agreement_with",
+    "year": 1867,
+    "note": "用「抽象人类劳动」解答亚里士多德两千年前留下的交换通约性之谜"
+  },
+  {
+    "id": "rel-cl-016",
+    "source": "claim-hess-01",
+    "target": "claim-marx-05",
+    "type": "agreement_with",
+    "year": 1844,
+    "note": "金钱异化批判启发马克思早期货币与劳动异化分析"
+  },
+  {
+    "id": "rel-cl-017",
+    "source": "claim-ruge-01",
+    "target": "claim-marx-04",
+    "type": "disagreement_with",
+    "year": 1844,
+    "note": "就西里西亚纺织工人起义决裂，马克思主张社会革命而非单纯宪政改革"
+  },
+  {
+    "id": "rel-cl-018",
+    "source": "claim-lassalle-01",
+    "target": "claim-marx-37",
+    "type": "disagreement_with",
+    "year": 1865,
+    "note": "批驳拉萨尔「工资铁律」，肯定工会反抗与废除雇佣劳动的辩证统一"
+  },
+  {
+    "id": "rel-cl-019",
+    "source": "claim-lassalle-01",
+    "target": "claim-marx-30",
+    "type": "disagreement_with",
+    "year": 1875,
+    "note": "《哥达纲领批判》以两阶段分配论否定「不折不扣的劳动所得」与国家资助幻想"
+  },
+  {
+    "id": "rel-cl-020",
+    "source": "claim-bakunin-01",
+    "target": "claim-marx-28",
+    "type": "disagreement_with",
+    "year": 1873,
+    "note": "围绕是否需要工人政党与过渡期公社政权爆发第一国际大论战"
+  },
+  {
+    "id": "rel-cl-021",
+    "source": "claim-saintsimon-01",
+    "target": "claim-marx-15",
+    "type": "agreement_with",
+    "year": 1848,
+    "note": "批判吸收圣西门「对物的管理」构想为自由人联合体"
+  },
+  {
+    "id": "rel-cl-022",
+    "source": "claim-fourier-01",
+    "target": "claim-bebel-01",
+    "type": "agreement_with",
+    "year": 1879,
+    "note": "傅立叶妇女解放尺度被倍倍尔发展为马克思主义妇女解放经典"
+  },
+  {
+    "id": "rel-cl-023",
+    "source": "claim-zasulich-01",
+    "target": "claim-marx-31",
+    "type": "agreement_with",
+    "year": 1881,
+    "note": "查苏利奇之问直接激发马克思晚年拒斥西欧单线决定论的四稿复信"
+  },
+  {
+    "id": "rel-cl-024",
+    "source": "claim-morgan-01",
+    "target": "claim-engels-02",
+    "type": "agreement_with",
+    "year": 1884,
+    "note": "摩尔根古代氏族田野研究直接促成恩格斯《家庭、私有制和国家的起源》"
+  },
+  {
+    "id": "rel-cl-025",
+    "source": "claim-marx-05",
+    "target": "claim-marx-24",
+    "type": "extends",
+    "year": 1867,
+    "note": "从1844早期异化劳动演进深化为1867《资本论》商品拜物教"
+  },
+  {
+    "id": "rel-cl-026",
+    "source": "claim-marx-01",
+    "target": "claim-marx-19",
+    "type": "extends",
+    "year": 1859,
+    "note": "从1843市民社会决定国家演进为1859经典经济基础与上层建筑公式"
+  },
+  {
+    "id": "rel-cl-027",
+    "source": "claim-marx-19",
+    "target": "claim-marx-31",
+    "type": "extends",
+    "year": 1881,
+    "note": "晚年以多线全球视野防止1859序言被庸俗化为僵化单线宿命论"
+  },
+  {
+    "id": "rel-cl-028",
+    "source": "claim-marx-16",
+    "target": "claim-marx-25",
+    "type": "extends",
+    "year": 1867,
+    "note": "从1849《雇佣劳动与资本》演进至1867严格区分劳动力与剩余价值"
+  },
+  {
+    "id": "rel-cl-029",
+    "source": "claim-marx-14",
+    "target": "claim-marx-28",
+    "type": "extends",
+    "year": 1871,
+    "note": "1871巴黎公社后马克思在《法兰西内战》中对《宣言》国家论作出重大自我修正"
+  },
+  {
+    "id": "rel-cl-030",
+    "source": "claim-marx-15",
+    "target": "claim-marx-30",
+    "type": "extends",
+    "year": 1875,
+    "note": "从《宣言》自由人联合体细化为《哥达纲领批判》两阶段分配原则"
+  },
+  {
+    "id": "rel-cl-031",
+    "source": "claim-marx-24",
+    "target": "claim-lukacs-01",
+    "type": "agreement_with",
+    "year": 1923,
+    "note": "卢卡奇从商品拜物教一节演绎出全社会普遍物化理论"
+  },
+  {
+    "id": "rel-cl-032",
+    "source": "claim-marx-11",
+    "target": "claim-gramsci-01",
+    "type": "agreement_with",
+    "year": 1933,
+    "note": "葛兰西将统治思想论深化为市民社会文化霸权争夺"
+  },
+  {
+    "id": "rel-cl-033",
+    "source": "claim-marx-11",
+    "target": "claim-althusser-02",
+    "type": "agreement_with",
+    "year": 1970,
+    "note": "阿尔都塞将意识形态制度化为「意识形态国家机器」与主体询唤"
+  },
+  {
+    "id": "rel-cl-034",
+    "source": "claim-marx-05",
+    "target": "claim-althusser-01",
+    "type": "disagreement_with",
+    "year": 1965,
+    "note": "阿尔都塞主张成熟马克思已与1844异化人本话语发生「认识论断裂」"
+  },
+  {
+    "id": "rel-cl-035",
+    "source": "claim-marx-05",
+    "target": "claim-marcuse-01",
+    "type": "agreement_with",
+    "year": 1964,
+    "note": "马尔库塞将1844异化批判延伸至二战后消费社会的单向度异化"
+  },
+  {
+    "id": "rel-cl-036",
+    "source": "claim-marx-26",
+    "target": "claim-luxemburg-01",
+    "type": "agreement_with",
+    "year": 1913,
+    "note": "卢森堡将原始积累推进为资本对外围非资本主义世界的持续吞噬"
+  },
+  {
+    "id": "rel-cl-037",
+    "source": "claim-marx-26",
+    "target": "claim-harvey-02",
+    "type": "agreement_with",
+    "year": 2003,
+    "note": "哈维将原始积累拓展为21世纪持续不断的「剥夺性积累」"
+  },
+  {
+    "id": "rel-cl-038",
+    "source": "claim-marx-27",
+    "target": "claim-harvey-01",
+    "type": "agreement_with",
+    "year": 1982,
+    "note": "哈维以「时空修复」拓展《资本论》过度积累危机理论"
+  },
+  {
+    "id": "rel-cl-039",
+    "source": "claim-marx-28",
+    "target": "claim-lenin-03",
+    "type": "agreement_with",
+    "year": 1917,
+    "note": "列宁《国家与革命》直接承接《法兰西内战》打碎旧国家机器论断"
+  },
+  {
+    "id": "rel-cl-040",
+    "source": "claim-kautsky-01",
+    "target": "claim-lenin-02",
+    "type": "disagreement_with",
+    "year": 1916,
+    "note": "列宁猛烈驳斥考茨基「超帝国主义」和平幻想，指出帝国主义必致战争"
+  },
+  {
+    "id": "rel-cl-041",
+    "source": "claim-lenin-03",
+    "target": "claim-luxemburg-02",
+    "type": "disagreement_with",
+    "year": 1918,
+    "note": "卢森堡警示取消普选与言论自由将扼杀苏维埃民主活力"
+  },
+  {
+    "id": "rel-cl-042",
+    "source": "claim-lenin-03",
+    "target": "claim-gramsci-02",
+    "type": "disagreement_with",
+    "year": 1933,
+    "note": "葛兰西指出西方市民社会纵深发达，不能照搬俄式运动战而须打阵地战"
+  },
+  {
+    "id": "rel-cl-043",
+    "source": "claim-marx-19",
+    "target": "claim-habermas-01",
+    "type": "disagreement_with",
+    "year": 1976,
+    "note": "哈贝马斯主张补入交往理性范式以超越单纯劳动范式"
+  },
+  {
+    "id": "rel-cl-044",
+    "source": "claim-marx-24",
+    "target": "claim-benjamin-02",
+    "type": "agreement_with",
+    "year": 1936,
+    "note": "本雅明将商品拜物教拓展为19世纪都市幻梦景观批判"
+  },
+  {
+    "id": "rel-cl-045",
+    "source": "claim-marx-19",
+    "target": "claim-engels-03",
+    "type": "agreement_with",
+    "year": 1890,
+    "note": "恩格斯致布洛赫信澄清经济只是归根到底而非唯一决定因素"
+  }
+]

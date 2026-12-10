@@ -1,0 +1,275 @@
+[
+  {
+    "id": "place-trier",
+    "type": "place",
+    "name_zh": "特里尔",
+    "name_orig": "Trier",
+    "aliases": ["Trier", "特里尔", "莱茵省特里尔"],
+    "country_hist": "普鲁士王国莱茵省",
+    "lat_lng": [49.756, 6.641],
+    "stay_periods": [
+      { "start": 1818, "end": 1835, "label": "1818–1835 童年与中学时代" },
+      { "start": 1836, "end": 1836, "label": "1836 夏 返乡与燕妮订婚" }
+    ],
+    "significance": "马克思诞生地与早年启蒙摇篮。地处拿破仑法典影响深厚的莱茵省，父亲海因里希的启蒙法学视野与邻居路德维希·冯·威斯特华伦的圣西门思想启蒙塑造了青年马克思的最初底色。",
+    "addresses": [
+      "布吕肯街 10 号（Brückenstraße 10，现马克思故居博物馆）",
+      "特里尔中学（Friedrich-Wilhelm-Gymnasium）"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Karl-Marx",
+      "https://www.fes.de/museum-karl-marx-haus"
+    ]
+  },
+  {
+    "id": "place-bonn",
+    "type": "place",
+    "name_zh": "波恩",
+    "name_orig": "Bonn",
+    "aliases": ["Bonn", "波恩", "波恩大学"],
+    "country_hist": "普鲁士王国莱茵省",
+    "lat_lng": [50.734, 7.102],
+    "stay_periods": [
+      { "start": 1835, "end": 1836, "label": "1835.10–1836.08 波恩大学法学学习" },
+      { "start": 1841, "end": 1842, "label": "1841–1842 拟谋教职并与鲍威尔合作" }
+    ],
+    "significance": "马克思大学第一站。在此接触浪漫主义诗歌与法学，1841年获博士学位后一度重返波恩谋求大学讲师教职，因普鲁士当局解雇布鲁诺·鲍威尔而断绝学院道路，转向政治新闻事业。",
+    "addresses": ["波恩大学（Universität Bonn）"],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Karl-Marx",
+      "https://www.marxists.org/archive/marx/bio/marx/lifeandwork.htm"
+    ]
+  },
+  {
+    "id": "place-berlin",
+    "type": "place",
+    "name_zh": "柏林",
+    "name_orig": "Berlin",
+    "aliases": ["Berlin", "柏林", "柏林大学", "博士俱乐部"],
+    "country_hist": "普鲁士王国首都",
+    "lat_lng": [52.518, 13.394],
+    "stay_periods": [
+      { "start": 1836, "end": 1841, "label": "1836.10–1841.04 柏林大学与博士俱乐部" }
+    ],
+    "significance": "马克思思想从康德/费希特理想主义跃向黑格尔辩证法的关键舞台。在此聆听爱德华·甘斯讲授法哲学，加入青年黑格尔派「博士俱乐部」，并完成关于德谟克利特与伊壁鸠鲁的博士论文写作。",
+    "addresses": ["柏林大学（今洪堡大学）", "施特拉劳村（Stralau，1837年休养并研读黑格尔）"],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/marx/",
+      "https://www.britannica.com/biography/Karl-Marx"
+    ]
+  },
+  {
+    "id": "place-jena",
+    "type": "place",
+    "name_zh": "耶拿",
+    "name_orig": "Jena",
+    "aliases": ["Jena", "耶拿", "耶拿大学"],
+    "country_hist": "萨克森-魏玛-艾森纳赫大公国",
+    "lat_lng": [50.927, 11.589],
+    "stay_periods": [
+      { "start": 1841, "end": 1841, "label": "1841.04 耶拿大学缺席授予哲学博士学位" }
+    ],
+    "significance": "因普鲁士柏林学术风气日趋保守，马克思将博士论文邮寄提交相对自由的耶拿大学，于1841年4月15日正式获授哲学博士学位。",
+    "addresses": ["耶拿大学（Universität Jena）"],
+    "citation_urls": ["https://www.marxists.org/archive/marx/bio/marx/lifeandwork.htm"]
+  },
+  {
+    "id": "place-cologne",
+    "type": "place",
+    "name_zh": "科隆",
+    "name_orig": "Köln",
+    "aliases": ["Cologne", "Köln", "科隆", "莱茵报", "新莱茵报"],
+    "country_hist": "普鲁士王国莱茵省",
+    "lat_lng": [50.938, 6.96],
+    "stay_periods": [
+      { "start": 1842, "end": 1843, "label": "1842–1843 主编《莱茵报》" },
+      { "start": 1848, "end": 1849, "label": "1848.04–1849.05 1848革命期间主编《新莱茵报》" }
+    ],
+    "significance": "马克思两度执掌政治报刊的前线重镇：1842年借《莱茵报》林木盗窃法辩论首次直面物质利益问题；1848年革命风暴中在此创办《新莱茵报》共301期，以全红油墨终刊名垂青史。",
+    "addresses": [
+      "《莱茵报》编辑部（1842–1843）",
+      "《新莱茵报》编辑部，下霍恩福尔特街 17 号（1848–1849）"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Karl-Marx",
+      "https://www.marxists.org/archive/marx/bio/marx/lifeandwork.htm"
+    ]
+  },
+  {
+    "id": "place-bad-kreuznach",
+    "type": "place",
+    "name_zh": "巴特克罗伊茨纳赫",
+    "name_orig": "Bad Kreuznach",
+    "aliases": ["Bad Kreuznach", "Kreuznach", "克罗伊茨纳赫", "巴特克罗伊茨纳赫"],
+    "country_hist": "普鲁士王国莱茵省",
+    "lat_lng": [49.841, 7.867],
+    "stay_periods": [
+      { "start": 1843, "end": 1843, "label": "1843.06–1843.10 与燕妮完婚及闭门研读" }
+    ],
+    "significance": "1843年6月19日与燕妮·冯·威斯特华伦完婚；在蜜月后的数月闭门研读中写下厚重历史摘录《克罗伊茨纳赫笔记》与《黑格尔法哲学批判》手稿，确立市民社会决定国家的核心洞见。",
+    "addresses": ["保罗教堂（Pauluskirche，婚礼地）"],
+    "citation_urls": [
+      "https://www.fes.de/museum-karl-marx-haus",
+      "https://www.marxists.org/archive/marx/works/1843/index.htm"
+    ]
+  },
+  {
+    "id": "place-paris",
+    "type": "place",
+    "name_zh": "巴黎",
+    "name_orig": "Paris",
+    "aliases": ["Paris", "巴黎", "摄政咖啡馆", "瓦诺街"],
+    "country_hist": "法兰西七月王朝 / 第二共和国",
+    "lat_lng": [48.857, 2.352],
+    "stay_periods": [
+      { "start": 1843, "end": 1845, "label": "1843.10–1845.02 流亡巴黎、会晤恩格斯与1844手稿" },
+      { "start": 1848, "end": 1848, "label": "1848.03 二月革命后短暂重返" },
+      { "start": 1849, "end": 1849, "label": "1849.06–1849.08 再度流亡旋遭驱逐" }
+    ],
+    "significance": "马克思完成从革命民主主义向共产主义、从纯哲学向政治经济学批判历史性跨越的熔炉。1844年8月在摄政咖啡馆与恩格斯会晤十日，奠定39年伟大合作；在此写就《1844年经济学哲学手稿》。",
+    "addresses": ["瓦诺街 38 号（38 Rue Vaneau）", "摄政咖啡馆（Café de la Régence）"],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/marx/",
+      "https://www.marxists.org/archive/marx/works/1844/index.htm"
+    ]
+  },
+  {
+    "id": "place-brussels",
+    "type": "place",
+    "name_zh": "布鲁塞尔",
+    "name_orig": "Bruxelles",
+    "aliases": ["Brussels", "Bruxelles", "布鲁塞尔"],
+    "country_hist": "比利时王国",
+    "lat_lng": [50.85, 4.352],
+    "stay_periods": [
+      { "start": 1845, "end": 1848, "label": "1845.02–1848.03 三年流亡与历史唯物主义系统奠基" }
+    ],
+    "significance": "遭法国驱逐后迁居比利时并放弃普鲁士国籍。在此三年密集产出《关于费尔巴哈的提纲》《德意志意识形态》《哲学的贫困》与《共产党宣言》，完成历史唯物主义体系建构并领导共产主义者同盟。",
+    "addresses": [
+      "联盟街 5 号（Rue de l'Alliance）",
+      "布鲁塞尔大广场白天鹅咖啡馆（Maison du Cygne）"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Karl-Marx",
+      "https://www.marxists.org/archive/marx/works/1845/index.htm"
+    ]
+  },
+  {
+    "id": "place-manchester",
+    "type": "place",
+    "name_zh": "曼彻斯特",
+    "name_orig": "Manchester",
+    "aliases": ["Manchester", "曼彻斯特", "切塔姆图书馆"],
+    "country_hist": "大英帝国兰开夏郡",
+    "lat_lng": [53.481, -2.243],
+    "stay_periods": [
+      { "start": 1845, "end": 1845, "label": "1845.07–1845.08 随恩格斯实地考察英国工业中心" }
+    ],
+    "significance": "19世纪世界棉纺工业中心，也是恩格斯长期工作并资助马克思家庭的驻地。1845年夏两人连续六周在切塔姆图书馆靠窗书桌共读英国政治经济学原典，直接奠定《德意志意识形态》的经济史根基。",
+    "addresses": ["切塔姆图书馆（Chetham's Library，至今保留二人当年读书壁龛）"],
+    "citation_urls": ["https://www.marxists.org/archive/marx/bio/marx/lifeandwork.htm"]
+  },
+  {
+    "id": "place-london",
+    "type": "place",
+    "name_zh": "伦敦",
+    "name_orig": "London",
+    "aliases": ["London", "伦敦", "索霍区", "迪恩街28号", "大英博物馆", "梅特兰公园路"],
+    "country_hist": "大英帝国首都",
+    "lat_lng": [51.507, -0.128],
+    "stay_periods": [
+      { "start": 1849, "end": 1883, "label": "1849.08–1883.03 三十四年永久流亡与《资本论》诞生地" }
+    ],
+    "significance": "马克思后半生34年的永久流亡家园与学术工坊。在世界资本主义心脏地带的大英博物馆阅览室数十年如一日研读议会蓝皮书与经济史，写就《雾月十八日》《大纲》《资本论》并领导第一国际。",
+    "addresses": [
+      "索霍区迪恩街 28 号（28 Dean Street, Soho · 1850–1856）",
+      "大英博物馆圆形阅览室（British Museum Reading Room）",
+      "北伦敦格拉夫顿台 9 号（9 Grafton Terrace · 1856–1864）",
+      "圣马丁堂（St. Martin's Hall · 1864 第一国际成立）",
+      "梅特兰公园路 41 号（41 Maitland Park Road · 1875–1883 终老居所）"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Karl-Marx",
+      "https://www.marxists.org/archive/marx/bio/marx/lifeandwork.htm"
+    ]
+  },
+  {
+    "id": "place-hamburg",
+    "type": "place",
+    "name_zh": "汉堡",
+    "name_orig": "Hamburg",
+    "aliases": ["Hamburg", "汉堡", "迈斯纳出版社"],
+    "country_hist": "北德意志邦联 · 自由汉萨城汉堡",
+    "lat_lng": [53.551, 9.994],
+    "stay_periods": [
+      { "start": 1867, "end": 1867, "label": "1867.04 亲赴汉堡交付《资本论》第一卷书稿" }
+    ],
+    "significance": "1867年4月马克思亲自渡海赴汉堡，将《资本论》第一卷手稿交付出版商奥托·迈斯纳；同年9月14日该巨著在此正式初版问世。",
+    "addresses": ["奥托·迈斯纳出版社（Verlag von Otto Meissner）"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1867/index.htm",
+      "https://megadigital.bbaw.de/"
+    ]
+  },
+  {
+    "id": "place-the-hague",
+    "type": "place",
+    "name_zh": "海牙",
+    "name_orig": "Den Haag",
+    "aliases": ["The Hague", "Den Haag", "海牙", "海牙代表大会"],
+    "country_hist": "荷兰王国",
+    "lat_lng": [52.071, 4.301],
+    "stay_periods": [
+      { "start": 1872, "end": 1872, "label": "1872.09 亲自出席第一国际海牙代表大会" }
+    ],
+    "significance": "马克思生平唯一一次亲自出席的第一国际代表大会召开地。大会就无产阶级独立政党与国家问题同巴枯宁派无政府主义者公开决裂，并在会上发表关于部分民主国家和平过渡可能性的著名演说。",
+    "addresses": ["隆巴第街大会会址（Lombardstraat, Den Haag）"],
+    "citation_urls": ["https://www.marxists.org/archive/marx/works/1872/index.htm"]
+  },
+  {
+    "id": "place-karlsbad",
+    "type": "place",
+    "name_zh": "卡尔斯巴德",
+    "name_orig": "Karlsbad",
+    "aliases": ["Karlsbad", "Karlovy Vary", "卡尔斯巴德", "卡罗维发利"],
+    "country_hist": "奥匈帝国波希米亚",
+    "lat_lng": [50.233, 12.871],
+    "stay_periods": [
+      { "start": 1874, "end": 1876, "label": "1874、1875、1876 三度赴波希米亚温泉疗养" }
+    ],
+    "significance": "晚年携幼女埃莉诺三次赴波希米亚温泉疗养（期间受奥地利警方暗中监视），同时与俄国学者马克西姆·科瓦列夫斯基深入交流，直接触发马克思晚年对俄国农村公社与非西方社会形态的浓厚兴趣。",
+    "addresses": ["日耳曼尼亚旅馆（Germania Hotel）"],
+    "citation_urls": ["https://www.marxists.org/archive/marx/bio/marx/lifeandwork.htm"]
+  },
+  {
+    "id": "place-algiers",
+    "type": "place",
+    "name_zh": "阿尔及尔",
+    "name_orig": "Alger",
+    "aliases": ["Algiers", "Alger", "阿尔及尔", "阿尔及利亚"],
+    "country_hist": "法属阿尔及利亚",
+    "lat_lng": [36.754, 3.059],
+    "stay_periods": [
+      { "start": 1882, "end": 1882, "label": "1882.02–1882.05 疗养（一生唯一离开欧洲）" }
+    ],
+    "significance": "燕妮逝世后，重病缠身的马克思为避寒赴北非阿尔及尔疗养两个半月。这是他一生唯一踏出欧洲大陆的旅程，他在致恩格斯与女儿的书信中留下对殖民压迫与阿拉伯平等礼俗的深刻记录。",
+    "addresses": ["穆斯塔法高地维多利亚旅馆（Hôtel Victoria, Mustapha Supérieur）"],
+    "citation_urls": ["https://www.marxists.org/archive/marx/bio/marx/lifeandwork.htm"]
+  },
+  {
+    "id": "place-highgate",
+    "type": "place",
+    "name_zh": "海格特公墓",
+    "name_orig": "Highgate Cemetery",
+    "aliases": ["Highgate", "Highgate Cemetery", "海格特", "海格特公墓"],
+    "country_hist": "大英帝国北伦敦",
+    "lat_lng": [51.567, -0.147],
+    "stay_periods": [{ "start": 1883, "end": 1883, "label": "1883.03.17 安葬与恩格斯致墓前悼词" }],
+    "significance": "1883年3月17日马克思安葬于此，恩格斯在墓前发表著名演说，将其毕生贡献概括为历史唯物主义与剩余价值规律两大科学发现。1956年迁葬东园新墓并立纪念碑，铭刻「全世界无产者，联合起来」与提纲第十一条。",
+    "addresses": ["伦敦北郊海格特公墓东园（Highgate Cemetery East）"],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Karl-Marx",
+      "https://www.marxists.org/archive/marx/works/1883/death/burial.htm"
+    ]
+  }
+]

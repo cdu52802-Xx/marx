@@ -1,0 +1,1047 @@
+[
+  {
+    "id": "person-marx",
+    "type": "person",
+    "name_zh": "卡尔·马克思",
+    "name_orig": "Karl Marx",
+    "aliases": ["马克思", "Karl Marx", "Marx", "卡尔·海因里希·马克思"],
+    "group": "marx",
+    "birth_year": 1818,
+    "death_year": 1883,
+    "main_location_lat_lng": [51.507, -0.128],
+    "main_place_label": "伦敦（生于特里尔）",
+    "role_summary": "哲学家、政治经济学家、历史学家与科学社会主义奠基人",
+    "relation_to_marx": "核心主角",
+    "bio_event_style": [
+      "1818年5月生于普鲁士莱茵省特里尔；先后就读波恩与柏林大学，1841年获耶拿大学哲学博士学位。",
+      "1842–1843年主编科隆《莱茵报》，借林木盗窃法辩论首次直面物质利益问题；1843年与燕妮完婚并流亡巴黎。",
+      "1844年在巴黎与恩格斯开启终身合作，写就《1844年手稿》；1845–1848年在布鲁塞尔奠基历史唯物主义并合著《共产党宣言》。",
+      "1848–1849年返科隆创办《新莱茵报》；革命失败后永久流亡伦敦，在大英博物馆苦研数十载，1867年出版《资本论》第一卷。",
+      "1864–1872年领导第一国际；晚年研读俄国公社与《人类学笔记》，1883年3月14日逝世于伦敦并安葬海格特公墓。"
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/marx/",
+      "https://www.britannica.com/biography/Karl-Marx",
+      "https://megadigital.bbaw.de/"
+    ],
+    "wikidata_id": "Q9061"
+  },
+  {
+    "id": "person-engels",
+    "type": "person",
+    "name_zh": "弗里德里希·恩格斯",
+    "name_orig": "Friedrich Engels",
+    "aliases": ["恩格斯", "Engels", "Friedrich Engels"],
+    "group": "family_comrades",
+    "birth_year": 1820,
+    "death_year": 1895,
+    "main_location_lat_lng": [53.481, -2.243],
+    "main_place_label": "曼彻斯特 / 伦敦",
+    "role_summary": "马克思主义共同创始人、理论战友、《资本论》二三卷编纂者",
+    "relation_to_marx": "39年终身亲密战友与共同作者",
+    "bio_event_style": [
+      "1820年生于普鲁士巴门纺织厂主家庭；1842–1844年赴曼彻斯特实地调研，写就《国民经济学批判大纲》与《英国工人阶级状况》。",
+      "1844年8月在巴黎摄政咖啡馆与马克思会晤十日，此后合著《神圣家族》《德意志意识形态》与《共产党宣言》。",
+      "1850–1869年重返曼彻斯特家族棉纺厂任职，长期以微薄收入接济马克思一家，保障《资本论》写作得以维系。",
+      "1883年马克思逝世后耗时十二载整理出版《资本论》第二卷（1885）与第三卷（1894），并著《家庭、私有制和国家的起源》。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Friedrich-Engels",
+      "https://www.marxists.org/archive/marx/bio/engels/en-1893.htm"
+    ],
+    "wikidata_id": "Q34787"
+  },
+  {
+    "id": "person-jenny-marx",
+    "type": "person",
+    "name_zh": "燕妮·冯·威斯特华伦",
+    "name_orig": "Jenny von Westphalen",
+    "aliases": ["燕妮", "燕妮·马克思", "Jenny Marx", "Jenny von Westphalen"],
+    "group": "family_comrades",
+    "birth_year": 1814,
+    "death_year": 1881,
+    "main_location_lat_lng": [51.507, -0.128],
+    "main_place_label": "特里尔 / 伦敦",
+    "role_summary": "马克思终身伴侣、手稿誊抄秘书、戏剧评论家与政治协作者",
+    "relation_to_marx": "妻子、秘书与风雨同舟的政治伴侣",
+    "bio_event_style": [
+      "1814年生于普鲁士贵族家庭；1836年冲破门第阻隔与青年马克思秘密订婚，1843年6月在巴特克罗伊茨纳赫完婚。",
+      "伴随马克思历经巴黎、布鲁塞尔、科隆与伦敦索霍区的流亡与赤贫，承受三名幼子早夭之痛仍坚定支持其著述。",
+      "马克思字迹极为潦草，燕妮常年担任其手稿誊抄与对外通信秘书，并撰写剧评与流亡回忆录《动荡生活中的简短素描》。",
+      "1881年12月2日病逝于伦敦梅特兰公园路，对晚年马克思造成沉重打击。"
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/bio/family/jenny/index.htm",
+      "https://www.fes.de/museum-karl-marx-haus"
+    ],
+    "wikidata_id": "Q57207"
+  },
+  {
+    "id": "person-heinrich-marx",
+    "type": "person",
+    "name_zh": "海因里希·马克思",
+    "name_orig": "Heinrich Marx",
+    "aliases": ["海因里希", "Heinrich Marx", "马克思之父"],
+    "group": "family_comrades",
+    "birth_year": 1777,
+    "death_year": 1838,
+    "main_location_lat_lng": [49.756, 6.641],
+    "main_place_label": "特里尔",
+    "role_summary": "特里尔启蒙主义律师、卡尔·马克思生父",
+    "relation_to_marx": "生父与早期启蒙思想引路人",
+    "bio_event_style": [
+      "1777年生于拉比世家，深浸伏尔泰、卢梭与莱辛启蒙理性传统，曾任特里尔高等法院律师公会会长。",
+      "因普鲁士1815年兼并莱茵省后实施针对犹太人的公职禁令，被迫于1817年前后受洗改宗新教以保住律师职业。",
+      "1835–1838年间与在波恩和柏林求学的马克思频繁通信，既忧虑其挥霍与健康，也见证了儿子转向黑格尔哲学的思想剧变。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Karl-Marx",
+      "https://www.fes.de/museum-karl-marx-haus"
+    ]
+  },
+  {
+    "id": "person-ludwig-westphalen",
+    "type": "person",
+    "name_zh": "路德维希·冯·威斯特华伦",
+    "name_orig": "Ludwig von Westphalen",
+    "aliases": ["威斯特华伦", "Ludwig von Westphalen"],
+    "group": "family_comrades",
+    "birth_year": 1770,
+    "death_year": 1842,
+    "main_location_lat_lng": [49.756, 6.641],
+    "main_place_label": "特里尔",
+    "role_summary": "开明普鲁士枢密顾问、马克思少年启蒙导师与岳父",
+    "relation_to_marx": "岳父与最早引介圣西门社会主义的导师",
+    "bio_event_style": [
+      "1770年生于贵族家庭，任普鲁士特里尔行政委员会顾问，精通拉丁文、希腊文与英国文学。",
+      "常与少年马克思在特里尔城郊散步，背诵荷马史诗与莎士比亚戏剧，并最早向他介绍法国圣西门派的社会主义理想。",
+      "1841年马克思将博士论文满怀深情地题献给这位「慈父般的朋友」，以铭记其思想启蒙之恩。"
+    ],
+    "citation_urls": [
+      "https://www.fes.de/museum-karl-marx-haus",
+      "https://www.marxists.org/archive/marx/works/1841/dr-theses/index.htm"
+    ]
+  },
+  {
+    "id": "person-eleanor-marx",
+    "type": "person",
+    "name_zh": "埃莉诺·马克思",
+    "name_orig": "Eleanor Marx",
+    "aliases": ["埃莉诺", "图西", "Eleanor Marx", "Tussy"],
+    "group": "family_comrades",
+    "birth_year": 1855,
+    "death_year": 1898,
+    "main_location_lat_lng": [51.507, -0.128],
+    "main_place_label": "伦敦",
+    "role_summary": "马克思幼女、英国社会主义活动家、工运组织者与文学译者",
+    "relation_to_marx": "幼女、晚年贴身助手与英文译介者",
+    "bio_event_style": [
+      "1855年生于伦敦索霍区迪恩街28号；自幼出入大英博物馆与第一国际会议，成长为马克思晚年最得力的研究助手。",
+      "1874–1876年陪伴父亲三赴卡尔斯巴德疗养，协助整理书信与文献资料。",
+      "1880年代投身英国新工会运动与社会主义联盟，参与领导1889年伦敦码头工人大罢工，并将《包法利夫人》与易卜生戏剧译介至英语世界。"
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/eleanor-marx/index.htm",
+      "https://www.britannica.com/biography/Eleanor-Marx"
+    ]
+  },
+  {
+    "id": "person-liebknecht",
+    "type": "person",
+    "name_zh": "威廉·李卜克内西",
+    "name_orig": "Wilhelm Liebknecht",
+    "aliases": ["李卜克内西", "Wilhelm Liebknecht"],
+    "group": "family_comrades",
+    "birth_year": 1826,
+    "death_year": 1900,
+    "main_location_lat_lng": [51.34, 12.375],
+    "main_place_label": "莱比锡 / 柏林",
+    "role_summary": "德国社会民主工党共同创始人、流亡伦敦时期战友",
+    "relation_to_marx": "流亡伦敦追随者与德国工人政党创建人",
+    "bio_event_style": [
+      "1848年投身巴登革命起义，失败后流亡伦敦（1850–1862），每日造访马克思家学习政治经济学与国际工人运动。",
+      "1862年返德，1869年与倍倍尔在爱森纳赫创立德国社会民主工党，成为马克思思想在德语世界的主要传播者。",
+      "1875年推动与拉萨尔派合并起草《哥达纲领》，引发马克思撰写严厉理论文献《哥达纲领批判》。"
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/liebknecht-w/index.htm",
+      "https://www.britannica.com/biography/Wilhelm-Liebknecht"
+    ]
+  },
+  {
+    "id": "person-epicurus",
+    "type": "person",
+    "name_zh": "伊壁鸠鲁",
+    "name_orig": "Epicurus",
+    "aliases": ["伊壁鸠鲁", "Epicurus", "Epikur"],
+    "group": "sources_philosophy",
+    "birth_year": -341,
+    "death_year": -270,
+    "main_location_lat_lng": [37.984, 23.728],
+    "main_place_label": "雅典",
+    "role_summary": "古希腊唯物主义哲学家、原子偏斜学说提出者",
+    "relation_to_marx": "1841年博士论文核心研究对象，启发马克思关于自由与决定论的反思",
+    "bio_event_style": [
+      "前341年生于萨摩斯岛，前306年在雅典创立「花园」学派，发展古希腊原子论唯物主义。",
+      "提出原子在虚空下落中会产生偶然「偏斜（clinamen）」，以此在物质必然性中为人的自由意志开辟空间。",
+      "青年马克思在1841年博士论文中盛赞其为「最伟大的希腊启蒙思想家」，借其反抗宿命论与宗教迷信。"
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/epicurus/",
+      "https://www.marxists.org/archive/marx/works/1841/dr-theses/index.htm"
+    ]
+  },
+  {
+    "id": "person-aristotle",
+    "type": "person",
+    "name_zh": "亚里士多德",
+    "name_orig": "Aristotle",
+    "aliases": ["亚里士多德", "Aristotle", "Aristoteles"],
+    "group": "sources_philosophy",
+    "birth_year": -384,
+    "death_year": -322,
+    "main_location_lat_lng": [37.984, 23.728],
+    "main_place_label": "雅典",
+    "role_summary": "古希腊哲学集大成者，最早分析商品交换价值形式与「家政学 vs 货殖术」",
+    "relation_to_marx": "马克思尊为「古代最伟大的思想家」，《资本论》第一章直接征引其价值形式分析",
+    "bio_event_style": [
+      "前384年生于斯塔吉拉，在雅典创立吕克昂学园，著有《尼各马可伦理学》《政治学》等百科全书式著作。",
+      "在《尼各马可伦理学》中首次追问「5张床=1间屋」的通约性难题，但受限于古希腊奴隶制未能发现人类抽象劳动。",
+      "在《政治学》中区分以使用价值为目的的「家政学」与无限增殖货币的「货殖术」，深刻启发马克思的资本流通公式 M–C–M'。"
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/aristotle/",
+      "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm"
+    ]
+  },
+  {
+    "id": "person-hegel",
+    "type": "person",
+    "name_zh": "格奥尔格·威廉·弗里德里希·黑格尔",
+    "name_orig": "Georg Wilhelm Friedrich Hegel",
+    "aliases": ["黑格尔", "Hegel", "G. W. F. Hegel"],
+    "group": "sources_philosophy",
+    "birth_year": 1770,
+    "death_year": 1831,
+    "main_location_lat_lng": [52.518, 13.394],
+    "main_place_label": "柏林",
+    "role_summary": "德国古典唯心主义集大成者、辩证法体系创立人",
+    "relation_to_marx": "德国古典哲学首要渊源；马克思既批判颠倒其唯心主义，又终生珍视其辩证法「合理内核」",
+    "bio_event_style": [
+      "1770年生于斯图加特，1807年发表《精神现象学》，提出主奴辩证法、外化与历史理性进程。",
+      "1818年起执教柏林大学并发表《法哲学原理》（1821），主张国家是伦理理念的现实化，高于市民社会。",
+      "1831年逝世后学派分裂为老年与青年黑格尔派；马克思在《资本论》第二版跋中坦言公开承认自己是这位大思想家的学生，把倒立的辩证法重新正立过来。"
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/hegel/",
+      "https://plato.stanford.edu/entries/marx/"
+    ],
+    "wikidata_id": "Q9235"
+  },
+  {
+    "id": "person-feuerbach",
+    "type": "person",
+    "name_zh": "路德维希·费尔巴哈",
+    "name_orig": "Ludwig Feuerbach",
+    "aliases": ["费尔巴哈", "Feuerbach", "Ludwig Feuerbach"],
+    "group": "sources_philosophy",
+    "birth_year": 1804,
+    "death_year": 1872,
+    "main_location_lat_lng": [49.452, 11.077],
+    "main_place_label": "布鲁克贝格 / 纽伦堡",
+    "role_summary": "德国人本主义唯物论哲学家、宗教异化批判先驱",
+    "relation_to_marx": "打破黑格尔唯心主义魔咒的关键桥梁，后在《提纲》与《德意志意识形态》中遭马克思超越",
+    "bio_event_style": [
+      "1804年生于兰茨胡特，早年师从黑格尔，1839年起公开转向感性唯物主义。",
+      "1841年出版《基督教的本质》，提出「神学的秘密是人类学」——上帝是人类类本质的自我异化投射。",
+      "1843年发表《未来哲学原理》，极大震撼青年马克思；但马克思1845年批判其「直观的唯物主义」忽视了革命实践与具体历史关系。"
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/ludwig-feuerbach/",
+      "https://www.marxists.org/archive/marx/works/1845/theses/index.htm"
+    ],
+    "wikidata_id": "Q76422"
+  },
+  {
+    "id": "person-gans",
+    "type": "person",
+    "name_zh": "爱德华·甘斯",
+    "name_orig": "Eduard Gans",
+    "aliases": ["甘斯", "Eduard Gans"],
+    "group": "sources_philosophy",
+    "birth_year": 1797,
+    "death_year": 1839,
+    "main_location_lat_lng": [52.518, 13.394],
+    "main_place_label": "柏林",
+    "role_summary": "柏林大学自由派黑格尔主义法学家、马克思在柏林的法哲学导师",
+    "relation_to_marx": "柏林大学授业恩师，将黑格尔法哲学与圣西门社会问题批判结合并传授给马克思",
+    "bio_event_style": [
+      "1797年生于柏林，为黑格尔生前最负盛名的法学继承人，主张用历史辩证法对抗萨维尼保守的历史法学派。",
+      "1836–1839年在柏林大学讲授刑法与普鲁士邦法，马克思连续选修其课程并深受其对贫困与「联合体」问题的关注影响。",
+      "1839年英年早逝，促使马克思进一步向激进青年黑格尔派靠拢。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Karl-Marx",
+      "https://www.fes.de/museum-karl-marx-haus"
+    ]
+  },
+  {
+    "id": "person-adam-smith",
+    "type": "person",
+    "name_zh": "亚当·斯密",
+    "name_orig": "Adam Smith",
+    "aliases": ["亚当·斯密", "斯密", "Adam Smith"],
+    "group": "sources_economy",
+    "birth_year": 1723,
+    "death_year": 1790,
+    "main_location_lat_lng": [55.953, -3.188],
+    "main_place_label": "爱丁堡 / 格拉斯哥",
+    "role_summary": "英国古典政治经济学奠基人、《国富论》作者",
+    "relation_to_marx": "马克思政治经济学批判的核心古典起点之一，1844年巴黎笔记起系统研读与批判",
+    "bio_event_style": [
+      "1723年生于苏格兰柯卡尔迪，1759年著《道德情操论》，1776年出版《国富论》，系统奠定劳动分工与现代经济学框架。",
+      "初步提出劳动是财富与价值的源泉，并划分地主、资本家、工人三大社会阶级。",
+      "马克思1844年在巴黎精读《国富论》，肯定其以劳动界定价值的洞见，同时批判其将资本主义分工自然化及「斯密教条」混淆商品价值构成。"
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/smith-moral-political/",
+      "https://www.marxists.org/archive/marx/works/1844/manuscripts/preface.htm"
+    ]
+  },
+  {
+    "id": "person-ricardo",
+    "type": "person",
+    "name_zh": "大卫·李嘉图",
+    "name_orig": "David Ricardo",
+    "aliases": ["李嘉图", "大卫·李嘉图", "David Ricardo"],
+    "group": "sources_economy",
+    "birth_year": 1772,
+    "death_year": 1823,
+    "main_location_lat_lng": [51.507, -0.128],
+    "main_place_label": "伦敦",
+    "role_summary": "英国古典政治经济学完成者、劳动价值论核心奠基人",
+    "relation_to_marx": "马克思在经济学领域最敬重也最深入解剖的古典大师，《剩余价值理论》以巨量篇幅批判继承其学说",
+    "bio_event_style": [
+      "1772年生于伦敦，1817年出版《政治经济学及赋税原理》，明确提出商品价值由生产所需劳动时间决定。",
+      "坦率揭示工资与利润之间的反向对立关系以及地租与资本积累的张力，被马克思赞为古典经济学科学诚实的巅峰。",
+      "马克思指出其致命盲点在于未区分「劳动」与「劳动力」及未区分剩余价值与平均利润，因而无法解开等价交换下的利润来源之谜。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/David-Ricardo",
+      "https://plato.stanford.edu/entries/marx/"
+    ]
+  },
+  {
+    "id": "person-saint-simon",
+    "type": "person",
+    "name_zh": "克劳德-昂利·圣西门",
+    "name_orig": "Henri de Saint-Simon",
+    "aliases": ["圣西门", "Saint-Simon", "Henri de Saint-Simon"],
+    "group": "sources_socialism",
+    "birth_year": 1760,
+    "death_year": 1825,
+    "main_location_lat_lng": [48.857, 2.352],
+    "main_place_label": "巴黎",
+    "role_summary": "法国空想社会主义先驱、工业社会与阶级分析先行者",
+    "relation_to_marx": "三大空想社会主义渊源之一，马克思早在特里尔少年时代即经岳父威斯特华伦接触其思想",
+    "bio_event_style": [
+      "1760年生于法国贵族世家，参与美国独立战争，1810年代起系统论述工业社会取代封建神学体系的历史必然性。",
+      "提出政治是关于生产的科学，预言未来社会将从「对人的统治」过渡为「对物的管理」。",
+      "马克思与恩格斯赞誉其天才的历史眼光，同时批判其寄望开明资本家与学者自上而下施舍改革的空想性。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Henri-de-Saint-Simon",
+      "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch03.htm"
+    ]
+  },
+  {
+    "id": "person-fourier",
+    "type": "person",
+    "name_zh": "夏尔·傅立叶",
+    "name_orig": "Charles Fourier",
+    "aliases": ["傅立叶", "Charles Fourier", "Fourier"],
+    "group": "sources_socialism",
+    "birth_year": 1772,
+    "death_year": 1837,
+    "main_location_lat_lng": [48.857, 2.352],
+    "main_place_label": "里昂 / 巴黎",
+    "role_summary": "法国空想社会主义者、资本主义文明批判与妇女解放先声",
+    "relation_to_marx": "以辛辣讽刺解剖资产阶级商业欺诈与「妇女解放尺度」，深受马克思恩格斯推崇",
+    "bio_event_style": [
+      "1772年生于贝桑松，长期供职商业部门，目睹谷物囤积与商业欺诈后写就《四种运动论》（1808）等名著。",
+      "首创「文明制度在恶性循环中运动」的辩证批判，并提出「妇女解放的程度是衡量普遍解放的天然尺度」。",
+      "设计和谐协作公社「法朗吉（Phalanstère）」；马克思批评其空想蓝图，却高度继承其关于消除强制分工、让劳动成为乐事的洞见。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Charles-Fourier",
+      "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch03.htm"
+    ]
+  },
+  {
+    "id": "person-owen",
+    "type": "person",
+    "name_zh": "罗伯特·欧文",
+    "name_orig": "Robert Owen",
+    "aliases": ["欧文", "罗伯特·欧文", "Robert Owen"],
+    "group": "sources_socialism",
+    "birth_year": 1771,
+    "death_year": 1858,
+    "main_location_lat_lng": [55.664, -3.782],
+    "main_place_label": "新拉纳克 / 伦敦",
+    "role_summary": "英国空想社会主义者、合作社运动与工厂法改革先驱",
+    "relation_to_marx": "三大空想社会主义渊源之一，其新拉纳克教育与生产结合实验被《资本论》称为未来教育萌芽",
+    "bio_event_style": [
+      "1771年生于威尔士，1800年起在新拉纳克棉纺厂推行缩短工时、废除童工与免费幼儿教育，证明善待工人与生产效率并不矛盾。",
+      "1825年倾尽家财在美国印第安纳创立「新和谐公社」，实验失败后回到英国投身合作社与全国工会运动。",
+      "马克思在《关于费尔巴哈的提纲》第三条反思其「环境决定论」（教育者本人也必受教育），同时高度评价其在合作工厂上的历史先导意义。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Robert-Owen",
+      "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch03.htm"
+    ]
+  },
+  {
+    "id": "person-bauer",
+    "type": "person",
+    "name_zh": "布鲁诺·鲍威尔",
+    "name_orig": "Bruno Bauer",
+    "aliases": ["鲍威尔", "布鲁诺·鲍威尔", "Bruno Bauer"],
+    "group": "young_hegelians",
+    "birth_year": 1809,
+    "death_year": 1882,
+    "main_location_lat_lng": [52.518, 13.394],
+    "main_place_label": "柏林 / 波恩",
+    "role_summary": "青年黑格尔派核心领袖、神学批判家",
+    "relation_to_marx": "早年亲密挚友与学术引路人，1843–1845年在《论犹太人问题》与《神圣家族》中彻底思想决裂",
+    "bio_event_style": [
+      "1809年生于艾森贝格，柏林「博士俱乐部」灵魂人物，以激进《福音书》历史批判闻名，1842年遭波恩大学解职。",
+      "早期力邀马克思赴波恩任教并合办激进期刊，却因普鲁士当局打压双双断绝学院前程。",
+      "1843年后转向极端「自我意识」精英哲学，贬斥现实群众运动；马克思在《论犹太人问题》与《神圣家族》中对其进行尖锐清算。"
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/bauer/",
+      "https://www.marxists.org/archive/marx/works/1845/holy-family/index.htm"
+    ]
+  },
+  {
+    "id": "person-stirner",
+    "type": "person",
+    "name_zh": "麦克斯·施蒂纳",
+    "name_orig": "Max Stirner",
+    "aliases": ["施蒂纳", "Max Stirner", "Stirner"],
+    "group": "young_hegelians",
+    "birth_year": 1806,
+    "death_year": 1856,
+    "main_location_lat_lng": [52.518, 13.394],
+    "main_place_label": "柏林",
+    "role_summary": "青年黑格尔派极端个人主义与唯我论哲学家",
+    "relation_to_marx": "《唯一者及其所有物》倒逼马克思彻底告别费尔巴哈「抽象类本质」，成为《德意志意识形态》最大篇幅论战对象",
+    "bio_event_style": [
+      "1806年生于拜罗伊特，本名约翰·卡斯帕·施密特，活跃于柏林青年黑格尔派「自由人」沙龙。",
+      "1844年底发表《唯一者及其所有物》，宣布国家、神、人类乃至费尔巴哈的「人」都是压迫个体的「幽灵」。",
+      "其犀利发难促使马克思恩格斯在《德意志意识形态》中彻底转向「现实的、从事物质生产的个人」，完成历史唯物主义定型。"
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/max-stirner/",
+      "https://www.marxists.org/archive/marx/works/1845/german-ideology/index.htm"
+    ],
+    "wikidata_id": "Q76725"
+  },
+  {
+    "id": "person-ruge",
+    "type": "person",
+    "name_zh": "阿诺德·卢格",
+    "name_orig": "Arnold Ruge",
+    "aliases": ["卢格", "Arnold Ruge"],
+    "group": "young_hegelians",
+    "birth_year": 1802,
+    "death_year": 1880,
+    "main_location_lat_lng": [51.05, 13.738],
+    "main_place_label": "德累斯顿 / 巴黎",
+    "role_summary": "青年黑格尔派出版家、《德法年鉴》联合主编",
+    "relation_to_marx": "引领马克思赴巴黎创办《德法年鉴》，旋即因自由民主派与共产主义路线分歧决裂",
+    "bio_event_style": [
+      "1802年生于吕根岛，先后创办《哈雷年鉴》与《德国年鉴》，成为青年黑格尔派重要阵地。",
+      "1843年与马克思公开通信并共赴巴黎筹办《德法年鉴》，1844年2月刊发马克思两篇标志性转折论文。",
+      "同年夏因马克思支持西里西亚纺织工人起义并走向共产主义，卢格坚持资产阶级激进民主立场，两人彻底分道扬镳。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Arnold-Ruge",
+      "https://www.marxists.org/archive/marx/works/1843/letters/43_09.htm"
+    ]
+  },
+  {
+    "id": "person-hess",
+    "type": "person",
+    "name_zh": "摩西·赫斯",
+    "name_orig": "Moses Hess",
+    "aliases": ["赫斯", "摩西·赫斯", "Moses Hess"],
+    "group": "young_hegelians",
+    "birth_year": 1812,
+    "death_year": 1875,
+    "main_location_lat_lng": [50.938, 6.96],
+    "main_place_label": "科隆 / 巴黎",
+    "role_summary": "德国早期哲学社会主义者、《莱茵报》发起人之一",
+    "relation_to_marx": "最早将共产主义与「金钱异化」议题引介给马克思与恩格斯，后在《德意志意识形态》中遭批判",
+    "bio_event_style": [
+      "1812年生于波恩，1841年初遇23岁马克思即惊叹其结合了卢梭、伏尔泰、莱辛与黑格尔之才。",
+      "参与创办科隆《莱茵报》，并写就《论金钱的本质》，启发恩格斯转向共产主义及马克思《论犹太人问题》的货币批判。",
+      "1845年后成为「真正的社会主义」代表，被马克思恩格斯在《德意志意识形态》与《共产党宣言》中批评为感伤词句社会主义。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Moses-Hess",
+      "https://www.marxists.org/archive/marx/works/1845/german-ideology/index.htm"
+    ]
+  },
+  {
+    "id": "person-proudhon",
+    "type": "person",
+    "name_zh": "皮埃尔-约瑟夫·普鲁东",
+    "name_orig": "Pierre-Joseph Proudhon",
+    "aliases": ["普鲁东", "Proudhon", "Pierre-Joseph Proudhon"],
+    "group": "contemporaries_rivals",
+    "birth_year": 1809,
+    "death_year": 1865,
+    "main_location_lat_lng": [48.857, 2.352],
+    "main_place_label": "巴黎",
+    "role_summary": "法国互助主义与无政府主义先驱、《什么是所有权》作者",
+    "relation_to_marx": "早期深受青年马克思赞赏，1847年因《哲学的贫困》展开政治经济学与辩证法全面论战",
+    "bio_event_style": [
+      "1809年生于贝桑松贫寒手工业家庭，1840年出版《什么是所有权》，喊出震动欧洲的「财产就是盗窃」。",
+      "1844–1845年与流亡巴黎的马克思彻夜长谈黑格尔哲学；1846年婉拒参加共产主义通讯委员会，发表《贫困的哲学》。",
+      "1847年马克思以法文发表《哲学的贫困》系统批驳其保留商品生产与小私有制的「人民银行」改良幻想；其追随者在第一国际初期仍是马克思主要对手。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Pierre-Joseph-Proudhon",
+      "https://www.marxists.org/archive/marx/works/1847/poverty-philosophy/index.htm"
+    ],
+    "wikidata_id": "Q5749"
+  },
+  {
+    "id": "person-bakunin",
+    "type": "person",
+    "name_zh": "米哈伊尔·巴枯宁",
+    "name_orig": "Mikhail Bakunin",
+    "aliases": ["巴枯宁", "Bakunin", "Mikhail Bakunin"],
+    "group": "contemporaries_rivals",
+    "birth_year": 1814,
+    "death_year": 1876,
+    "main_location_lat_lng": [46.204, 6.143],
+    "main_place_label": "日内瓦 / 瑞士",
+    "role_summary": "俄国革命无政府主义领袖、第一国际核心论敌",
+    "relation_to_marx": "1840年代初识于巴黎，1868–1872年在第一国际围绕国家、权威与政党路线激烈交锋，于海牙大会决裂",
+    "bio_event_style": [
+      "1814年生于俄国特维尔贵族家庭，1842年发表《德国的反动》，提出「破坏的激情也是创造的激情」。",
+      "投身1848–1849年德累斯顿起义被捕流放西伯利亚，1861年传奇越狱逃至伦敦，曾着手将《资本论》译为俄文。",
+      "1868年率秘密组织加入第一国际，激烈反对建立无产阶级政党与过渡期国家（在《国家制度和无政府状态》中预言红色官僚），1872年海牙大会遭开除出国际。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Mikhail-Bakunin",
+      "https://www.marxists.org/reference/archive/bakunin/index.htm"
+    ],
+    "wikidata_id": "Q27645"
+  },
+  {
+    "id": "person-lassalle",
+    "type": "person",
+    "name_zh": "费迪南德·拉萨尔",
+    "name_orig": "Ferdinand Lassalle",
+    "aliases": ["拉萨尔", "Lassalle", "Ferdinand Lassalle"],
+    "group": "contemporaries_rivals",
+    "birth_year": 1825,
+    "death_year": 1864,
+    "main_location_lat_lng": [52.518, 13.394],
+    "main_place_label": "柏林",
+    "role_summary": "全德工人联合会创始人、国家社会主义代表人物",
+    "relation_to_marx": "1848革命相识并曾协助《资本论》前期出版，但因其国家资助合作社与「工资铁律」遭马克思《哥达纲领批判》痛击",
+    "bio_event_style": [
+      "1825年生于布雷斯劳，1848年在莱茵省结识马克思，1859年协助马克思在柏林出版《政治经济学批判》第一分册。",
+      "1863年创立全德工人联合会，主张以「工资铁律」否定工会经济斗争，转而争取普选权并依托普鲁士国家信贷建立生产合作社，暗中与俾斯麦接触。",
+      "1864年因情场决斗身亡，其思想余绪深深影响1875年《哥达纲领》草案，促使马克思写下经典批判文献。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Ferdinand-Lassalle",
+      "https://www.marxists.org/archive/marx/works/1875/gotha/index.htm"
+    ],
+    "wikidata_id": "Q75784"
+  },
+  {
+    "id": "person-bebel",
+    "type": "person",
+    "name_zh": "奥古斯特·倍倍尔",
+    "name_orig": "August Bebel",
+    "aliases": ["倍倍尔", "August Bebel"],
+    "group": "contemporaries_rivals",
+    "birth_year": 1840,
+    "death_year": 1913,
+    "main_location_lat_lng": [51.34, 12.375],
+    "main_place_label": "莱比锡 / 柏林",
+    "role_summary": "德国社会民主党卓越领袖、帝国议会工人代言人",
+    "relation_to_marx": "与李卜克内西共创爱森纳赫派并长期与马克思恩格斯通信，1875年收到恩格斯著名的哥达纲领批判长信",
+    "bio_event_style": [
+      "1840年生于科隆军营贫困家庭，车工出身，1869年与李卜克内西共同创建德国社会民主工党。",
+      "1871年在德国帝国议会公开声援巴黎公社而以叛国罪入狱两年，确立其工人领袖威望。",
+      "1879年发表名著《妇女与社会主义》，在俾斯麦《反社会党人法》高压下率党成长为德国第一大党。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/August-Bebel",
+      "https://www.marxists.org/archive/bebel/index.htm"
+    ]
+  },
+  {
+    "id": "person-zasulich",
+    "type": "person",
+    "name_zh": "维拉·查苏利奇",
+    "name_orig": "Vera Zasulich",
+    "aliases": ["查苏利奇", "维拉·查苏利奇", "Vera Zasulich"],
+    "group": "contemporaries_rivals",
+    "birth_year": 1849,
+    "death_year": 1919,
+    "main_location_lat_lng": [46.204, 6.143],
+    "main_place_label": "日内瓦 / 圣彼得堡",
+    "role_summary": "俄国革命家、劳动解放社创始人之一",
+    "relation_to_marx": "1881年2月致信马克思询问俄国农村公社命运，触发马克思写就极具颠覆性的四份复信草稿",
+    "bio_event_style": [
+      "1849年生于俄国斯摩棱斯克省，1878年因枪击虐待政治犯的圣彼得堡市长而在公开陪审团审判中获判无罪，轰动全欧。",
+      "1881年2月自日内瓦致信伦敦的马克思，追问俄国传统农村公社（obshchina）究竟必然解体还是可直接成为社会主义支点。",
+      "马克思为此倾注极大心血拟定四稿复信，留下晚年突破单线欧洲中心史观的最珍贵文献；1883年她与普列汉诺夫共创俄国首个马克思主义团体「劳动解放社」。"
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1881/zasulich/index.htm",
+      "https://www.britannica.com/biography/Vera-Ivanovna-Zasulich"
+    ]
+  },
+  {
+    "id": "person-morgan",
+    "type": "person",
+    "name_zh": "路易斯·亨利·摩尔根",
+    "name_orig": "Lewis Henry Morgan",
+    "aliases": ["摩尔根", "Lewis Henry Morgan"],
+    "group": "contemporaries_rivals",
+    "birth_year": 1818,
+    "death_year": 1881,
+    "main_location_lat_lng": [43.157, -77.609],
+    "main_place_label": "罗切斯特（美国纽约州）",
+    "role_summary": "美国人类学奠基人、《古代社会》作者",
+    "relation_to_marx": "1877年《古代社会》成为晚年马克思《人类学笔记》的核心研读文本，并直接催生恩格斯《家庭、私有制和国家的起源》",
+    "bio_event_style": [
+      "1818年生于美国纽约州，长期深入易洛魁印第安部落开展田野调查，系统研究氏族、亲属制度与原始共有制。",
+      "1877年出版《古代社会》，以物质生活资料生产方式与氏族解体解释人类史前史，不期而然印证了唯物史观。",
+      "1880–1881年晚年马克思逐页摘录并批注其书（收入《人类学笔记》），感叹现代社会将在更高形式上复活古代氏族的自由、平等与博爱。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Lewis-Henry-Morgan",
+      "https://www.marxists.org/archive/marx/works/1881/ethnographical-notebooks/index.htm"
+    ]
+  },
+  {
+    "id": "person-kautsky",
+    "type": "person",
+    "name_zh": "卡尔·考茨基",
+    "name_orig": "Karl Kautsky",
+    "aliases": ["考茨基", "Karl Kautsky"],
+    "group": "contemporaries_rivals",
+    "birth_year": 1854,
+    "death_year": 1938,
+    "main_location_lat_lng": [52.518, 13.394],
+    "main_place_label": "斯图加特 / 柏林",
+    "role_summary": "第二国际首席理论家、《新时代》主编、《剩余价值理论》首版编者",
+    "relation_to_marx": "1881年拜访晚年马克思，马克思逝世后协助恩格斯整理文稿并主编《剩余价值理论》（1905–1910）",
+    "bio_event_style": [
+      "1854年生于布拉格，1881年赴伦敦拜谒马克思与恩格斯，1883年创办第二国际核心理论期刊《新时代》。",
+      "起草1891年德国社民党《爱尔福特纲领》理论部分，使马克思主义成为欧洲工人政党主导思想，并首次编纂出版马克思《剩余价值理论》。",
+      "一战后因「超帝国主义论」与对十月革命无产阶级专政的批评，与列宁爆发激烈理论论战。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Karl-Kautsky",
+      "https://www.marxists.org/archive/kautsky/index.htm"
+    ]
+  },
+  {
+    "id": "person-hyndman",
+    "type": "person",
+    "name_zh": "亨利·迈尔斯·海德门",
+    "name_orig": "Henry Mayers Hyndman",
+    "aliases": ["海德门", "Henry Hyndman", "Hyndman"],
+    "group": "contemporaries_rivals",
+    "birth_year": 1842,
+    "death_year": 1921,
+    "main_location_lat_lng": [51.507, -0.128],
+    "main_place_label": "伦敦",
+    "role_summary": "英国社会民主联盟创始人，最早在英语世界普及《资本论》的活动家",
+    "relation_to_marx": "1880–1881年常访晚年马克思，因1881年出版《全民英国》大段引用《资本论》却未署名马克思而遭绝交",
+    "bio_event_style": [
+      "1842年生于伦敦富裕家庭，1880年赴美航程中读完法文版《资本论》深受震撼，回伦敦后频繁拜访晚年马克思。",
+      "1881年创立英国民主联盟（后改名社会民主联盟），发表《全民英国》转述《资本论》核心思想却隐去马克思大名，激怒马克思与恩格斯。",
+      "虽与马克思决裂，但长期推动马克思主义在英国工运中的早期传播。"
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/hyndman/index.htm",
+      "https://www.britannica.com/biography/Henry-Mayers-Hyndman"
+    ],
+    "wikidata_id": "Q548271"
+  },
+  {
+    "id": "person-plekhanov",
+    "type": "person",
+    "name_zh": "格奥尔基·普列汉诺夫",
+    "name_orig": "Georgi Plekhanov",
+    "aliases": ["普列汉诺夫", "Plekhanov", "Georgi Plekhanov"],
+    "group": "successors",
+    "birth_year": 1856,
+    "death_year": 1918,
+    "main_location_lat_lng": [46.204, 6.143],
+    "main_place_label": "日内瓦 / 圣彼得堡",
+    "role_summary": "「俄国马克思主义之父」、劳动解放社创始人",
+    "relation_to_marx": "最早将马克思主义系统引入俄国并创造「辩证唯物主义」术语",
+    "bio_event_style": [
+      "1856年生于俄国坦波夫省，早年为民粹派骨干，1883年流亡日内瓦期间与查苏利奇创立「劳动解放社」。",
+      "1895年发表《论一元论历史观之发展》，系统阐发历史唯物主义与个人在历史上的作用，深刻启蒙青年列宁。",
+      "1903年后归属孟什维克派，与列宁在俄国革命阶段论与党组织原则上产生严重分歧。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Georgy-Valentinovich-Plekhanov",
+      "https://www.marxists.org/archive/plekhanov/index.htm"
+    ]
+  },
+  {
+    "id": "person-labriola",
+    "type": "person",
+    "name_zh": "安东尼奥·拉布里奥拉",
+    "name_orig": "Antonio Labriola",
+    "aliases": ["拉布里奥拉", "Antonio Labriola"],
+    "group": "successors",
+    "birth_year": 1843,
+    "death_year": 1904,
+    "main_location_lat_lng": [41.903, 12.496],
+    "main_place_label": "罗马",
+    "role_summary": "意大利马克思主义哲学奠基人、「实践哲学」概念先驱",
+    "relation_to_marx": "与晚年恩格斯频繁通信，开创反实证主义、反经济宿命论的意大利马克思主义传统，直接启发葛兰西",
+    "bio_event_style": [
+      "1843年生于意大利卡西诺，任罗马大学教授，1890年代起与恩格斯长期通信探讨历史唯物主义方法论。",
+      "1895–1898年发表《关于唯物主义历史观的论文》，把马克思主义界定为独立的「实践哲学（filosofia della praxis）」。",
+      "坚决反对把经济基础庸俗化为机械因果决定论，直接开启克罗齐的反思与葛兰西《狱中札记》的思想脉络。"
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/labriola/index.htm",
+      "https://www.britannica.com/biography/Antonio-Labriola"
+    ],
+    "wikidata_id": "Q342730"
+  },
+  {
+    "id": "person-lenin",
+    "type": "person",
+    "name_zh": "弗拉基米尔·列宁",
+    "name_orig": "Vladimir Lenin",
+    "aliases": ["列宁", "Lenin", "Vladimir Lenin"],
+    "group": "successors",
+    "birth_year": 1870,
+    "death_year": 1924,
+    "main_location_lat_lng": [55.756, 37.617],
+    "main_place_label": "彼得格勒 / 莫斯科",
+    "role_summary": "俄国革命领袖、帝国主义论与先锋队国家理论发展者",
+    "relation_to_marx": "在帝国主义时代发展马克思的国家学说、政党理论与不平衡发展规律，并领导1917年十月革命",
+    "bio_event_style": [
+      "1870年生于辛比尔斯克，1902年著《怎么办？》提出职业革命家先锋队与政治阶级意识灌输理论。",
+      "1916年流亡苏黎世写就《帝国主义是资本主义的最高阶段》，承接《资本论》分析垄断金融资本与瓜分世界。",
+      "1917年夏依据马克思《法兰西内战》与《哥达纲领批判》写就《国家与革命》，重申打碎旧国家机器与共产主义两阶段划分。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Vladimir-Lenin",
+      "https://www.marxists.org/archive/lenin/index.htm"
+    ],
+    "wikidata_id": "Q1394"
+  },
+  {
+    "id": "person-luxemburg",
+    "type": "person",
+    "name_zh": "罗莎·卢森堡",
+    "name_orig": "Rosa Luxemburg",
+    "aliases": ["卢森堡", "罗莎·卢森堡", "Rosa Luxemburg"],
+    "group": "successors",
+    "birth_year": 1871,
+    "death_year": 1919,
+    "main_location_lat_lng": [52.518, 13.394],
+    "main_place_label": "柏林",
+    "role_summary": "波兰裔德国马克思主义政治经济学家、革命民主主义者",
+    "relation_to_marx": "在《资本积累论》中追问《资本论》第二卷扩大再生产图式，并坚定捍卫工人阶级的自发创造力与民主自由",
+    "bio_event_style": [
+      "1871年生于波兰扎莫希奇，1899年写就《社会改良还是革命》，正面驳斥伯恩施坦修正主义。",
+      "1913年出版巨著《资本积累论》，指出资本积累必须不断吞噬全球非资本主义外围市场，揭示帝国主义掠夺本质。",
+      "1918年狱中手稿《论俄国革命》既支持十月革命又警示「自由始终是持不同意见者的自由」；1919年1月在柏林遭右翼武装杀害。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Rosa-Luxemburg",
+      "https://www.marxists.org/archive/luxemburg/index.htm"
+    ]
+  },
+  {
+    "id": "person-pannekoek",
+    "type": "person",
+    "name_zh": "安东尼·潘涅库克",
+    "name_orig": "Anton Pannekoek",
+    "aliases": ["潘涅库克", "Anton Pannekoek"],
+    "group": "successors",
+    "birth_year": 1873,
+    "death_year": 1960,
+    "main_location_lat_lng": [52.368, 4.904],
+    "main_place_label": "阿姆斯特丹",
+    "role_summary": "荷兰天文学家、委员会共产主义核心理论家",
+    "relation_to_marx": "继承巴黎公社直接工人自治传统，主张以工人委员会取代官僚化政党与议会制",
+    "bio_event_style": [
+      "1873年生于荷兰，既是杰出天体物理学家，也是20世纪初欧洲左翼马克思主义重要理论家。",
+      "1912年与考茨基就国家机器问题展开先驱辩论，直接启发列宁《国家与革命》中对打碎旧国家机器的论述。",
+      "1920年代起发展「委员会共产主义」，强调工人阶级必须以自下而上的工厂委员会直接掌管生产与社会生活。"
+    ],
+    "citation_urls": ["https://www.marxists.org/archive/pannekoe/index.htm"],
+    "wikidata_id": "Q347930"
+  },
+  {
+    "id": "person-lukacs",
+    "type": "person",
+    "name_zh": "格奥尔格·卢卡奇",
+    "name_orig": "György Lukács",
+    "aliases": ["卢卡奇", "György Lukács", "Georg Lukács"],
+    "group": "successors",
+    "birth_year": 1885,
+    "death_year": 1971,
+    "main_location_lat_lng": [47.498, 19.04],
+    "main_place_label": "布达佩斯",
+    "role_summary": "西方马克思主义奠基人、《历史与阶级意识》作者",
+    "relation_to_marx": "在《1844手稿》尚未出版前，仅凭《资本论》商品拜物教即独立重构「物化」与黑格尔总体性辩证法",
+    "bio_event_style": [
+      "1885年生于布达佩斯，1919年任匈牙利苏维埃共和国教育人民委员。",
+      "1923年出版划时代名著《历史与阶级意识》，将马克思的商品拜物教扩展为渗透现代法律、官僚与思维的普遍「物化（Verdinglichung）」理论。",
+      "强调「总体性」范畴与辩证方法才是马克思主义的正统核心，深刻开启法兰克福学派与西方马克思主义百年思潮。"
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/lukacs/",
+      "https://www.marxists.org/archive/lukacs/index.htm"
+    ]
+  },
+  {
+    "id": "person-korsch",
+    "type": "person",
+    "name_zh": "卡尔·柯尔施",
+    "name_orig": "Karl Korsch",
+    "aliases": ["柯尔施", "Karl Korsch"],
+    "group": "successors",
+    "birth_year": 1886,
+    "death_year": 1961,
+    "main_location_lat_lng": [52.518, 13.394],
+    "main_place_label": "柏林 / 波士顿",
+    "role_summary": "西方马克思主义先驱、《马克思主义和哲学》作者",
+    "relation_to_marx": "反对第二国际将马克思主义庸俗化为无哲学的实证经济科学，重申理论与实践的批判统一",
+    "bio_event_style": [
+      "1886年生于德国托斯特德，获耶拿大学法学博士，1923年与卢卡奇同年出版奠基之作《马克思主义和哲学》。",
+      "主张将历史唯物主义原则反身运用于马克思主义自身的历史演变，恢复马克思同黑格尔哲学的批判联系。",
+      "纳粹上台后流亡美国，1938年出版经典导读《卡尔·马克思》，深刻影响布莱希特与批判理论。"
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/korsch/index.htm",
+      "https://www.britannica.com/biography/Karl-Korsch"
+    ],
+    "wikidata_id": "Q60208"
+  },
+  {
+    "id": "person-bloch",
+    "type": "person",
+    "name_zh": "恩斯特·布洛赫",
+    "name_orig": "Ernst Bloch",
+    "aliases": ["布洛赫", "Ernst Bloch"],
+    "group": "successors",
+    "birth_year": 1885,
+    "death_year": 1977,
+    "main_location_lat_lng": [51.34, 12.375],
+    "main_place_label": "莱比锡 / 图宾根",
+    "role_summary": "「希望哲学」与具体乌托邦思想家",
+    "relation_to_marx": "将马克思主义区分为冷静解剖现实的「寒流」与指向人类解放愿景的「暖流」",
+    "bio_event_style": [
+      "1885年生于路德维希港，与卢卡奇、本雅明交往甚密，1918年发表《乌托邦的精神》。",
+      "流亡美国期间撰写三卷本巨著《希望的原理》（1954–1959），系统发掘人类文化、白日梦与革命史中的「尚未存在」潜能。",
+      "提出马克思主义不仅需要实证经济分析（寒流），更离不开激发解放热情的「具体乌托邦」（暖流）。"
+    ],
+    "citation_urls": [
+      "https://www.britannica.com/biography/Ernst-Bloch",
+      "https://www.marxists.org/archive/bloch/index.htm"
+    ],
+    "wikidata_id": "Q57240"
+  },
+  {
+    "id": "person-gramsci",
+    "type": "person",
+    "name_zh": "安东尼奥·葛兰西",
+    "name_orig": "Antonio Gramsci",
+    "aliases": ["葛兰西", "Gramsci", "Antonio Gramsci"],
+    "group": "successors",
+    "birth_year": 1891,
+    "death_year": 1937,
+    "main_location_lat_lng": [45.07, 7.687],
+    "main_place_label": "都灵 / 罗马",
+    "role_summary": "意大利共产党创始人、文化霸权与市民社会理论大师",
+    "relation_to_marx": "突破狭隘经济基础决定论，在《狱中札记》中把上层建筑与「文化霸权（领导权）」推向现代马克思主义核心",
+    "bio_event_style": [
+      "1891年生于撒丁岛，1919–1920年领导都灵工厂委员会运动，1921年参与创建意大利共产党。",
+      "1926年遭墨索里尼法西斯政权逮捕入狱，在病痛与审查中秘密写就33册《狱中札记》，将马克思主义称为「实践哲学」。",
+      "提出「文化霸权（Hegemony）」「有机知识分子」「阵地战 vs 运动战」等影响深远的概念，深刻重塑全球文化研究与政治理论。"
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/gramsci/",
+      "https://www.marxists.org/archive/gramsci/index.htm"
+    ],
+    "wikidata_id": "Q83003"
+  },
+  {
+    "id": "person-benjamin",
+    "type": "person",
+    "name_zh": "瓦尔特·本雅明",
+    "name_orig": "Walter Benjamin",
+    "aliases": ["本雅明", "Walter Benjamin"],
+    "group": "successors",
+    "birth_year": 1892,
+    "death_year": 1940,
+    "main_location_lat_lng": [48.857, 2.352],
+    "main_place_label": "柏林 / 巴黎",
+    "role_summary": "德国文化批判家、历史唯物主义与媒介美学先锋",
+    "relation_to_marx": "将马克思商品拜物教引入19世纪巴黎拱廊街、摄影与电影媒介研究，并在《历史哲学论纲》中猛烈批判线性进步主义",
+    "bio_event_style": [
+      "1892年生于柏林，1933年流亡巴黎，在大英博物馆之外的法国国家图书馆潜心撰写未竟巨著《拱廊街计划》。",
+      "1936年发表《机械复制时代的艺术作品》，分析现代工业复制如何瓦解传统艺术「灵晕（Aura）」并重构大众政治美学。",
+      "1940年写就震撼后世的《历史哲学论纲》，以「历史天使」隐喻警醒庸俗进步史观；同年9月逃避纳粹途中逝于西法边境波尔沃。"
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/benjamin/",
+      "https://www.marxists.org/reference/archive/benjamin/index.htm"
+    ],
+    "wikidata_id": "Q61078"
+  },
+  {
+    "id": "person-marcuse",
+    "type": "person",
+    "name_zh": "赫伯特·马尔库塞",
+    "name_orig": "Herbert Marcuse",
+    "aliases": ["马尔库塞", "Marcuse", "Herbert Marcuse"],
+    "group": "successors",
+    "birth_year": 1898,
+    "death_year": 1979,
+    "main_location_lat_lng": [32.88, -117.234],
+    "main_place_label": "法兰克福 / 圣迭戈",
+    "role_summary": "法兰克福学派批判理论核心人物、《单向度的人》作者",
+    "relation_to_marx": "1932年《1844手稿》初版即撰长文揭示其革命意义，并将异化批判延伸至二战后发达消费资本主义",
+    "bio_event_style": [
+      "1898年生于柏林，1932年《1844年经济学哲学手稿》一经问世便发表重磅书评，发掘早期马克思的解放人本维度。",
+      "加入法兰克福社会研究所并流亡美国，1941年著《理性与革命》系统梳理黑格尔辩证法与马克思社会理论的承继。",
+      "1964年出版《单向度的人》，揭示发达工业社会如何以技术理性与虚假消费需求同化工人阶级的否定潜能。"
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/marcuse/",
+      "https://www.marxists.org/reference/archive/marcuse/index.htm"
+    ]
+  },
+  {
+    "id": "person-althusser",
+    "type": "person",
+    "name_zh": "路易·阿尔都塞",
+    "name_orig": "Louis Althusser",
+    "aliases": ["阿尔都塞", "Althusser", "Louis Althusser"],
+    "group": "successors",
+    "birth_year": 1918,
+    "death_year": 1990,
+    "main_location_lat_lng": [48.857, 2.352],
+    "main_place_label": "巴黎",
+    "role_summary": "法国结构主义马克思主义大师、《保卫马克思》《读〈资本论〉》作者",
+    "relation_to_marx": "提出1845年「认识论断裂」与「意识形态国家机器（ISA）」，彻底重塑当代对马克思文本与意识形态的阅读方式",
+    "bio_event_style": [
+      "1918年生于法属阿尔及利亚，长期执教巴黎高等师范学校，深刻影响福柯、德里达、巴利巴尔与朗西埃一代思想家。",
+      "1965年出版《保卫马克思》与合著《读〈资本论〉》，主张以「症状阅读」识别1845年前后人本主义向历史科学的「认识论断裂」，提出「多元决定」。",
+      "1970年发表《意识形态与意识形态国家机器》，揭示学校、家庭与媒体如何通过「询唤（Interpellation）」将个体建构为主体以再生产生产关系。"
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/althusser/",
+      "https://www.marxists.org/reference/archive/althusser/index.htm"
+    ]
+  },
+  {
+    "id": "person-habermas",
+    "type": "person",
+    "name_zh": "尤尔根·哈贝马斯",
+    "name_orig": "Jürgen Habermas",
+    "aliases": ["哈贝马斯", "Habermas", "Jürgen Habermas"],
+    "group": "successors",
+    "birth_year": 1929,
+    "death_year": null,
+    "main_location_lat_lng": [50.111, 8.682],
+    "main_place_label": "法兰克福",
+    "role_summary": "法兰克福学派第二代领军人物、交往行为理论与公共领域思想家",
+    "relation_to_marx": "主张通过「劳动 vs 交往」双范式重建历史唯物主义，将异化/物化重释为「系统对生活世界的殖民」",
+    "bio_event_style": [
+      "1929年生于杜塞尔多夫，1962年发表《公共领域的结构转型》，剖析现代资产阶级公共空间兴衰。",
+      "1976年出版《历史唯物主义的重建》，认为仅靠生产劳动范式难以解释道德规范与制度演化，须引入语言交往理性维度。",
+      "1981年发表《交往行为理论》，将马克思的物化批判重构为货币与行政权力系统对日常「生活世界」的殖民化诊断。"
+    ],
+    "citation_urls": ["https://plato.stanford.edu/entries/habermas/"]
+  },
+  {
+    "id": "person-jameson",
+    "type": "person",
+    "name_zh": "弗雷德里克·詹姆逊",
+    "name_orig": "Fredric Jameson",
+    "aliases": ["詹姆逊", "Fredric Jameson", "Jameson"],
+    "group": "successors",
+    "birth_year": 1934,
+    "death_year": 2024,
+    "main_location_lat_lng": [36.001, -78.938],
+    "main_place_label": "达勒姆（美国杜克大学）",
+    "role_summary": "当代英语世界最具影响力的马克思主义文学与文化理论家",
+    "relation_to_marx": "将马克思历史辩证法与商品拜物教拓展至全球后现代文化，提出「政治无意识」与「认知测绘」",
+    "bio_event_style": [
+      "1934年生于克利夫兰，1981年发表《政治无意识》，喊出著名号召「永远历史化！（Always historicize!）」。",
+      "1991年出版《后现代主义，或晚期资本主义的文化逻辑》，以跨国资本积累阶段解释后现代艺术的平面化与历史感消退。",
+      "晚年撰写《表征〈资本论〉》（2011），重申《资本论》第一卷是一部探讨失业与总体辩证矛盾的现代杰作。"
+    ],
+    "citation_urls": ["https://www.britannica.com/biography/Fredric-Jameson"]
+  },
+  {
+    "id": "person-harvey",
+    "type": "person",
+    "name_zh": "大卫·哈维",
+    "name_orig": "David Harvey",
+    "aliases": ["大卫·哈维", "哈维", "David Harvey"],
+    "group": "successors",
+    "birth_year": 1935,
+    "death_year": null,
+    "main_location_lat_lng": [40.713, -74.006],
+    "main_place_label": "纽约 / 巴尔的摩",
+    "role_summary": "马克思主义地理学奠基人、「时空修复」与「剥夺性积累」提出者",
+    "relation_to_marx": "将地理空间维度系统注入《资本论》危机理论，通过全球广受欢迎的《资本论》导读课程让马克思在21世纪重回公众视野",
+    "bio_event_style": [
+      "1935年生于英国吉灵厄姆，1982年出版《资本的限度》，把土地、城市化与不平衡地理发展纳入马克思政治经济学核心框架。",
+      "2003年发表《新帝国主义》，把马克思的原始积累拓展为持续至今的「剥夺性积累（Accumulation by Dispossession）」，并用「时空修复」解释过度积累危机。",
+      "四十余年坚持公开讲授《资本论》第一至三卷，著《跟大卫·哈维读〈资本论〉》，深刻分析2008年全球金融危机与城市权利斗争。"
+    ],
+    "citation_urls": ["https://www.britannica.com/biography/David-Harvey"]
+  },
+  {
+    "id": "person-balibar",
+    "type": "person",
+    "name_zh": "艾蒂安·巴利巴尔",
+    "name_orig": "Étienne Balibar",
+    "aliases": ["巴利巴尔", "Étienne Balibar", "Balibar"],
+    "group": "successors",
+    "birth_year": 1942,
+    "death_year": null,
+    "main_location_lat_lng": [48.857, 2.352],
+    "main_place_label": "巴黎",
+    "role_summary": "当代法国马克思主义政治哲学家、《马克思的哲学》作者",
+    "relation_to_marx": "早年合著《读〈资本论〉》，1993年著《马克思的哲学》提出马克思的「反哲学」与跨个体（transindividual）本体论",
+    "bio_event_style": [
+      "1942年生于法国阿瓦隆，1965年与导师阿尔都塞合著《读〈资本论〉》，系统形式化历史唯物主义基本概念。",
+      "1976年出版《论无产阶级专政》，对国家权力与革命民主之间的张力展开深度理论反省。",
+      "1993年发表名著《马克思的哲学》，指出马克思从未建构封闭哲学体系，而是在与意识形态、商品拜物教和「跨个体」社会关系的持续搏斗中重塑哲学边界。"
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/althusser/",
+      "https://www.britannica.com/topic/Marxism"
+    ]
+  }
+]

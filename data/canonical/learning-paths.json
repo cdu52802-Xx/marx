@@ -1,0 +1,185 @@
+[
+  {
+    "id": "path-01-life-in-10-min",
+    "order": 1,
+    "title_zh": "10 分钟读懂马克思一生",
+    "duration_label": "6 站 · 约 10 分钟",
+    "audience_tag": "传记入门",
+    "summary": "循着特里尔启蒙摇篮、柏林黑格尔洗礼、巴黎会晤恩格斯、布鲁塞尔流亡奠基、伦敦大英博物馆苦研直至海格特公墓，串联起马克思 65 年波澜壮阔的思想与流亡史诗。",
+    "accent_color": "#8b2635",
+    "stops": [
+      {
+        "order": 1,
+        "title_zh": "特里尔 · 莱茵兰启蒙摇篮",
+        "subtitle_zh": "1818–1835 · 诞生与中学立志",
+        "lens": "chronicle-atlas",
+        "target_kind": "place",
+        "target_id": "place-trier",
+        "year": 1818,
+        "guide_note": "诞生于拿破仑法典余韵犹存的普鲁士莱茵省古城，17 岁写下《青年在选择职业时的考虑》，立志「为人类福利而劳动」。"
+      },
+      {
+        "order": 2,
+        "title_zh": "柏林 · 博士俱乐部与思想危机",
+        "subtitle_zh": "1836–1841 · 致父亲长信与博士论文",
+        "lens": "library",
+        "target_kind": "letter",
+        "target_id": "letter-1837-father",
+        "year": 1837,
+        "guide_note": "在 1837 年致父亲长信中告别康德—费希特抽象理想主义，投身黑格尔辩证法，随后以伊壁鸠鲁原子偏斜获耶拿大学哲学博士。"
+      },
+      {
+        "order": 3,
+        "title_zh": "巴黎 · 摄政咖啡馆会晤恩格斯",
+        "subtitle_zh": "1843–1845 · 《1844手稿》与 39 年友谊启程",
+        "lens": "chronicle-atlas",
+        "target_kind": "event",
+        "target_id": "event-1844-meet-engels",
+        "year": 1844,
+        "guide_note": "流亡巴黎期间研读斯密、李嘉图并草拟异化劳动名篇《1844手稿》，1844 年 8 月与恩格斯会晤十日，开启史上最伟大的思想并肩。"
+      },
+      {
+        "order": 4,
+        "title_zh": "布鲁塞尔 · 历史唯物主义奠基",
+        "subtitle_zh": "1845–1848 · 《提纲》与《共产党宣言》",
+        "lens": "library",
+        "target_kind": "work",
+        "target_id": "work-communist-manifesto",
+        "year": 1848,
+        "guide_note": "遭法国驱逐成为无国籍政治流亡者；三年间在布鲁塞尔密集写就《费尔巴哈提纲》《德意志意识形态》《哲学的贫困》与《共产党宣言》。"
+      },
+      {
+        "order": 5,
+        "title_zh": "伦敦 · 索霍赤贫与《资本论》",
+        "subtitle_zh": "1849–1867 · 34 年英伦岁月与凌晨两点校样信",
+        "lens": "library",
+        "target_kind": "letter",
+        "target_id": "letter-1867-engels-capital",
+        "year": 1867,
+        "guide_note": "永久流亡伦敦，在大英博物馆圆形阅览室苦研近二十载，在恩格斯无私支持下于 1867 年完成《资本论》第一卷并领导第一国际。"
+      },
+      {
+        "order": 6,
+        "title_zh": "海格特公墓 · 晚年反思与百年回响",
+        "subtitle_zh": "1881–1883 · 查苏利奇复信、阿尔及尔与思想永续",
+        "lens": "chronicle-atlas",
+        "target_kind": "place",
+        "target_id": "place-highgate",
+        "year": 1883,
+        "guide_note": "晚年通过《查苏利奇复信》与北非阿尔及尔之行破除单线决定论；1883 年 3 月辞世后安葬海格特，其思想激荡三个世纪。"
+      }
+    ]
+  },
+  {
+    "id": "path-02-1844-to-capital",
+    "order": 2,
+    "title_zh": "从《1844手稿》到《资本论》的理论飞跃",
+    "duration_label": "5 站 · 思想深读",
+    "audience_tag": "概念跃迁",
+    "summary": "沿着马克思最核心的五次理论突破，看他如何从青年时期的人本「异化劳动」一步步铸造出「实践」「剩余价值」「商品拜物教」直至晚年「多线历史观」的批判体系。",
+    "accent_color": "#2d5478",
+    "stops": [
+      {
+        "order": 1,
+        "title_zh": "第一跃 · 异化劳动（Entfremdung）",
+        "subtitle_zh": "1844 · 哲学与政治经济学的首次碰撞",
+        "lens": "library",
+        "target_kind": "concept",
+        "target_id": "concept-alienation",
+        "year": 1844,
+        "guide_note": "在《1844年手稿》中剖析雇佣劳动的四重异化，并论证私有财产不是异化劳动的先验起点，而是异化劳动的后果。"
+      },
+      {
+        "order": 2,
+        "title_zh": "第二跃 · 革命实践（Praxis）",
+        "subtitle_zh": "1845 · 《关于费尔巴哈的提纲》十一条",
+        "lens": "library",
+        "target_kind": "work",
+        "target_id": "work-theses-feuerbach",
+        "year": 1845,
+        "guide_note": "以「感性实践」和「一切社会关系的总和」彻底告别费尔巴哈抽象人本学，确立「问题在于改变世界」的新世界观。"
+      },
+      {
+        "order": 3,
+        "title_zh": "第三跃 · 劳动力商品与剩余价值",
+        "subtitle_zh": "1858–1867 · 《大纲》与《资本论》的核心发现",
+        "lens": "library",
+        "target_kind": "concept",
+        "target_id": "concept-surplus-value",
+        "year": 1858,
+        "guide_note": "区分「劳动」与「劳动力」，一举破解古典经济学死结：恰恰在严格遵守等价交换的市场规则下，剩余价值剥削必然发生。"
+      },
+      {
+        "order": 4,
+        "title_zh": "第四跃 · 商品拜物教（Warenfetischismus）",
+        "subtitle_zh": "1867 · 早期异化洞见的成熟结构化",
+        "lens": "library",
+        "target_kind": "concept",
+        "target_id": "concept-commodity-fetishism",
+        "year": 1867,
+        "guide_note": "揭示市场交换如何客观地把人与人的社会劳动关系伪装成物与物的价格属性，成为20世纪物化批判理论的总源头。"
+      },
+      {
+        "order": 5,
+        "title_zh": "第五跃 · 晚年多线历史观",
+        "subtitle_zh": "1881 · 《查苏利奇复信》与 MEGA² 前沿重估",
+        "lens": "library",
+        "target_kind": "letter",
+        "target_id": "letter-1881-zasulich",
+        "year": 1881,
+        "guide_note": "晚年马克思明确限定《资本论》原始积累仅属西欧，拒斥机械单线历史决定论，向全球边缘社会敞开多元历史视野。"
+      }
+    ]
+  },
+  {
+    "id": "path-03-four-great-debates",
+    "order": 3,
+    "title_zh": "马克思与 19 世纪四大思想论战",
+    "duration_label": "4 站 · 原典交锋",
+    "audience_tag": "辩难谱系",
+    "summary": "马克思的每一部经典几乎都是在激烈思想交锋中诞生的。通过四场原典双栏对垒，直击马克思如何一步步颠倒黑格尔、批判蒲鲁东、解剖斯密李嘉图并与巴枯宁决裂。",
+    "accent_color": "#5b3a8c",
+    "stops": [
+      {
+        "order": 1,
+        "title_zh": "论战 I · 颠倒黑格尔与告别青年黑格尔派",
+        "subtitle_zh": "1843–1846 · 市民社会 vs 理性国家，实践 vs 直观",
+        "lens": "debates",
+        "target_kind": "debate",
+        "target_id": "debate-01-hegel-young-hegelians",
+        "year": 1845,
+        "guide_note": "看马克思如何把倒立的黑格尔辩证法重新正立过来，并以社会关系总和击碎鲍威尔与施蒂纳的自我意识幻觉。"
+      },
+      {
+        "order": 2,
+        "title_zh": "论战 II · 批判蒲鲁东与空想社会主义",
+        "subtitle_zh": "1846–1848 · 历史生产关系 vs 永恒公平交换",
+        "lens": "debates",
+        "target_kind": "debate",
+        "target_id": "debate-02-proudhon-utopians",
+        "year": 1847,
+        "guide_note": "直击布鲁塞尔法文论战：为何单靠人民银行与无息信贷无法保留商品「好的一面」而消除贫困？"
+      },
+      {
+        "order": 3,
+        "title_zh": "论战 III · 解剖古典政治经济学",
+        "subtitle_zh": "1857–1867 · 斯密「看不见的手」与李嘉图价值论之谜",
+        "lens": "debates",
+        "target_kind": "debate",
+        "target_id": "debate-03-classical-political-economy",
+        "year": 1867,
+        "guide_note": "看马克思如何站在斯密与李嘉图的肩膀上，以劳动二重性与劳动力商品揭开利润与原始积累的血色真相。"
+      },
+      {
+        "order": 4,
+        "title_zh": "论战 IV · 第一国际与德国工人运动决裂",
+        "subtitle_zh": "1865–1875 · 拉萨尔国家信贷、巴枯宁无政府主义与巴黎公社",
+        "lens": "debates",
+        "target_kind": "debate",
+        "target_id": "debate-04-first-international-germany",
+        "year": 1872,
+        "guide_note": "走入海牙代表大会与《哥达纲领批判》现场，理解马克思为何同时拒绝拉萨尔式国家依赖与巴枯宁式一夜废除国家。"
+      }
+    ]
+  }
+]

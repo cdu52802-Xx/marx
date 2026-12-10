@@ -1,0 +1,1258 @@
+[
+  {
+    "id": "concept-alienation",
+    "type": "concept",
+    "name_zh": "异化",
+    "name_orig": "Entfremdung",
+    "aliases": ["异化", "异化劳动", "Entfremdung", "Alienation", "Veräußerung"],
+    "proposed_year": 1844,
+    "proposed_work_id": "work-1844-manuscripts",
+    "era_id": "era-paris-brussels",
+    "domain": "philosophy",
+    "definition_plain": "在资本主义雇佣劳动中，人本应借以实现自身自由创造力的劳动转变为外在于己、奴役自身的异己力量，表现为工人与劳动产品、劳动过程、人类类本质及他人关系的四重疏离。",
+    "philology_note": "德文 Entfremdung（疏离、变得陌生）与 Veräußerung（外化、让渡）在黑格尔处常混用；马克思区分了对象化（Vergegenständlichung，人类劳动的普遍特征）与资本主义历史条件下的异化（Entfremdung），并非反对一切物化劳动，而是批判劳动产品反过来支配生产者的异己关系。",
+    "evolution_stages": [
+      {
+        "year": 1844,
+        "work_id": "work-1844-manuscripts",
+        "stage": "《1844年手稿》以人本哲学与政治经济学结合，系统提出异化劳动四重规定。"
+      },
+      {
+        "year": 1858,
+        "work_id": "work-grundrisse",
+        "stage": "《大纲》把异化转化为资本对活劳动的客观支配与「物的依赖性」历史阶段。"
+      },
+      {
+        "year": 1867,
+        "work_id": "work-capital-v1",
+        "stage": "《资本论》第一卷将早期异化洞见深化为「商品拜物教」与死劳动吸吮活劳动的结构机制。"
+      }
+    ],
+    "related_concept_ids": ["concept-commodity-fetishism", "concept-praxis", "concept-communism"],
+    "successor_notes": [
+      {
+        "person_id": "person-lukacs",
+        "successor_name_zh": "格奥尔格·卢卡奇",
+        "successor_name_orig": "György Lukács",
+        "year": 1923,
+        "source_work": "《历史与阶级意识》",
+        "key_concept": "物化（Verdinglichung）",
+        "note_text": "在《1844年手稿》尚未问世之际，卢卡奇仅凭《资本论》商品拜物教便敏锐重构出马克思的异化主题，提出「物化」已从工厂劳动渗透至现代法律、科层行政、新闻与哲学理性本身，使人沦为机械计算体系的被动旁观者。",
+        "citation_urls": ["https://plato.stanford.edu/entries/lukacs/"]
+      },
+      {
+        "person_id": "person-marcuse",
+        "successor_name_zh": "赫伯特·马尔库塞",
+        "successor_name_orig": "Herbert Marcuse",
+        "year": 1964,
+        "source_work": "《单向度的人》",
+        "key_concept": "单向度社会与虚假需求",
+        "note_text": "1932年《1844手稿》初版时马尔库塞即撰文揭示其哲学革命意义；晚年进一步指出二战后发达消费社会通过技术理性与消费主义制造「舒适的异化」，让被异化的主体在商品享乐中认同并再生产自身的奴役状态。",
+        "citation_urls": ["https://plato.stanford.edu/entries/marcuse/"]
+      },
+      {
+        "person_id": "person-althusser",
+        "successor_name_zh": "路易·阿尔都塞",
+        "successor_name_orig": "Louis Althusser",
+        "year": 1965,
+        "source_work": "《保卫马克思》",
+        "key_concept": "认识论断裂（Coupure épistémologique）",
+        "note_text": "阿尔都塞反其道而行之，主张「异化」和「类本质」属于1845年前青年马克思尚未摆脱费尔巴哈人本主义的意识形态遗迹；成熟马克思通过「认识论断裂」以生产方式、生产力与生产关系等科学结构范畴取代了异化话语。",
+        "citation_urls": ["https://plato.stanford.edu/entries/althusser/"]
+      },
+      {
+        "person_id": "person-habermas",
+        "successor_name_zh": "尤尔根·哈贝马斯",
+        "successor_name_orig": "Jürgen Habermas",
+        "year": 1981,
+        "source_work": "《交往行为理论》",
+        "key_concept": "系统对生活世界的殖民",
+        "note_text": "哈贝马斯将马克思的异化与卢卡奇的物化转化为交往范式：现代社会危机根源于以货币与行政权力为媒介的「系统」越界侵入以语言理解为纽带的日常「生活世界」，压抑了公共沟通与规范自由。",
+        "citation_urls": ["https://plato.stanford.edu/entries/habermas/"]
+      }
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/alienation/",
+      "https://www.marxists.org/archive/marx/works/1844/manuscripts/labour.htm"
+    ],
+    "primary_quotes": [
+      {
+        "zh": "劳动所生产的对象，即劳动的产品，作为一种异己的存在物，作为不依赖于生产者的力量，同劳动相对立。……工人只有在运用自己的动物机能——吃、喝、生殖——的时候，才觉得自己在自由活动，而在运用人的机能时，觉得自己只不过是动物。",
+        "orig": "Der Gegenstand, den die Arbeit produziert, ihr Produkt, tritt ihr als ein fremdes Wesen, als eine von dem Produzenten unabhängige Macht gegenüber.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/2, S. 235–238 / 《1844年经济学哲学手稿》第一手稿",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1844/manuscripts/labour.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "成熟马克思是否抛弃了「异化」概念？",
+        "positions": "阿尔都塞主张1845年后马克思抛弃了非科学的异化人本话语；而《大纲》与《资本论》原文统计表明，成熟马克思依然持续使用 Entfremdung 描述资本对活劳动的客观支配，只是将其从抽象人性论扎实转化为资本积累的结构批判。"
+      }
+    ]
+  },
+  {
+    "id": "concept-praxis",
+    "type": "concept",
+    "name_zh": "实践",
+    "name_orig": "Praxis",
+    "aliases": ["实践", "实践哲学", "革命实践", "Praxis", "Practice"],
+    "proposed_year": 1845,
+    "proposed_work_id": "work-theses-feuerbach",
+    "era_id": "era-paris-brussels",
+    "domain": "philosophy",
+    "definition_plain": "人作为感性现实存在物改造自然与社会的对象性活动。马克思以「革命实践」超越传统唯物主义的被动直观与唯心主义的抽象能动，确立实践是认识源泉、真理标准与改造世界的枢纽。",
+    "philology_note": "希腊语 praxis 原指城邦伦理政治行动（亚里士多德区别于制造 poiesis）。马克思在《关于费尔巴哈的提纲》中将物质生产劳动与社会革命改造统一于「感性的人的活动（sinnlich menschliche Tätigkeit）」，彻底重构了哲学本体论。",
+    "evolution_stages": [
+      {
+        "year": 1841,
+        "work_id": "work-doctoral-dissertation",
+        "stage": "博士论文提出「哲学的世界化与世界的哲学化」，萌芽理论介入现实的冲动。"
+      },
+      {
+        "year": 1845,
+        "work_id": "work-theses-feuerbach",
+        "stage": "《关于费尔巴哈的提纲》全篇以「实践」为中心，宣示「环境的改变与人的活动一致」及第十一条名言。"
+      },
+      {
+        "year": 1846,
+        "work_id": "work-german-ideology",
+        "stage": "《德意志意识形态》将实践具体化为社会物质生产与革命改造现存关系的现实运动。"
+      }
+    ],
+    "related_concept_ids": [
+      "concept-historical-materialism",
+      "concept-alienation",
+      "concept-ideology"
+    ],
+    "successor_notes": [
+      {
+        "person_id": "person-labriola",
+        "successor_name_zh": "安东尼奥·拉布里奥拉",
+        "successor_name_orig": "Antonio Labriola",
+        "year": 1897,
+        "source_work": "《关于唯物主义历史观的论文》",
+        "key_concept": "实践哲学（Filosofia della praxis）",
+        "note_text": "拉布里奥拉率先将马克思主义精辟命名为「实践哲学」，批判第二国际将马克思哲学降格为庸俗进化论或机械经济决定论，强调人类是在劳动与社会实践中不断自我生成的历史主体。",
+        "citation_urls": ["https://www.marxists.org/archive/labriola/index.htm"]
+      },
+      {
+        "person_id": "person-korsch",
+        "successor_name_zh": "卡尔·柯尔施",
+        "successor_name_orig": "Karl Korsch",
+        "year": 1923,
+        "source_work": "《马克思主义和哲学》",
+        "key_concept": "理论与革命实践的辩证统一",
+        "note_text": "柯尔施重申马克思并非抛弃哲学而改做实证经济学，而是要求通过无产阶级的革命实践来「实现并扬弃」哲学；理论本身即历史实践的有机组成部分。",
+        "citation_urls": ["https://www.marxists.org/archive/korsch/index.htm"]
+      },
+      {
+        "person_id": "person-gramsci",
+        "successor_name_zh": "安东尼奥·葛兰西",
+        "successor_name_orig": "Antonio Gramsci",
+        "year": 1932,
+        "source_work": "《狱中札记》",
+        "key_concept": "绝对历史主义与实践哲学",
+        "note_text": "葛兰西在狱中不仅借「实践哲学」规避法西斯审查，更从学理上将其发展为对抗宿命论的武器：人不是抽象人性，而是由自身意志参与改造的具体社会关系历史进程。",
+        "citation_urls": ["https://plato.stanford.edu/entries/gramsci/"]
+      }
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1845/theses/index.htm",
+      "https://plato.stanford.edu/entries/marx/"
+    ],
+    "primary_quotes": [
+      {
+        "zh": "人的思维是否具有客观的真理性，这不是一个理论的问题，而是一个实践的问题。人应该在实践中证明自己思维的真理性，即自己思维的现实性和力量。",
+        "orig": "Die Frage, ob dem menschlichen Denken gegenständliche Wahrheit zukomme — ist keine Frage der Theorie, sondern eine praktische Frage. In der Praxis muß der Mensch die Wahrheit, i.e. Wirklichkeit und Macht, Diesseitigkeit seines Denkens beweisen.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² IV/3, S. 20 / 《关于费尔巴哈的提纲》第2条 (1845)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1845/theses/index.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "「实践」等同于实用主义还是工具生产？",
+        "positions": "葛兰西与南斯拉夫「实践派」强调马克思的 Praxis 绝非狭隘实用主义或纯技术制造（poiesis），而是涵盖自由创造、社会关系变革与自我解放的整体历史活动。"
+      }
+    ]
+  },
+  {
+    "id": "concept-historical-materialism",
+    "type": "concept",
+    "name_zh": "历史唯物主义",
+    "name_orig": "Materialistische Geschichtsauffassung",
+    "aliases": [
+      "历史唯物主义",
+      "唯物史观",
+      "Historical Materialism",
+      "Materialist Conception of History"
+    ],
+    "proposed_year": 1846,
+    "proposed_work_id": "work-german-ideology",
+    "era_id": "era-paris-brussels",
+    "domain": "history_society",
+    "definition_plain": "以人类物质生活资料的生产方式为社会历史发展的根本前提：不是抽象观念决定历史进程，而是现实的物质生产、生产力与生产关系的矛盾运动推动社会制度变迁。",
+    "philology_note": "马克思本人极少使用「历史唯物主义」一词，而称之为「唯物主义历史观（materialistische Geschichtsauffassung）」；该术语后经恩格斯1890年代书信定型，且恩格斯晚年反复致信纠偏「经济是唯一决定因素」的庸俗误解。",
+    "evolution_stages": [
+      {
+        "year": 1846,
+        "work_id": "work-german-ideology",
+        "stage": "《德意志意识形态》首次系统阐发物质生产、分工与所有制演进作为一切历史起点。"
+      },
+      {
+        "year": 1859,
+        "work_id": "work-1859-preface",
+        "stage": "《政治经济学批判·序言》凝练「社会存在决定社会意识」与生产力/生产关系矛盾经典表述。"
+      },
+      {
+        "year": 1881,
+        "work_id": "work-zasulich-ethnological",
+        "stage": "《查苏利奇复信》与《人类学笔记》明确拒斥僵化单线决定论，展现开放多元的历史视野。"
+      }
+    ],
+    "related_concept_ids": [
+      "concept-base-superstructure",
+      "concept-late-multilinear",
+      "concept-praxis"
+    ],
+    "successor_notes": [
+      {
+        "person_id": "person-plekhanov",
+        "successor_name_zh": "格奥尔基·普列汉诺夫",
+        "successor_name_orig": "Georgi Plekhanov",
+        "year": 1895,
+        "source_work": "《论一元论历史观之发展》",
+        "key_concept": "五项式社会结构与个人历史作用",
+        "note_text": "普列汉诺夫系统梳理了从法国复辟时期史学家到马克思的一元论历史观脉络，剖析地理环境、生产力、经济关系、社会心理与意识形态的层级联系，并经典论述伟大人物只能顺应而非逆转历史趋势。",
+        "citation_urls": ["https://www.marxists.org/archive/plekhanov/index.htm"]
+      },
+      {
+        "person_id": "person-benjamin",
+        "successor_name_zh": "瓦尔特·本雅明",
+        "successor_name_orig": "Walter Benjamin",
+        "year": 1940,
+        "source_work": "《历史哲学论纲》",
+        "key_concept": "反线性进步史观与「历史天使」",
+        "note_text": "本雅明在法西斯灾难前夜猛烈抨击把唯物史观庸俗化为「同质空洞时间中自动进步」的社民党教条，呼吁历史唯物主义者「逆着纹理刷历史」，在断裂的「当下时间」中拯救被压迫者的记忆。",
+        "citation_urls": ["https://plato.stanford.edu/entries/benjamin/"]
+      },
+      {
+        "person_id": "person-althusser",
+        "successor_name_zh": "路易·阿尔都塞",
+        "successor_name_orig": "Louis Althusser",
+        "year": 1965,
+        "source_work": "《保卫马克思》",
+        "key_concept": "多元决定（Overdetermination）",
+        "note_text": "阿尔都塞借精神分析术语重构历史因果：历史变革绝非单一经济矛盾的机械结果，而是经济、政治、意识形态多重矛盾在特定历史情势中相互交织汇聚的「多元决定」产物。",
+        "citation_urls": ["https://plato.stanford.edu/entries/althusser/"]
+      },
+      {
+        "person_id": "person-habermas",
+        "successor_name_zh": "尤尔根·哈贝马斯",
+        "successor_name_orig": "Jürgen Habermas",
+        "year": 1976,
+        "source_work": "《历史唯物主义的重建》",
+        "key_concept": "社会进化与双轨学习机制",
+        "note_text": "哈贝马斯主张历史演进不仅依靠工具理性的生产力提升，还依赖道德—实践规范层面的「交往学习」；两者并行推进才能解释法律制度与民主共识的现代转型。",
+        "citation_urls": ["https://plato.stanford.edu/entries/habermas/"]
+      }
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/marx/",
+      "https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm"
+    ],
+    "primary_quotes": [
+      {
+        "zh": "我们开始要谈的前提不是任意提出的，不是教条，而是一些只有在想象中才能撇开的现实前提。这是一些现实的个人，是他们的活动和他们的物质生活条件。",
+        "orig": "Die Voraussetzungen, mit denen wir beginnen, sind keine willkürlichen, keine Dogmen, es sind wirkliche Voraussetzungen… Es sind die wirklichen Individuen, ihre Aktion und ihre materiellen Lebensbedingungen.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/5 / 《德意志意识形态》第一章 (1845–46)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01a.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "技术/生产力首要论 vs 阶级关系决定论",
+        "positions": "G. A. 科恩以分析哲学为「生产力决定生产关系」辩护；罗伯特·布伦纳与艾伦·伍德则以英国资本主义起源史为证，强调阶级所有制关系与社会斗争才是决定生产力跃迁方向的关键。"
+      }
+    ]
+  },
+  {
+    "id": "concept-base-superstructure",
+    "type": "concept",
+    "name_zh": "经济基础与上层建筑",
+    "name_orig": "Basis und Überbau",
+    "aliases": ["经济基础", "上层建筑", "Basis", "Überbau", "Base and Superstructure"],
+    "proposed_year": 1859,
+    "proposed_work_id": "work-1859-preface",
+    "era_id": "era-revolution-soho",
+    "domain": "history_society",
+    "definition_plain": "一定发展阶段的生产关系总和构成社会的现实经济基础（Basis），其上竖立着法律、政治制度与相应的社会意识形式等上层建筑（Überbau）；经济基础制约上层建筑，上层建筑亦具有相对自主性并强力反作用于基础。",
+    "philology_note": "「基础/上层建筑」是1859年《序言》采用的建筑学隐喻，而非僵硬的物理决定论模型。马克思在《雾月十八日》中早就展示了国家官僚凌驾阶级的相对自主性，恩格斯在1890年致布洛赫信中更明言「经济归根到底起决定作用，绝非唯一因素」。",
+    "evolution_stages": [
+      {
+        "year": 1843,
+        "work_id": "work-critique-hegel-right",
+        "stage": "《黑格尔法哲学批判》颠倒黑格尔，提出市民社会而非国家是基础前提。"
+      },
+      {
+        "year": 1852,
+        "work_id": "work-18th-brumaire",
+        "stage": "《雾月十八日》呈现波拿巴国家机器在阶级均势下的高度相对自主性。"
+      },
+      {
+        "year": 1859,
+        "work_id": "work-1859-preface",
+        "stage": "《1859序言》正式以 Basis 与 Überbau 经典术语概括社会结构与变革机制。"
+      }
+    ],
+    "related_concept_ids": [
+      "concept-historical-materialism",
+      "concept-ideology",
+      "concept-state-revolution"
+    ],
+    "successor_notes": [
+      {
+        "person_id": "person-gramsci",
+        "successor_name_zh": "安东尼奥·葛兰西",
+        "successor_name_orig": "Antonio Gramsci",
+        "year": 1933,
+        "source_work": "《狱中札记》",
+        "key_concept": "历史集团与市民社会阵地",
+        "note_text": "葛兰西打破基础与上层建筑的机械二分，提出两者构成有机统一的「历史集团（Historical Bloc）」，并将上层建筑细分为行使强制的「政治社会」与争取文化认同的「市民社会」。",
+        "citation_urls": ["https://plato.stanford.edu/entries/gramsci/"]
+      },
+      {
+        "person_id": "person-althusser",
+        "successor_name_zh": "路易·阿尔都塞",
+        "successor_name_orig": "Louis Althusser",
+        "year": 1970,
+        "source_work": "《意识形态与意识形态国家机器》",
+        "key_concept": "相对自主性与「归根到底」",
+        "note_text": "阿尔都塞指出建筑隐喻只是描述性起点，必须从「生产关系的再生产」视角理解上层建筑的能动作用：政治与意识形态层级具有自身节奏与相对自主性，经济只在「归根到底的最后时刻」起决定作用。",
+        "citation_urls": ["https://plato.stanford.edu/entries/althusser/"]
+      },
+      {
+        "person_id": "person-jameson",
+        "successor_name_zh": "弗雷德里克·詹姆逊",
+        "successor_name_orig": "Fredric Jameson",
+        "year": 1991,
+        "source_work": "《后现代主义，或晚期资本主义的文化逻辑》",
+        "key_concept": "晚期资本主义中的文化经济化",
+        "note_text": "詹姆逊分析在跨国金融与媒体资本主义时代，文化上层建筑不再处于经济之外的独立领地，而是深度商品化并与经济基础交融，成为晚期资本主义扩张自身的核心文化逻辑。",
+        "citation_urls": ["https://www.britannica.com/biography/Fredric-Jameson"]
+      }
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm",
+      "https://plato.stanford.edu/entries/marx/"
+    ],
+    "primary_quotes": [
+      {
+        "zh": "这些生产关系的总和构成社会的经济结构，即有法律的和政治的上层建筑竖立其上并有一定的社会意识形式与之相适应的现实基础。",
+        "orig": "Die Gesamtheit dieser Produktionsverhältnisse bildet die ökonomische Struktur der Gesellschaft, die reale Basis, worauf sich ein juristischer und politischer Überbau erhebt und welcher bestimmte gesellschaftliche Bewußtseinsformen entsprechen.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² II/2, S. 100 / 《政治经济学批判》第一分册·序言 (1859)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "建筑隐喻的边界：经济「归根到底」如何发挥作用？",
+        "positions": "雷蒙·威廉斯与葛兰西批评将基础与上层建筑拆分为两个僵硬楼层，主张文化、法律与习惯本就内嵌于生产实践之中；阿尔都塞则以「相对自主性」与「多元决定」重写这一关系。"
+      }
+    ]
+  },
+  {
+    "id": "concept-ideology",
+    "type": "concept",
+    "name_zh": "意识形态",
+    "name_orig": "Ideologie",
+    "aliases": ["意识形态", "统治思想", "Ideologie", "Ideology"],
+    "proposed_year": 1846,
+    "proposed_work_id": "work-german-ideology",
+    "era_id": "era-paris-brussels",
+    "domain": "philosophy",
+    "definition_plain": "特定统治阶级把自身特殊利益伪装成全社会永恒「普遍利益」与自然常识的观念体系。意识形态并非纯粹主观撒谎，而是根植于分裂社会分工与商品交换表象中的颠倒意识。",
+    "philology_note": "法语 idéologie 原为特拉西提出的「观念学」。马克思在《德意志意识形态》中赋予其鲜明批判含义，以「暗箱成像（camera obscura）」比喻观念如何倒置现实生活过程。",
+    "evolution_stages": [
+      {
+        "year": 1844,
+        "work_id": "work-hegel-right-intro",
+        "stage": "宗教批判揭示虚幻观念根植于需要幻觉的尘世颠倒世界。"
+      },
+      {
+        "year": 1846,
+        "work_id": "work-german-ideology",
+        "stage": "《德意志意识形态》提出「暗箱颠倒」与「统治阶级的思想即占统治地位的思想」。"
+      },
+      {
+        "year": 1867,
+        "work_id": "work-capital-v1",
+        "stage": "《资本论》通过商品拜物教与工资形式，揭示资本主义意识形态如何从日常市场交换中自发生成。"
+      }
+    ],
+    "related_concept_ids": [
+      "concept-commodity-fetishism",
+      "concept-base-superstructure",
+      "concept-class-struggle"
+    ],
+    "successor_notes": [
+      {
+        "person_id": "person-gramsci",
+        "successor_name_zh": "安东尼奥·葛兰西",
+        "successor_name_orig": "Antonio Gramsci",
+        "year": 1933,
+        "source_work": "《狱中札记》",
+        "key_concept": "文化霸权（Hegemony）与常识争夺",
+        "note_text": "葛兰西将意识形态视为凝聚社会集团的实践水泥而非单纯幻觉：发达资本主义国家主要依靠学校、教会、报刊塑造「常识」来赢得被统治者的主动同意，革命必须先在文化领导权阵地展开争夺。",
+        "citation_urls": ["https://plato.stanford.edu/entries/gramsci/"]
+      },
+      {
+        "person_id": "person-althusser",
+        "successor_name_zh": "路易·阿尔都塞",
+        "successor_name_orig": "Louis Althusser",
+        "year": 1970,
+        "source_work": "《意识形态与意识形态国家机器》",
+        "key_concept": "意识形态国家机器（ISA）与询唤",
+        "note_text": "阿尔都塞颠覆「虚假意识」心理模型，指出意识形态物化为学校、家庭、媒体等日常制度仪式，通过「询唤（Interpellation）」把个体呼唤为主体，使其自愿认同并进入现存生产关系的位置。",
+        "citation_urls": ["https://plato.stanford.edu/entries/althusser/"]
+      },
+      {
+        "person_id": "person-jameson",
+        "successor_name_zh": "弗雷德里克·詹姆逊",
+        "successor_name_orig": "Fredric Jameson",
+        "year": 1981,
+        "source_work": "《政治无意识》",
+        "key_concept": "政治无意识与叙事符号解构",
+        "note_text": "詹姆逊指出一切文学艺术与大众叙事都在潜意识层面为无法在现实中化解的社会阶级矛盾提供「想象性解决」，意识形态批判需同时揭示其操纵性与深藏的乌托邦集体渴望。",
+        "citation_urls": ["https://www.britannica.com/biography/Fredric-Jameson"]
+      }
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm",
+      "https://plato.stanford.edu/entries/marx/"
+    ],
+    "primary_quotes": [
+      {
+        "zh": "统治阶级的思想在每一时代都是占统治地位的思想。……每一个企图取代旧统治阶级的新阶级，为了达到自己的目的不得不把自己的利益说成是社会全体成员的共同利益。",
+        "orig": "Die Gedanken der herrschenden Klasse sind in jeder Epoche die herrschenden Gedanken… Jede neue Klasse nämlich, die sich an die Stelle einer vor ihr herrschenden setzt, ist genötigt, ihr Interesse als das gemeinschaftliche Interesse aller Mitglieder der Gesellschaft darzustellen.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/5 / 《德意志意识形态》第一章 (1845–46)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "意识形态究竟是「虚假意识」还是无意识物质仪式？",
+        "positions": "传统解读把意识形态理解为头脑中的错误观念；阿尔都塞与齐泽克指出，意识形态深植于日常制度实践之中——人们「明知如此，却依然照做」，绝非单靠知识启蒙就能破除。"
+      }
+    ]
+  },
+  {
+    "id": "concept-class-struggle",
+    "type": "concept",
+    "name_zh": "阶级与阶级斗争",
+    "name_orig": "Klasse und Klassenkampf",
+    "aliases": ["阶级", "阶级斗争", "无产阶级", "Klassenkampf", "Class Struggle"],
+    "proposed_year": 1848,
+    "proposed_work_id": "work-communist-manifesto",
+    "era_id": "era-paris-brussels",
+    "domain": "history_society",
+    "definition_plain": "阶级并非按收入高低划定的统计分层，而是由人们与生产资料所有权及剩余劳动占有之间的客观关系所界定；不同阶级围绕剩余产品与社会控制权的冲突构成阶级社会演进的直接动力。",
+    "philology_note": "马克思在1852年致魏德迈信中特别澄清：发现现代阶级与阶级斗争的功劳属于资产阶级史学家（基佐、梯叶里等）和经济学家；马克思的独创在于证明阶级的存在仅同特定历史生产阶段相联系，并终将通向无阶级社会。",
+    "evolution_stages": [
+      {
+        "year": 1847,
+        "work_id": "work-poverty-philosophy",
+        "stage": "《哲学的贫困》区分客观经济处境的「自在阶级」与形成共同政治意识的「自为阶级」。"
+      },
+      {
+        "year": 1848,
+        "work_id": "work-communist-manifesto",
+        "stage": "《共产党宣言》凝练资产阶级与无产阶级两大对立营垒的宏大历史图景。"
+      },
+      {
+        "year": 1865,
+        "work_id": "work-capital-v3",
+        "stage": "《资本论》第三卷第五十二章《阶级》试图系统定义资本主义三大阶级，手稿恰在最紧要处中止。"
+      }
+    ],
+    "related_concept_ids": [
+      "concept-surplus-value",
+      "concept-state-revolution",
+      "concept-communism"
+    ],
+    "successor_notes": [
+      {
+        "person_id": "person-lenin",
+        "successor_name_zh": "弗拉基米尔·列宁",
+        "successor_name_orig": "Vladimir Lenin",
+        "year": 1902,
+        "source_work": "《怎么办？》",
+        "key_concept": "工联意识 vs 革命政治阶级意识",
+        "note_text": "列宁指出工人阶级单靠自发经济斗争往往只能产生局限在工资工时内的「工联主义意识」，须借由严密组织的革命政党从外部灌输全局性的社会主义政治阶级意识。",
+        "citation_urls": ["https://www.marxists.org/archive/lenin/works/1901/witbd/index.htm"]
+      },
+      {
+        "person_id": "person-lukacs",
+        "successor_name_zh": "格奥尔格·卢卡奇",
+        "successor_name_orig": "György Lukács",
+        "year": 1923,
+        "source_work": "《历史与阶级意识》",
+        "key_concept": "赋予的阶级意识（Zugerechnetes Bewusstsein）",
+        "note_text": "卢卡奇区分工人日常经验心理与「赋予的阶级意识」：由于无产阶级在资本主义商品化中同时是客体也是活劳动主体，其历史位置使其拥有洞察社会总体结构的独特认识论特权。",
+        "citation_urls": ["https://plato.stanford.edu/entries/lukacs/"]
+      },
+      {
+        "person_id": "person-harvey",
+        "successor_name_zh": "大卫·哈维",
+        "successor_name_orig": "David Harvey",
+        "year": 2012,
+        "source_work": "《叛逆的城市》",
+        "key_concept": "城市化与当代广义阶级斗争",
+        "note_text": "面对去工业化与全球零工经济，哈维将阶级斗争从传统工厂车间拓展到整座城市的空间生产与日常生活——反抗房租掠夺、公共空间私有化与债务奴役都是21世纪核心阶级冲突。",
+        "citation_urls": ["https://www.britannica.com/biography/David-Harvey"]
+      }
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm",
+      "https://www.marxists.org/archive/marx/works/1852/letters/52_03_05-ab.htm"
+    ],
+    "primary_quotes": [
+      {
+        "zh": "至今一切社会的历史都是阶级斗争的历史。自由民和奴隶、贵族和平民、领主和农奴、行会师傅和帮工，一句话，压迫者和被压迫者，始终处于相互对立的地位。",
+        "orig": "Die Geschichte aller bisherigen Gesellschaft ist die Geschichte von Klassenkämpfen.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/6 / 《共产党宣言》第一章 (1848)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "白领中产、零工劳动与交叉压迫下的当代阶级边界",
+        "positions": "埃里克·奥林·赖特提出「矛盾阶级位置」以解析管理者与知识劳工；社会再生产理论家（如南希·弗雷泽、西尔维娅·费代里奇）指出，无酬家务照料劳动与种族/性别压迫与雇佣剥削紧密交织。"
+      }
+    ]
+  },
+  {
+    "id": "concept-commodity-dual-labor",
+    "type": "concept",
+    "name_zh": "商品与劳动二重性",
+    "name_orig": "Ware und Doppelcharakter der Arbeit",
+    "aliases": ["商品", "使用价值", "交换价值", "劳动二重性", "具体劳动", "抽象劳动", "Commodity"],
+    "proposed_year": 1867,
+    "proposed_work_id": "work-capital-v1",
+    "era_id": "era-capital-late",
+    "domain": "political_economy",
+    "definition_plain": "商品兼具满足具体需求的「使用价值」与可量化交换的「价值」二重属性；与之对应，生产商品的劳动既是创造不同有用物的「具体劳动」，又是耗费无差别人类脑力体力、形成价值的「抽象劳动」。",
+    "philology_note": "马克思在1867年8月24日致恩格斯信中自豪宣称，《资本论》最精彩之处之一就是开篇即揭示了劳动的二重性——这是「理解政治经济学的枢纽」，也是超越亚当·斯密与李嘉图的决定性突破。注意：交换价值在比例上抽离使用价值，但无使用价值之物绝不能有价值。",
+    "evolution_stages": [
+      {
+        "year": 1859,
+        "work_id": "work-1859-preface",
+        "stage": "《政治经济学批判》第一分册首次系统区分具体有用劳动与一般抽象社会劳动。"
+      },
+      {
+        "year": 1867,
+        "work_id": "work-capital-v1",
+        "stage": "《资本论》第一卷第一章将劳动二重性确立为剖析货币起源与剩余价值的全书基石。"
+      }
+    ],
+    "related_concept_ids": [
+      "concept-labor-theory-of-value",
+      "concept-commodity-fetishism",
+      "concept-surplus-value"
+    ],
+    "successor_notes": [
+      {
+        "person_id": "person-lukacs",
+        "successor_name_zh": "格奥尔格·卢卡奇",
+        "successor_name_orig": "György Lukács",
+        "year": 1923,
+        "source_work": "《历史与阶级意识》",
+        "key_concept": "商品形式作为现代社会普遍结构",
+        "note_text": "卢卡奇抓住《资本论》第一章指出，商品交换中「抽象可计算性」压倒「具体质性差异」的逻辑，一旦成为全社会主导形式，便将人的时间、技能与意识全部压缩为可定量交易的抽象碎片。",
+        "citation_urls": ["https://plato.stanford.edu/entries/lukacs/"]
+      },
+      {
+        "person_id": "person-benjamin",
+        "successor_name_zh": "瓦尔特·本雅明",
+        "successor_name_orig": "Walter Benjamin",
+        "year": 1936,
+        "source_work": "《机械复制时代的艺术作品》",
+        "key_concept": "展示价值取代膜拜价值",
+        "note_text": "本雅明将商品二重性与现代复制媒介结合，揭示艺术品在资本主义市场与机械复制冲击下摆脱神圣独一性（灵晕），在展览交换与大众文化政治中裂变出全新的审美经验。",
+        "citation_urls": ["https://plato.stanford.edu/entries/benjamin/"]
+      },
+      {
+        "person_id": "person-harvey",
+        "successor_name_zh": "大卫·哈维",
+        "successor_name_orig": "David Harvey",
+        "year": 2014,
+        "source_work": "《十七个矛盾与资本主义的终结》",
+        "key_concept": "住房等公共品的使用价值与交换价值撕裂",
+        "note_text": "哈维以当代房地产金融危机为鲜活例证，说明将住房这一基本生活使用价值完全从属于金融投机交换价值时，必然制造社会居住危机与系统性金融崩塌。",
+        "citation_urls": ["https://www.britannica.com/biography/David-Harvey"]
+      }
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+      "https://plato.stanford.edu/entries/marx/"
+    ],
+    "primary_quotes": [
+      {
+        "zh": "一切劳动，一方面是人类劳动力在生理学意义上的耗费；就相同的或抽象的人类劳动这个属性来说，它形成商品价值。一切劳动，另一方面是人类劳动力在特殊的有一定目的的形式上的耗费；就具体的有用的劳动这个属性来说，它生产使用价值。",
+        "orig": "Alle Arbeit ist einerseits Verausgabung menschlicher Arbeitskraft im physiologischen Sinn, und in dieser Eigenschaft gleicher menschlicher oder abstrakt menschlicher Arbeit bildet sie den Warenwert. Alle Arbeit ist andrerseits Verausgabung menschlicher Arbeitskraft in besondrer zweckbestimmter Form, und in dieser Eigenschaft konkreter nützlicher Arbeit produziert sie Gebrauchswerte.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² II/5, S. 25 / 《资本论》第一卷第一章第二节 (1867)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "抽象劳动究竟是「生理能量耗费」还是「社会交换抽象」？",
+        "positions": "鲁宾学派与德国「新马克思阅读」强调抽象劳动绝非纯生理概念，而是在普遍商品交换关系中将千差万别的私人劳动事后化约为同质社会价值的独特社会形式。"
+      }
+    ]
+  },
+  {
+    "id": "concept-labor-theory-of-value",
+    "type": "concept",
+    "name_zh": "劳动价值论",
+    "name_orig": "Arbeitswerttheorie",
+    "aliases": [
+      "劳动价值论",
+      "社会必要劳动时间",
+      "价值规律",
+      "Labor Theory of Value",
+      "Arbeitswerttheorie"
+    ],
+    "proposed_year": 1867,
+    "proposed_work_id": "work-capital-v1",
+    "era_id": "era-capital-late",
+    "domain": "political_economy",
+    "definition_plain": "商品的价值量不是由个别懒惰或熟练工人的耗费决定，而是由现有社会正常生产条件下、社会平均劳动熟练程度和强度所需的「社会必要劳动时间」决定；价值本质上是资本主义私人劳动经市场交换实现社会化的历史关系。",
+    "philology_note": "马克思并未照搬李嘉图的「实体化劳动价值论」，而是通过「价值形式（Wertform）」分析阐明价值只在普遍商品交换中经由货币显现；同时他在《哥达纲领批判》中明确强调自然界与劳动共同创造物质财富（使用价值），价值则是特定历史社会关系。",
+    "evolution_stages": [
+      {
+        "year": 1847,
+        "work_id": "work-poverty-philosophy",
+        "stage": "《哲学的贫困》吸收并历史化李嘉图价值论以批驳普鲁东「构成价值」幻想。"
+      },
+      {
+        "year": 1865,
+        "work_id": "work-value-price-profit",
+        "stage": "《工资、价格和利润》精炼阐明价值、市场价格波动与供求平衡关系。"
+      },
+      {
+        "year": 1867,
+        "work_id": "work-capital-v1",
+        "stage": "《资本论》第一卷完整确立「社会必要劳动时间」与价值形式演化理论。"
+      }
+    ],
+    "related_concept_ids": [
+      "concept-commodity-dual-labor",
+      "concept-surplus-value",
+      "concept-capital-accumulation"
+    ],
+    "successor_notes": [
+      {
+        "person_id": "person-luxemburg",
+        "successor_name_zh": "罗莎·卢森堡",
+        "successor_name_orig": "Rosa Luxemburg",
+        "year": 1913,
+        "source_work": "《资本积累论》",
+        "key_concept": "价值实现难题与全球扩张",
+        "note_text": "卢森堡深入审视《资本论》的价值再生产图式，追问在纯粹封闭的资本主义体系中不断增长的剩余价值究竟由谁购买实现，由此推导出资本必须持续吞并前资本主义世界以实现价值。",
+        "citation_urls": [
+          "https://www.marxists.org/archive/luxemburg/1913/accumulation-capital/index.htm"
+        ]
+      },
+      {
+        "person_id": "person-kautsky",
+        "successor_name_zh": "卡尔·考茨基",
+        "successor_name_orig": "Karl Kautsky",
+        "year": 1887,
+        "source_work": "《卡尔·马克思的经济学说》",
+        "key_concept": "价值规律的普及化与工人教育",
+        "note_text": "考茨基撰写的经典导读本经恩格斯亲自审定，首次把马克思复杂的劳动价值论转化为欧洲百万工人可理解的经济学教科书，并整理出版了《剩余价值理论》完整呈现马克思对斯密李嘉图的批判史。",
+        "citation_urls": ["https://www.marxists.org/archive/kautsky/index.htm"]
+      },
+      {
+        "person_id": "person-harvey",
+        "successor_name_zh": "大卫·哈维",
+        "successor_name_orig": "David Harvey",
+        "year": 2018,
+        "source_work": "《马克思、资本与经济理性的疯狂》",
+        "key_concept": "价值作为运动中的反价值张力",
+        "note_text": "哈维强调马克思的价值绝非静止贴在商品上的标签，而是穿越生产、流通、货币与消费全程的「运动中的价值」；债务违约、罢工与生态危机随时会作为「反价值」中断其循环。",
+        "citation_urls": ["https://www.britannica.com/biography/David-Harvey"]
+      }
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/marx/",
+      "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm"
+    ],
+    "primary_quotes": [
+      {
+        "zh": "社会必要劳动时间是在现有的社会正常的生产条件下，在社会平均的劳动熟练程度和劳动强度下制造某种使用价值所需要的劳动时间。",
+        "orig": "Gesellschaftlich notwendige Arbeitszeit ist Arbeitszeit, erheischt, um irgendeinen Gebrauchswert mit den vorhandenen gesellschaftlich-normalen Produktionsbedingungen und dem gesellschaftlichen Durchschnittsgrad von Geschick und Intensität der Arbeit darzustellen.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² II/5, S. 19 / 《资本论》第一卷第一章第一节 (1867)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "边际效用革命与「价值转形」对劳动价值论的百年挑战",
+        "positions": "新古典经济学以主观边际效用取代劳动价值论；马克思主义政治经济学家（如安瓦尔·谢赫、弗莱利与莫斯利）则以宏观实证数据证明，长期相对价格与资本利润波动仍高度受制于社会劳动时间与价值规律。"
+      }
+    ]
+  },
+  {
+    "id": "concept-surplus-value",
+    "type": "concept",
+    "name_zh": "劳动力商品与剩余价值",
+    "name_orig": "Arbeitskraft und Mehrwert",
+    "aliases": [
+      "剩余价值",
+      "劳动力",
+      "剥削",
+      "Mehrwert",
+      "Arbeitskraft",
+      "Surplus Value",
+      "Exploitation"
+    ],
+    "proposed_year": 1858,
+    "proposed_work_id": "work-grundrisse",
+    "era_id": "era-revolution-soho",
+    "domain": "political_economy",
+    "definition_plain": "在自由契约与等价交换的市场表象下，工人出卖的不是「劳动」而是自身的「劳动力（Arbeitskraft）」。资本家按等价支付维持劳动力再生产的工资（必要劳动时间），却合法占有工人在剩余劳动时间内创造的超额价值——即剩余价值（Mehrwert）。",
+    "philology_note": "严格区分「劳动（Arbeit）」与「劳动力（Arbeitskraft）」是马克思1857–1867年间最关键的科学发现。绝不能误解为「资本家违背市场规则压低工资低于劳动价值」——恰恰是在完全遵守等价交换的前提下，剥削依然结构性地必然发生！",
+    "evolution_stages": [
+      {
+        "year": 1849,
+        "work_id": "work-wage-labour-capital",
+        "stage": "《雇佣劳动与资本》尚沿用古典术语「出卖劳动」，已敏锐察觉资本对活劳动的增殖支配。"
+      },
+      {
+        "year": 1858,
+        "work_id": "work-grundrisse",
+        "stage": "《大纲》首次完成「劳动力（Arbeitsvermögen / Arbeitskraft）」概念突破并推导剩余价值。"
+      },
+      {
+        "year": 1867,
+        "work_id": "work-capital-v1",
+        "stage": "《资本论》第一卷系统划分不变资本/可变资本、绝对剩余价值（延长工时）与相对剩余价值（技术提效）。"
+      }
+    ],
+    "related_concept_ids": [
+      "concept-labor-theory-of-value",
+      "concept-capital-accumulation",
+      "concept-class-struggle"
+    ],
+    "successor_notes": [
+      {
+        "person_id": "person-luxemburg",
+        "successor_name_zh": "罗莎·卢森堡",
+        "successor_name_orig": "Rosa Luxemburg",
+        "year": 1913,
+        "source_work": "《资本积累论》",
+        "key_concept": "剩余价值的全球资本化与殖民掠夺",
+        "note_text": "卢森堡指出榨取剩余价值只是资本循环的第一步，剩余价值能否在市场上变现并再投资才是帝国主义军备竞赛与瓜分殖民地的真正经济引擎。",
+        "citation_urls": [
+          "https://www.marxists.org/archive/luxemburg/1913/accumulation-capital/index.htm"
+        ]
+      },
+      {
+        "person_id": "person-marcuse",
+        "successor_name_zh": "赫伯特·马尔库塞",
+        "successor_name_orig": "Herbert Marcuse",
+        "year": 1964,
+        "source_work": "《单向度的人》",
+        "key_concept": "自动化生产与剩余压抑",
+        "note_text": "呼应马克思《大纲》机器论片断，马尔库塞指出高度自动化已经具备大幅缩减必要劳动时间的物质条件，但资本主义为维系统治秩序强行维持不必要的「剩余压抑」与过度劳作。",
+        "citation_urls": ["https://plato.stanford.edu/entries/marcuse/"]
+      },
+      {
+        "person_id": "person-harvey",
+        "successor_name_zh": "大卫·哈维",
+        "successor_name_orig": "David Harvey",
+        "year": 2003,
+        "source_work": "《新帝国主义》",
+        "key_concept": "剥夺性积累（Accumulation by Dispossession）",
+        "note_text": "哈维证明除工厂生产中的常规剩余价值榨取外，当代新自由主义资本主义还通过公共资产私有化、金融掠夺、知识产权垄断与数据圈地等持续不断的「剥夺性积累」攫取巨额财富。",
+        "citation_urls": ["https://www.britannica.com/biography/David-Harvey"]
+      }
+    ],
+    "citation_urls": [
+      "https://plato.stanford.edu/entries/exploitation/",
+      "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm"
+    ],
+    "primary_quotes": [
+      {
+        "zh": "劳动力的价值，是由生产、发展、维持和延续劳动力所必需的生活资料的价值决定的。……然而劳动力的使用即劳动本身创造的价值，却大大超过劳动力自身的价值。",
+        "orig": "Der Wert der Arbeitskraft, gleich dem jeder andren Ware, ist bestimmt durch die zur Produktion, also auch Reproduktion, dieses spezifischen Artikels notwendige Arbeitszeit.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² II/5, S. 122 / 《资本论》第一卷第四章第三节 (1867)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "马克思是否认为资本主义剥削「不公正」？",
+        "positions": "艾伦·伍德指出马克思强调按资本主义市场交换法权本身看，雇佣剥削并不「违背」资产阶级正义；G. A. 科恩与诺曼·杰拉斯则反驳称，马克思在更高的人类自由解放尺度上无疑将无酬占有他人剩余劳动视作深刻的非正义。"
+      }
+    ]
+  },
+  {
+    "id": "concept-commodity-fetishism",
+    "type": "concept",
+    "name_zh": "商品拜物教",
+    "name_orig": "Warenfetischismus",
+    "aliases": ["商品拜物教", "拜物教", "Warenfetischismus", "Commodity Fetishism"],
+    "proposed_year": 1867,
+    "proposed_work_id": "work-capital-v1",
+    "era_id": "era-capital-late",
+    "domain": "political_economy",
+    "definition_plain": "在普遍商品生产社会中，彼此独立的私人劳动只有通过市场交换才能发生社会联系，从而使「人与人之间的社会劳动关系」必然颠倒呈现为「物与物之间的自然属性与价格关系」，宛如商品天生具有支配人类命运的神秘魔力。",
+    "philology_note": "马克思借用18世纪民族志关于西非「拜物（fetish）」的宗教比喻指出：商品拜物教不是单纯心理错觉或资本家欺骗，而是资本主义社会关系客观的「真实幻象」——只有当社会生产处于自由联合体自觉计划控制下，这层神秘纱幕才会真正揭去。",
+    "evolution_stages": [
+      {
+        "year": 1844,
+        "work_id": "work-1844-manuscripts",
+        "stage": "早期以宗教异化和金钱拜物揭露人被自身创造的货币所奴役。"
+      },
+      {
+        "year": 1867,
+        "work_id": "work-capital-v1",
+        "stage": "《资本论》第一卷第一章第四节《商品的拜物教性质及其秘密》将其发展为社会客观幻象理论，并延伸至货币拜物教与资本拜物教。"
+      }
+    ],
+    "related_concept_ids": [
+      "concept-alienation",
+      "concept-commodity-dual-labor",
+      "concept-ideology"
+    ],
+    "successor_notes": [
+      {
+        "person_id": "person-lukacs",
+        "successor_name_zh": "格奥尔格·卢卡奇",
+        "successor_name_orig": "György Lukács",
+        "year": 1923,
+        "source_work": "《历史与阶级意识》",
+        "key_concept": "全社会普遍物化结构",
+        "note_text": "卢卡奇以《资本论》商品拜物教一节作为整部《历史与阶级意识》的理论支点，认为商品拜物教不仅是经济学谜题，更是整个资产阶级现代性文明的主客体分裂密码。",
+        "citation_urls": ["https://plato.stanford.edu/entries/lukacs/"]
+      },
+      {
+        "person_id": "person-benjamin",
+        "successor_name_zh": "瓦尔特·本雅明",
+        "successor_name_orig": "Walter Benjamin",
+        "year": 1935,
+        "source_work": "《巴黎，19世纪的首都》（拱廊街计划）",
+        "key_concept": "商品幻梦景观（Phantasmagoria）",
+        "note_text": "本雅明将商品拜物教引入都市视觉文化研究：19世纪世界博览会、百货橱窗与时尚潮流将商品包装成令人沉醉的「幻梦景观」，使都市人群在炫目展示中忘却背后的生产剥削。",
+        "citation_urls": ["https://plato.stanford.edu/entries/benjamin/"]
+      },
+      {
+        "person_id": "person-balibar",
+        "successor_name_zh": "艾蒂安·巴利巴尔",
+        "successor_name_orig": "Étienne Balibar",
+        "year": 1993,
+        "source_work": "《马克思的哲学》",
+        "key_concept": "拜物教作为现代主体建构机制",
+        "note_text": "巴利巴尔指出商品拜物教比早期「意识形态」更具哲学深度：它说明市场交换本身就在不断生产着「自由平等的商品所有者」这一现代法律主体幻象，是经济结构与主体性的双面一体。",
+        "citation_urls": ["https://www.britannica.com/topic/Marxism"]
+      }
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+      "https://plato.stanford.edu/entries/marx/"
+    ],
+    "primary_quotes": [
+      {
+        "zh": "一旦桌子作为商品出现，它就转化为一个可感觉而又超感觉的物。它不仅用它的脚站在地上，而且在对其他一切商品的关系上用头倒立着，从它的木脑袋里生出比它自动跳舞还奇怪得多的狂想。",
+        "orig": "Sobald er aber als Ware auftritt, verwandelt er sich in ein sinnlich übersinnliches Ding. Er steht nicht nur mit seinen Füßen auf dem Boden, sondern er stellt sich allen andren Waren gegenüber auf den Kopf.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² II/5, S. 43 / 《资本论》第一卷第一章第四节 (1867)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "拜物教是主观错觉还是「客观的真实外观」？",
+        "positions": "当代学界高度共识认为：商品拜物教绝非简单的心理误会，在分散私人生产社会里，物与物的市场关系确实客观地支配着人与人的命运——所以光靠拆穿思想幻觉无法消除拜物教，必须变革社会生产组织方式。"
+      }
+    ]
+  },
+  {
+    "id": "concept-capital-accumulation",
+    "type": "concept",
+    "name_zh": "资本积累与经济危机",
+    "name_orig": "Kapitalakkumulation und Krise",
+    "aliases": ["资本积累", "经济危机", "原始积累", "利润率下降", "Capital Accumulation", "Crisis"],
+    "proposed_year": 1867,
+    "proposed_work_id": "work-capital-v1",
+    "era_id": "era-capital-late",
+    "domain": "political_economy",
+    "definition_plain": "资本按其本性必须不断将剩余价值转化为新资本进行扩大再生产；这一进程一方面依赖暴力圈地与殖民掠夺的「原始积累」开端，另一方面因竞争驱动技术替代活劳动，引发产业后备军扩张、周期性生产过剩与利润率趋向下降的内生危机。",
+    "philology_note": "马克思拒绝古典经济学把危机归结为外部战争或偶然政策失误的「萨伊定律」，证明危机根植于资本主义生产无限扩张冲动与群众有支付能力消费受限之间的结构性矛盾。",
+    "evolution_stages": [
+      {
+        "year": 1848,
+        "work_id": "work-communist-manifesto",
+        "stage": "《共产党宣言》生动刻画「社会瘟疫」般的商业周期性生产过剩危机。"
+      },
+      {
+        "year": 1867,
+        "work_id": "work-capital-v1",
+        "stage": "《资本论》第一卷第七篇揭示资本积累一般规律、产业后备军与血腥的「原始积累」。"
+      },
+      {
+        "year": 1865,
+        "work_id": "work-capital-v3",
+        "stage": "《资本论》第三卷阐发资本有机构成提高导致的「一般利润率趋向下降规律」及信用金融泡沫。"
+      }
+    ],
+    "related_concept_ids": [
+      "concept-surplus-value",
+      "concept-labor-theory-of-value",
+      "concept-late-multilinear"
+    ],
+    "successor_notes": [
+      {
+        "person_id": "person-luxemburg",
+        "successor_name_zh": "罗莎·卢森堡",
+        "successor_name_orig": "Rosa Luxemburg",
+        "year": 1913,
+        "source_work": "《资本积累论》",
+        "key_concept": "资本积累对非资本主义外围的永恒依赖",
+        "note_text": "卢森堡挑战将原始积累视为遥远历史起点的旧见解，证明资本积累自始至终伴随对全球自然经济、农民与殖民地的暴力瓦解，而一旦全球全部资本主义化，体系将陷入终极实现死结。",
+        "citation_urls": [
+          "https://www.marxists.org/archive/luxemburg/1913/accumulation-capital/index.htm"
+        ]
+      },
+      {
+        "person_id": "person-lenin",
+        "successor_name_zh": "弗拉基米尔·列宁",
+        "successor_name_orig": "Vladimir Lenin",
+        "year": 1916,
+        "source_work": "《帝国主义是资本主义的最高阶段》",
+        "key_concept": "垄断金融资本与资本输出",
+        "note_text": "列宁接续马克思关于资本积聚与集中的分析，总结20世纪初资本主义进入以卡特尔垄断、银行与工业融合形成金融寡头、资本输出取代商品输出为特征的帝国主义阶段。",
+        "citation_urls": ["https://www.marxists.org/archive/lenin/works/1916/imp-hsc/index.htm"]
+      },
+      {
+        "person_id": "person-harvey",
+        "successor_name_zh": "大卫·哈维",
+        "successor_name_orig": "David Harvey",
+        "year": 1982,
+        "source_work": "《资本的限度》",
+        "key_concept": "时空修复（Spatial-Temporal Fix）",
+        "note_text": "哈维揭示资本面对过度积累危机时并不立刻崩溃，而是通过大规模基建信贷（时间延后）和向全球新地区迁移扩张（空间转移）不断将危机推迟并放大为全球性金融动荡。",
+        "citation_urls": ["https://www.britannica.com/biography/David-Harvey"]
+      }
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1867-c1/ch25.htm",
+      "https://www.marxists.org/archive/marx/works/1894-c3/ch13.htm"
+    ],
+    "primary_quotes": [
+      {
+        "zh": "积累啊，积累！这就是摩西和先知们！……在一极是财富的积累，同时在另一极，即在把自己的产品作为资本来生产的阶级方面，是贫困、劳动折磨、受奴役、无知、粗野和道德堕落的积累。",
+        "orig": "Akkumuliert, akkumuliert! Das ist Moses und die Propheten! … Akkumulation von Reichtum auf dem einen Pol ist also zugleich Akkumulation von Elend, Arbeitsqual, Sklaverei… auf dem Gegenpol.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² II/5, S. 482, 519 / 《资本论》第一卷第二十二、二十三章 (1867)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1867-c1/ch25.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "一般利润率趋向下降规律（LTFRP）究竟是否必然引发危机？",
+        "positions": "置盐定理曾质疑技术革新能否压低一般利润率；而安德鲁·克莱曼、迈克尔·罗伯茨与罗伯特·布伦纳通过动态非均衡模型与二战后实证利润率曲线，围绕利润率下降与金融化危机的根源展开了持续数十年的激烈交锋。"
+      }
+    ]
+  },
+  {
+    "id": "concept-state-revolution",
+    "type": "concept",
+    "name_zh": "国家与革命",
+    "name_orig": "Staat und Revolution",
+    "aliases": ["国家", "革命", "巴黎公社", "无产阶级专政", "Staat", "Revolution", "State"],
+    "proposed_year": 1848,
+    "proposed_work_id": "work-communist-manifesto",
+    "era_id": "era-paris-brussels",
+    "domain": "politics_state",
+    "definition_plain": "国家并非凌驾阶级之上的中立仲裁者，而是阶级矛盾不可调和的产物，既充当维护占统治地位生产关系的强制机关，又在特定格局中展现官僚相对自主性；巴黎公社经验促使马克思明确提出必须以高度民主自治的新型公社形式取代旧式官僚军事国家机器。",
+    "philology_note": "马克思的国家理论绝非一成不变的教条，而随重大历史实践不断自我革新：1848年强调夺取政权，1852年剖析官僚自主性，1871年亲见巴黎公社后正式修正《宣言》，1872年海牙大会亦承认英美等国存在和平过渡的可能。",
+    "evolution_stages": [
+      {
+        "year": 1848,
+        "work_id": "work-communist-manifesto",
+        "stage": "《共产党宣言》提出国家是「管理整个资产阶级共同事务的委员会」。"
+      },
+      {
+        "year": 1852,
+        "work_id": "work-18th-brumaire",
+        "stage": "《雾月十八日》剖析军事官僚国家机器脱离单一阶级控制的相对自主性。"
+      },
+      {
+        "year": 1871,
+        "work_id": "work-civil-war-france",
+        "stage": "《法兰西内战》总结巴黎公社：必须打碎旧国家机器，实行普选、随时罢免与工人薪资制。"
+      }
+    ],
+    "related_concept_ids": [
+      "concept-class-struggle",
+      "concept-base-superstructure",
+      "concept-communism"
+    ],
+    "successor_notes": [
+      {
+        "person_id": "person-lenin",
+        "successor_name_zh": "弗拉基米尔·列宁",
+        "successor_name_orig": "Vladimir Lenin",
+        "year": 1917,
+        "source_work": "《国家与革命》",
+        "key_concept": "打碎旧国家机器与苏维埃国家消亡论",
+        "note_text": "1917年夏列宁重读马克思恩格斯全部国家文献，抨击考茨基议会改良主义，强调必须以工人代表苏维埃彻底打碎资产阶级常备军与官僚机器，并预期随着阶级消除国家将逐步自行消亡。",
+        "citation_urls": ["https://www.marxists.org/archive/lenin/works/1917/staterev/index.htm"]
+      },
+      {
+        "person_id": "person-luxemburg",
+        "successor_name_zh": "罗莎·卢森堡",
+        "successor_name_orig": "Rosa Luxemburg",
+        "year": 1918,
+        "source_work": "《论俄国革命》",
+        "key_concept": "革命民主与反对一党官僚化警示",
+        "note_text": "卢森堡热烈赞扬十月革命勇气，却敏锐预警取消普选、新闻自由与集会自由将令苏维埃生命窒息、蜕变为少数领袖专断，留下名言「没有不受限制的民主生活，社会主义便无从建成」。",
+        "citation_urls": [
+          "https://www.marxists.org/archive/luxemburg/1918/russian-revolution/index.htm"
+        ]
+      },
+      {
+        "person_id": "person-gramsci",
+        "successor_name_zh": "安东尼奥·葛兰西",
+        "successor_name_orig": "Antonio Gramsci",
+        "year": 1933,
+        "source_work": "《狱中札记》",
+        "key_concept": "阵地战 vs 运动战与完整国家",
+        "note_text": "葛兰西对比1917年俄国与西方发达社会指出：西方国家背后筑有层层市民社会「战壕」（文化、教育、协会），不能照搬正面突袭的「运动战」，而必须展开长期的意识形态与制度「阵地战」。",
+        "citation_urls": ["https://plato.stanford.edu/entries/gramsci/"]
+      },
+      {
+        "person_id": "person-pannekoek",
+        "successor_name_zh": "安东尼·潘涅库克",
+        "successor_name_orig": "Anton Pannekoek",
+        "year": 1946,
+        "source_work": "《工人委员会》",
+        "key_concept": "委员会自治反官僚主义",
+        "note_text": "潘涅库克承接马克思《法兰西内战》公社精神，认为用政党国家化取代私人资本只会造就国家官僚统治，唯有基层工厂与社区工人委员会直接民主管理才能真正解放劳动者。",
+        "citation_urls": ["https://www.marxists.org/archive/pannekoe/index.htm"]
+      }
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1871/civil-war-france/ch05.htm",
+      "https://plato.stanford.edu/entries/marx/"
+    ],
+    "primary_quotes": [
+      {
+        "zh": "现代的国家政权不过是管理整个资产阶级的共同事务的委员会罢了。……但在巴黎公社之后，工人阶级不能简单地掌握现成的国家机器，并运用它来达到自己的目的。",
+        "orig": "Die moderne Staatsgewalt ist nur ein Ausschuß, der die gemeinschaftlichen Geschäfte der ganzen bürgerlichen Klasse verwaltet.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/6 & I/22 / 《共产党宣言》与《法兰西内战》",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1871/civil-war-france/ch05.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "工具主义国家观 vs 结构相对自主性（密里本德—普兰查斯之辩）",
+        "positions": "20世纪70年代密里本德强调资本精英对国家要职的人事控制，普兰查斯则强调国家作为阶级力量关系的「物质凝结」即便独立于个别资本家也结构性地维护资本再生产——两派均在马克思不同文本中找到了深厚根据。"
+      }
+    ]
+  },
+  {
+    "id": "concept-communism",
+    "type": "concept",
+    "name_zh": "共产主义与自由人联合体",
+    "name_orig": "Kommunismus und Assoziation freier Menschen",
+    "aliases": ["共产主义", "自由人联合体", "按需分配", "Kommunismus", "Communism"],
+    "proposed_year": 1848,
+    "proposed_work_id": "work-communist-manifesto",
+    "era_id": "era-paris-brussels",
+    "domain": "politics_state",
+    "definition_plain": "马克思拒绝开具「未来餐馆的菜单」，将共产主义界定为消灭私有制与强制分工的「现实运动」，其终极形态是「每个人的自由发展是一切人的自由发展的条件」的自由人联合体，并在《哥达纲领批判》中科学区分为第一阶段与高级阶段。",
+    "philology_note": "在《资本论》第三卷中，马克思以极富诗意与严谨性的笔触指出：物质生产始终属于「必然王国」，而缩短工作日是根本前提，在其彼岸才开始以人类自身能力发展为目的的真正「自由王国」。",
+    "evolution_stages": [
+      {
+        "year": 1844,
+        "work_id": "work-1844-manuscripts",
+        "stage": "《1844手稿》视共产主义为私有财产与人类自我异化的积极扬弃。"
+      },
+      {
+        "year": 1848,
+        "work_id": "work-communist-manifesto",
+        "stage": "《共产党宣言》提出「自由人联合体」这一人类解放核心表述。"
+      },
+      {
+        "year": 1875,
+        "work_id": "work-gotha-programme",
+        "stage": "《哥达纲领批判》首次明确区分按劳分配的第一阶段与「各尽所能，按需分配」的高级阶段。"
+      }
+    ],
+    "related_concept_ids": [
+      "concept-alienation",
+      "concept-state-revolution",
+      "concept-class-struggle"
+    ],
+    "successor_notes": [
+      {
+        "person_id": "person-lenin",
+        "successor_name_zh": "弗拉基米尔·列宁",
+        "successor_name_orig": "Vladimir Lenin",
+        "year": 1917,
+        "source_work": "《国家与革命》第五章",
+        "key_concept": "社会主义（第一阶段）与共产主义（高级阶段）",
+        "note_text": "列宁将马克思《哥达纲领批判》中的共产主义第一阶段正式命名为「社会主义社会」，系统论证了该阶段仍须保留按劳分配与对劳动消耗的公共核算直至高级阶段实现。",
+        "citation_urls": ["https://www.marxists.org/archive/lenin/works/1917/staterev/ch05.htm"]
+      },
+      {
+        "person_id": "person-bloch",
+        "successor_name_zh": "恩斯特·布洛赫",
+        "successor_name_orig": "Ernst Bloch",
+        "year": 1959,
+        "source_work": "《希望的原理》",
+        "key_concept": "具体乌托邦与马克思主义「暖流」",
+        "note_text": "布洛赫发掘马克思思想中面向未来的解放愿景，指出共产主义绝非冷冰冰的官僚经济计划，而是植根于现实潜能、回应人类千年自由渴望的「具体乌托邦」。",
+        "citation_urls": ["https://www.britannica.com/biography/Ernst-Bloch"]
+      },
+      {
+        "person_id": "person-marcuse",
+        "successor_name_zh": "赫伯特·马尔库塞",
+        "successor_name_orig": "Herbert Marcuse",
+        "year": 1969,
+        "source_work": "《论解放》",
+        "key_concept": "美学感性解放与超越绩效原则",
+        "note_text": "马尔库塞将马克思关于「自由王国」与缩短工作日的构想延伸至技术自动化时代，设想未来解放社会不仅消灭匮乏，更将使劳动从苦役转化为富有创造美感的自由游戏。",
+        "citation_urls": ["https://plato.stanford.edu/entries/marcuse/"]
+      }
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm",
+      "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch02.htm"
+    ],
+    "primary_quotes": [
+      {
+        "zh": "代替那存在着阶级和阶级对立的资产阶级旧社会的，将是这样一个联合体，在那里，每个人的自由发展是一切人的自由发展的条件。",
+        "orig": "An die Stelle der alten bürgerlichen Gesellschaft … tritt eine Assoziation, worin die freie Entwicklung eines jeden die Bedingung für die freie Entwicklung aller ist.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/6 / 《共产党宣言》第二章 (1848)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch02.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "民主计划经济、公有制与自由个性的制度可能",
+        "positions": "针对20世纪高度集权指令计划的教训，当代学者（如帕特·迪瓦恩的「协商协调」、埃里克·奥林·赖特的「真实乌托邦」与斋藤幸平的「去增长公社」）正重返马克思「自由人联合体」原义，探索民主参与式公共经济方案。"
+      }
+    ]
+  },
+  {
+    "id": "concept-late-multilinear",
+    "type": "concept",
+    "name_zh": "晚年多线历史观与全球视野",
+    "name_orig": "Später Marx & Nicht-lineare Geschichte",
+    "aliases": [
+      "晚年马克思",
+      "多线历史观",
+      "查苏利奇复信",
+      "人类学笔记",
+      "卡夫丁峡谷",
+      "Late Marx"
+    ],
+    "proposed_year": 1881,
+    "proposed_work_id": "work-zasulich-ethnological",
+    "era_id": "era-capital-late",
+    "domain": "history_society",
+    "definition_plain": "晚年马克思经由自学俄语、深入考察俄国农村公社、印度土地制度、阿尔及利亚与摩尔根古代氏族人类学，明确反对将西欧资本主义发展路径教条化为全人类必经的单一铁律，提出多线、开放、反欧洲中心的历史唯物主义视野。",
+    "philology_note": "这一维度是当代 MEGA² 文献学最具突破性的学术纠偏成果：彻底打破了1938年以后长期流传的「五种社会形态机械单线更替」刻板印象，还原了一个至死都在根据全球经验自我更新的开放思想家马克思。",
+    "evolution_stages": [
+      {
+        "year": 1853,
+        "work_id": "work-1859-preface",
+        "stage": "1850年代《纽约每日论坛报》评论印度殖民时仍带「破坏与重建」双重现代性视角。"
+      },
+      {
+        "year": 1879,
+        "work_id": "work-zasulich-ethnological",
+        "stage": "《人类学笔记》大规模研读摩尔根、梅因与科瓦列夫斯基，深刻同情非西方公社反抗殖民瓦解。"
+      },
+      {
+        "year": 1881,
+        "work_id": "work-zasulich-ethnological",
+        "stage": "《给维·伊·查苏利奇的复信》四稿明确限定《资本论》原始积累仅属西欧，肯定非西方跨越「卡夫丁峡谷」的历史可能。"
+      }
+    ],
+    "related_concept_ids": [
+      "concept-historical-materialism",
+      "concept-capital-accumulation",
+      "concept-communism"
+    ],
+    "successor_notes": [
+      {
+        "person_id": "person-luxemburg",
+        "successor_name_zh": "罗莎·卢森堡",
+        "successor_name_orig": "Rosa Luxemburg",
+        "year": 1913,
+        "source_work": "《资本积累论》",
+        "key_concept": "殖民边缘社会与全球资本撞击",
+        "note_text": "卢森堡细致追踪了英法殖民资本如何系统摧毁印度村社、阿尔及利亚公有土地与中国自然经济，将晚年马克思对世界边缘社会的深切关切推向反帝国主义政治经济学核心。",
+        "citation_urls": [
+          "https://www.marxists.org/archive/luxemburg/1913/accumulation-capital/index.htm"
+        ]
+      },
+      {
+        "person_id": "person-harvey",
+        "successor_name_zh": "大卫·哈维",
+        "successor_name_orig": "David Harvey",
+        "year": 2006,
+        "source_work": "《全球资本主义的空间》",
+        "key_concept": "不平衡地理发展理论",
+        "note_text": "哈维吸收晚年马克思的全球视野指出，资本主义从未在地球表面制造均质同步的现代性，而是结构性地制造中心与边缘的「不平衡地理发展」，历史路径天然呈现多元分化。",
+        "citation_urls": ["https://www.britannica.com/biography/David-Harvey"]
+      },
+      {
+        "person_id": "person-balibar",
+        "successor_name_zh": "艾蒂安·巴利巴尔",
+        "successor_name_orig": "Étienne Balibar",
+        "year": 1993,
+        "source_work": "《马克思的哲学》",
+        "key_concept": "无终点、反目的论的历史开放性",
+        "note_text": "巴利巴尔指出晚年马克思对查苏利奇与人类学笔记的探索证明，历史唯物主义的真正生命力正在于拒绝一切线性历史目的论，把人类解放视为必须在具体历史契机中主动争夺的开放可能。",
+        "citation_urls": ["https://www.britannica.com/topic/Marxism"]
+      }
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1881/zasulich/index.htm",
+      "https://megadigital.bbaw.de/"
+    ],
+    "primary_quotes": [
+      {
+        "zh": "一定要把我关于西欧资本主义起源的历史概述彻底变成一般发展道路的历史哲学理论，一切民族，不管它们所处的历史环境如何，都注定要走这条道路……这样做，会给我过多的荣誉，同时也会给我过多的侮辱。",
+        "orig": "He feels himself obliged to metamorphose my historical sketch of the genesis of capitalism in Western Europe into an historico-philosophic theory of the marche générale imposed by fate upon every people… That is doing me too much honour and also too much discredit.",
+        "orig_lang": "fr",
+        "source_ref": "MEGA² I/25, S. 116 / 1877年11月《给〈祖国纪事〉杂志编辑部的信》",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1881/zasulich/index.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "晚年马克思真的告别了「欧洲中心论」吗？",
+        "positions": "爱德华·萨义德曾在《东方学》批评1853年马克思关于印度的报刊评论带有东方主义色彩；凯文·安德森与艾哈迈德则以1857年印度大起义、1879年《人类学笔记》、1881年查苏利奇复信与1882年阿尔及尔通信力证晚年马克思实现了彻底的反殖民多线跃升。"
+      }
+    ]
+  }
+]

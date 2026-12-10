@@ -1,0 +1,603 @@
+[
+  {
+    "id": "debate-01-hegel-young-hegelians",
+    "order": 1,
+    "short_label": "交锋 I · 颠倒黑格尔",
+    "title_zh": "颠倒黑格尔与告别青年黑格尔派",
+    "subtitle_zh": "从思辨国家、神学批判与感性直观，跃向「市民社会」与「革命实践」",
+    "period_label": "1843–1846",
+    "era_id": "era-rhineland",
+    "overview": "马克思并非从天而降的唯物主义者，而是在与德国古典哲学及柏林「博士俱乐部」昔日师友的激烈思想清算中破茧而出的。他在巴特克罗伊茨纳赫颠倒黑格尔国家观，在布鲁塞尔以「革命实践」超越费尔巴哈直观人本学，并以群众物质生产击碎鲍威尔与施蒂纳的思辨幻觉。",
+    "core_question": "究竟是理性观念、国家与纯粹自我意识塑造了现实世界，还是物质生产、市民社会与革命实践决定了政治与观念？",
+    "participant_ids": [
+      "person-hegel",
+      "person-feuerbach",
+      "person-bauer",
+      "person-stirner",
+      "person-marx",
+      "person-engels"
+    ],
+    "exchanges": [
+      {
+        "id": "ex-01-state-civil-society",
+        "proposition_zh": "国家与市民社会：谁决定谁？",
+        "stance": "critique_surpass",
+        "opponent_person_id": "person-hegel",
+        "opponent_claim_id": "claim-hegel-02",
+        "opponent_position_zh": "黑格尔视政治国家为「伦理理念的现实」，认为国家凌驾于利己冲突的市民社会之上并赋予其普遍理性根据。",
+        "opponent_quote": {
+          "zh": "国家是伦理理念的现实——是作为显示出来的、自知的实体性意志的伦理精神，它思考自身和知道自身，并完成一切它所知道的。",
+          "orig": "Der Staat ist die Wirklichkeit der sittlichen Idee — der sittliche Geist, als der offenbare, sich selbst deutliche, substantielle Wille, der sich denkt und weiß und das, was er weiß und insofern er es weiß, vollführt.",
+          "orig_lang": "de",
+          "source_ref": "G. W. F. Hegel (1821), Grundlinien der Philosophie des Rechts, §257",
+          "citation_url": "https://www.marxists.org/reference/archive/hegel/works/pr/index.htm"
+        },
+        "reply_person_id": "person-marx",
+        "reply_claim_id": "claim-marx-01",
+        "reply_position_zh": "马克思指出黑格尔将主词与谓词神秘颠倒：家庭与市民社会才是政治国家的现实基础与真正动力，而非抽象理念的派生物。",
+        "reply_quote": {
+          "zh": "实际上，家庭和市民社会是国家的前提，它们才是真正活动着的；而在思辨的思维中这一切却是头足倒置的。……政治国家没有家庭的自然基础和市民社会的人为基础就不可能存在。",
+          "orig": "Familie und bürgerliche Gesellschaft sind die Voraussetzungen des Staats; sie sind die eigentlich Tätigen; aber in der Spekulation wird es umgekehrt. … Der politische Staat kann nicht sein ohne die natürliche Basis der Familie und die künstliche Basis der bürgerlichen Gesellschaft.",
+          "orig_lang": "de",
+          "source_ref": "MEGA² I/2, S. 8–9 / 《黑格尔法哲学批判》(1843)",
+          "citation_url": "https://www.marxists.org/archive/marx/works/1843/critique-hpr/index.htm"
+        },
+        "paradigm_shift_note": "这一「头足颠倒」的矫正标志着唯物史观的原初破土：从《莱茵报》直面林木法物质利益，到克罗伊茨纳赫确立「市民社会决定国家」，马克思由此转向对市民社会解剖学——政治经济学的终身研究。",
+        "related_work_ids": ["work-critique-hegel-right", "work-1859-preface"],
+        "related_concept_ids": ["concept-base-superstructure", "concept-state-revolution"]
+      },
+      {
+        "id": "ex-02-dialectic-inversion",
+        "proposition_zh": "辩证法：绝对精神的自我运动，还是现实历史的批判方法？",
+        "stance": "critical_inherit",
+        "opponent_person_id": "person-hegel",
+        "opponent_claim_id": "claim-hegel-01",
+        "opponent_position_zh": "黑格尔把辩证否定与历史发展归结为「绝对精神」外化并回归自身的过程，现实世界只是概念的外在显现。",
+        "opponent_quote": {
+          "zh": "真理是全体。但全体只是通过自身发展而达于完满的那种本质。关于绝对者，可以说它本质上是个结果，它只有到终点才成为它真正所是的东西。",
+          "orig": "Das Wahre ist das Ganze. Das Ganze aber ist nur das durch seine Entwicklung sich vollendende Wesen. Es ist von dem Absoluten zu sagen, daß es wesentlich Resultat, daß es erst am Ende das ist, was es in Wahrheit ist.",
+          "orig_lang": "de",
+          "source_ref": "G. W. F. Hegel (1807), Phänomenologie des Geistes, Vorrede",
+          "citation_url": "https://plato.stanford.edu/entries/hegel/"
+        },
+        "reply_person_id": "person-marx",
+        "reply_claim_id": "claim-marx-34",
+        "reply_position_zh": "马克思既坚决反击当时学术界把黑格尔当作「死狗」的庸俗实证主义，又剥去其神秘外壳，将辩证法确立为对一切现存事物必然灭亡的批判革命方法。",
+        "reply_quote": {
+          "zh": "观念的东西不外是移入人的头脑并在人的头脑中改造过的物质的东西而已。……辩证法在黑格尔手中神秘化了，但这决没有妨碍他第一个全面地有意识地叙述了辩证法的一般运动形式。在他那里，辩证法是倒立着的。必须把它倒过来，以便发现神秘外壳中的合理内核。",
+          "orig": "Bei mir ist umgekehrt das Ideelle nichts andres als das im Menschenkopf umgesetzte und übersetzte Materielle. … Sie steht bei ihm auf dem Kopf. Man muß sie umstülpen, um den rationellen Kern in der mystischen Hülle zu entdecken.",
+          "orig_lang": "de",
+          "source_ref": "MEGA² II/6, S. 709 / 《资本论》第一卷第二版跋 (1873)",
+          "citation_url": "https://www.marxists.org/archive/marx/works/1867-c1/p3.htm"
+        },
+        "paradigm_shift_note": "马克思从1858年致恩格斯信到1873年《资本论》第二版跋始终公开自称「黑格尔这位大思想家的学生」，证明成熟马克思并未抛弃辩证法，而是将其改造为历史批判方法。",
+        "related_work_ids": ["work-capital-v1", "work-grundrisse"],
+        "related_concept_ids": ["concept-historical-materialism", "concept-praxis"]
+      },
+      {
+        "id": "ex-03-feuerbach-praxis",
+        "proposition_zh": "人的本质与哲学使命：感性直观，还是革命实践？",
+        "stance": "critique_surpass",
+        "opponent_person_id": "person-feuerbach",
+        "opponent_claim_id": "claim-feuerbach-01",
+        "opponent_position_zh": "费尔巴哈将神学还原为人类学，指出上帝是人的抽象「类本质」的异化投射，主张以感性的爱与直观回归自然人本。",
+        "opponent_quote": {
+          "zh": "神学之秘密乃人类学，宗教之秘密乃人之本质。……人把自己的本质对象化，然后又使自己成为这个对象化了的、转化为主体的本质的对象。",
+          "orig": "Das Geheimnis der Theologie ist die Anthropologie. … Der Mensch vergegenständlicht sein Wesen und macht dann wieder sich zum Objekt dieses vergegenständlichten, in ein Subjekt verwandelten Wesens.",
+          "orig_lang": "de",
+          "source_ref": "Ludwig Feuerbach (1841), Das Wesen des Christentums, Kap. 1–2",
+          "citation_url": "https://www.marxists.org/reference/archive/feuerbach/works/essence/index.htm"
+        },
+        "reply_person_id": "person-marx",
+        "reply_claim_id": "claim-marx-09",
+        "reply_position_zh": "马克思在《费尔巴哈提纲》指出：费尔巴哈仍把人理解为孤立抽象的「自然类」，忽视了人是处于历史社会关系与改造世界实践中的主体。",
+        "reply_quote": {
+          "zh": "人的本质不是单个人所固有的抽象物，在其现实性上，它是一切社会关系的总和。……哲学家们只是用不同的方式解释世界，问题在于改变世界。",
+          "orig": "Aber das menschliche Wesen ist kein dem einzelnen Individuum inwohnendes Abstraktum. In seiner Wirklichkeit ist es das ensemble der gesellschaftlichen Verhältnisse. … Die Philosophen haben die Welt nur verschieden interpretiert, es kömmt drauf an, sie zu verändern.",
+          "orig_lang": "de",
+          "source_ref": "MEGA² IV/3, S. 20–21 / 《关于费尔巴哈的提纲》第6、11条 (1845)",
+          "citation_url": "https://www.marxists.org/archive/marx/works/1845/theses/index.htm"
+        },
+        "paradigm_shift_note": "实践范式由此同时超越了旧唯物主义的「被动直观」与唯心主义的「抽象能动」，把哲学从解释性的书斋批判推进到改造社会关系的现实解放。",
+        "related_work_ids": ["work-theses-feuerbach", "work-german-ideology"],
+        "related_concept_ids": ["concept-praxis", "concept-alienation"]
+      },
+      {
+        "id": "ex-04-bauer-stirner-masses",
+        "proposition_zh": "历史主体：少数批判天才与「唯一者」，还是物质生产中的群众？",
+        "stance": "critique_surpass",
+        "opponent_person_id": "person-stirner",
+        "opponent_claim_id": "claim-stirner-01",
+        "opponent_position_zh": "布鲁诺·鲍威尔把历史归于少数「批判自我意识」对抗愚昧群众，施蒂纳则将一切社会、人类与道德概念斥为奴役「唯一者」的抽象幽灵。",
+        "opponent_quote": {
+          "zh": "一切高于我的东西，无论是上帝还是「人」，都削弱了我的唯一感，都在我这唯一者的太阳面前苍白失色。除了我自己，没有什么事情是我所关心的！",
+          "orig": "Das Göttliche ist Gottes Sache, das Menschliche Sache des ‚Menschen‘. Meine Sache ist weder das Göttliche noch das Menschliche … sondern allein das Meinige. Mir geht nichts über Mich!",
+          "orig_lang": "de",
+          "source_ref": "Max Stirner (1844), Der Einzige und sein Eigentum, Einleitung",
+          "citation_url": "https://plato.stanford.edu/entries/max-stirner/"
+        },
+        "reply_person_id": "person-marx",
+        "reply_claim_id": "claim-marx-11",
+        "reply_position_zh": "马克思和恩格斯在《神圣家族》与《德意志意识形态》中指出，单靠头脑里驱除「幽灵」无法推翻现实压迫，统治观念根源于物质生产资料的阶级垄断。",
+        "reply_quote": {
+          "zh": "统治阶级的思想在每一时代都是占统治地位的思想。这就是说，一个阶级是社会上占统治地位的物质力量，同时也是社会上占统治地位的精神力量。……我们不是从人们所说的、所设想的、所想象的东西出发，而是从从事实际活动的人出发。",
+          "orig": "Die Gedanken der herrschenden Klasse sind in jeder Epoche die herrschenden Gedanken, d. h. die Klasse, welche die herrschende materielle Macht der Gesellschaft ist, ist zugleich ihre herrschende geistige Macht.",
+          "orig_lang": "de",
+          "source_ref": "MEGA² I/5 / 《德意志意识形态》第一章 (1845–46)",
+          "citation_url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm"
+        },
+        "paradigm_shift_note": "有趣的是，施蒂纳对抽象「人本主义」的犀利嘲讽反过来迫使马克思彻底清理费尔巴哈的「类本质」残余，在反驳施蒂纳的数百页手稿中最终完成了历史唯物主义体系的定型。",
+        "related_work_ids": ["work-german-ideology", "work-holy-family"],
+        "related_concept_ids": ["concept-ideology", "concept-historical-materialism"]
+      }
+    ]
+  },
+  {
+    "id": "debate-02-proudhon-utopians",
+    "order": 2,
+    "short_label": "交锋 II · 批判蒲鲁东",
+    "title_zh": "批判蒲鲁东与超越空想社会主义",
+    "subtitle_zh": "告别小资产阶级公平交换幻想与蓝图乌托邦，确立科学的历史解放观",
+    "period_label": "1844–1848",
+    "era_id": "era-paris-brussels",
+    "overview": "巴黎与布鲁塞尔流亡期间，马克思深度吸收了圣西门、傅立叶与欧文对资本主义贫困与性别压迫的锐利批判，却在《哲学的贫困》与《共产党宣言》中与当时影响最大的法国社会主义者蒲鲁东展开正面决裂，划清小资产阶级货币改良主义与无产阶级革命的界限。",
+    "core_question": "能否保留商品生产与私有交换的「好的一面」，仅靠人民银行与道德蓝图消除剥削，还是必须彻底变革资本主义生产方式本身？",
+    "participant_ids": [
+      "person-proudhon",
+      "person-saint-simon",
+      "person-fourier",
+      "person-owen",
+      "person-marx",
+      "person-engels"
+    ],
+    "exchanges": [
+      {
+        "id": "ex-05-proudhon-constituted-value",
+        "proposition_zh": "经济范畴与商品矛盾：永恒理性调和，还是历史生产关系的产物？",
+        "stance": "political_rupture",
+        "opponent_person_id": "person-proudhon",
+        "opponent_claim_id": "claim-proudhon-02",
+        "opponent_position_zh": "蒲鲁东将分工、竞争、信用等经济范畴视为永恒理性的正反合序列，主张保留其「好的一面」、剔除「坏的一面」，靠无息信贷实现平等交换。",
+        "opponent_quote": {
+          "zh": "所有权就是盗窃！……然而自由竞争与价值交换本身包含永恒的公正原则，社会科学的任务是在经济矛盾体系中寻求均衡的「构成价值」，保留自由而消除贫困。",
+          "orig": "La propriété, c'est le vol ! … Chercher la synthèse qui concilie les contradictions économiques par la valeur constituée et le crédit gratuit.",
+          "orig_lang": "fr",
+          "source_ref": "P.-J. Proudhon (1840), Qu'est-ce que la propriété?; (1846) Système des contradictions économiques",
+          "citation_url": "https://www.marxists.org/reference/subject/economics/proudhon/property/index.htm"
+        },
+        "reply_person_id": "person-marx",
+        "reply_claim_id": "claim-marx-13",
+        "reply_position_zh": "马克思讽刺蒲鲁东不懂历史与辩证法：推动历史前进的恰恰是「坏的一面」即阶级对抗；经济范畴随生产力变革而更替，绝不能用互助银行挽救注定分化的商品生产。",
+        "reply_quote": {
+          "zh": "经济范畴只不过是生产的社会关系的理论表现，即其抽象。……手推磨产生的是封建主为首的社会，蒸汽磨产生的是工业资本家为首的社会。",
+          "orig": "Les catégories économiques ne sont que les expressions théoriques, les abstractions des rapports sociaux de la production. … Le moulin à bras vous donnera la société avec le suzerain ; le moulin à vapeur, la société avec le capitaliste industriel.",
+          "orig_lang": "fr",
+          "source_ref": "MEGA² I/6 / 《哲学的贫困》第二章第一节 (1847)",
+          "citation_url": "https://www.marxists.org/archive/marx/works/1847/poverty-philosophy/ch02.htm"
+        },
+        "paradigm_shift_note": "这场法文公开论战是马克思首次向欧洲公开发表历史唯物主义的经济学应用。直到1857年《大纲》开篇《货币章》，马克思仍在持续清算蒲鲁东派的「劳动券/时间货币」货币改良幻想。",
+        "related_work_ids": ["work-poverty-philosophy", "work-grundrisse"],
+        "related_concept_ids": ["concept-historical-materialism", "concept-labor-theory-of-value"]
+      },
+      {
+        "id": "ex-06-utopian-blueprint-vs-movement",
+        "proposition_zh": "未来社会：先知设计的完美蓝图，还是消灭现存状况的现实运动？",
+        "stance": "critical_inherit",
+        "opponent_person_id": "person-fourier",
+        "opponent_claim_id": "claim-fourier-01",
+        "opponent_position_zh": "圣西门、傅立叶与欧文犀利揭露工业资本主义的道德虚伪与妇女奴役，却试图凭理性天才设计「法朗吉」「新和谐村」等示范公社去感化全社会。",
+        "opponent_quote": {
+          "zh": "社会进步和历史变迁是按照妇女走向自由的进展而实现的，社会秩序的衰落也是按照妇女自由的减少而发生的。……在任何社会中，妇女解放的程度是衡量普遍解放的天然尺度。",
+          "orig": "Les progrès sociaux et changements de période s'opèrent en raison du progrès des femmes vers la liberté… L'extension des privilèges des femmes est le principe général de tous progrès sociaux.",
+          "orig_lang": "fr",
+          "source_ref": "Charles Fourier (1808), Théorie des quatre mouvements (《神圣家族》与《反杜林论》高度赞引)",
+          "citation_url": "https://www.britannica.com/biography/Charles-Fourier"
+        },
+        "reply_person_id": "person-marx",
+        "reply_claim_id": "claim-marx-12",
+        "reply_position_zh": "马克思高度礼赞三大空想家对现存社会根基的批判，但拒绝为未来社会开具先验蓝图，而将共产主义界定为立足无产阶级自身解放的现实历史运动。",
+        "reply_quote": {
+          "zh": "共产主义对我们来说不是应当确立的状况，不是现实应当与之相适应的理想。我们所称为共产主义的是那种消灭现存状况的现实的运动。这个运动的条件是由现有的前提产生的。",
+          "orig": "Der Kommunismus ist für uns nicht ein Zustand, der hergestellt werden soll, ein Ideal, wonach die Wirklichkeit sich zu richten haben [wird]. Wir nennen Kommunismus die wirkliche Bewegung, welche den jetzigen Zustand aufhebt. Die Bedingungen dieser Bewegung ergeben sich aus der jetzt bestehenden Voraussetzung.",
+          "orig_lang": "de",
+          "source_ref": "MEGA² I/5 / 《德意志意识形态》第一章 (1845–46)",
+          "citation_url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01a.htm"
+        },
+        "paradigm_shift_note": "马克思拒绝「为未来餐馆开具菜单」的克制立场，是区分科学社会主义与威权式乌托邦工程的关键分水岭。",
+        "related_work_ids": ["work-german-ideology", "work-communist-manifesto"],
+        "related_concept_ids": ["concept-communism", "concept-class-struggle"]
+      },
+      {
+        "id": "ex-07-owen-environment-educator",
+        "proposition_zh": "环境与人：单向「环境造就性格」，还是「教育者本人必须受教育」？",
+        "stance": "critique_surpass",
+        "opponent_person_id": "person-owen",
+        "opponent_claim_id": "claim-owen-01",
+        "opponent_position_zh": "罗伯特·欧文秉持启蒙环境决定论，认为人的性格完全由外在环境与教育塑造，因此只要开明立法者改良工厂与教育环境即可消除贫穷罪恶。",
+        "opponent_quote": {
+          "zh": "任何普遍的性格，从最坏到最好、从最无知到最开明，都可以通过运用恰当的手段赋予任何群体乃至整个世界；而这些手段在很大程度上掌握在社会管理者手中。",
+          "orig": "Any general character, from the best to the worst, from the most ignorant to the most enlightened, may be given to any community, even to the world at large, by the application of proper means; which means are to a great extent at the command and under the control of those who have influence in the affairs of men.",
+          "orig_lang": "en",
+          "source_ref": "Robert Owen (1813), A New View of Society, First Essay",
+          "citation_url": "https://www.britannica.com/biography/Robert-Owen"
+        },
+        "reply_person_id": "person-marx",
+        "reply_claim_id": "claim-marx-08",
+        "reply_position_zh": "马克思敏锐指出这种旧唯物主义必然把社会分裂为高高在上的「教育者」与被动受教的群众，唯有革命实践才能同时改变环境与人自身。",
+        "reply_quote": {
+          "zh": "关于环境和教育起改变作用的唯物主义学说忘记了：环境是由人来改变的，而教育者本人一定是受教育的。……环境的改变和人的活动或自我改变的一致，只能被看作是并合理地理解为革命的实践。",
+          "orig": "Die materialistische Lehre von der Veränderung der Umstände und der Erziehung vergißt, daß die Umstände von den Menschen verändert und der Erzieher selbst erzogen werden muß. … Das Zusammenfallen des Änderns der Umstände und der menschlichen Tätigkeit oder Selbstveränderung kann nur als revolutionäre Praxis gefaßt und rationell verstanden werden.",
+          "orig_lang": "de",
+          "source_ref": "MEGA² IV/3, S. 20 / 《关于费尔巴哈的提纲》第3条 (1845)",
+          "citation_url": "https://www.marxists.org/archive/marx/works/1845/theses/index.htm"
+        },
+        "paradigm_shift_note": "提纲第三条直击一切「开明专制式社会工程」的致命盲区：人民的解放只能是人民在改造环境中的自我解放，而绝不能由凌驾社会之上的精英恩赐。",
+        "related_work_ids": ["work-theses-feuerbach", "work-iwa-address"],
+        "related_concept_ids": ["concept-praxis", "concept-class-struggle"]
+      }
+    ]
+  },
+  {
+    "id": "debate-03-classical-political-economy",
+    "order": 3,
+    "short_label": "交锋 III · 解剖古典经济学",
+    "title_zh": "解剖古典政治经济学（斯密与李嘉图）",
+    "subtitle_zh": "从「国民财富」与「劳动决定价值」出发，揭开劳动力商品、剩余价值与商品拜物教的深层秘密",
+    "period_label": "1844–1867",
+    "era_id": "era-capital-late",
+    "overview": "马克思在《资本论》中并非简单否定英国古典政治经济学，而是将其视为资本主义上升期最诚实的科学巅峰。他站在亚当·斯密与大卫·李嘉图的肩膀上，同时撕下他们把资本主义市场视为「永恒自然规律」的意识形态面纱，破解了令李嘉图学派最终瓦解的「价值规律与资本剥削」之谜。",
+    "core_question": "如果市场交易完全遵守「等价交换」原则，利润与剥削究竟从何而来？市场究竟是和谐的自然秩序，还是内生危机的历史社会关系？",
+    "participant_ids": ["person-adam-smith", "person-ricardo", "person-marx"],
+    "exchanges": [
+      {
+        "id": "ex-08-smith-invisible-hand",
+        "proposition_zh": "市场交换：天性逐利与「看不见的手」，还是拜物教支配？",
+        "stance": "critique_surpass",
+        "opponent_person_id": "person-adam-smith",
+        "opponent_claim_id": "claim-smith-02",
+        "opponent_position_zh": "亚当·斯密假定「互通有无的交换倾向」源于人类永恒天性，个人在竞争市场中追逐私利会在「看不见的手」引导下自动增进社会公共福利。",
+        "opponent_quote": {
+          "zh": "我们每天所需的食料和饮料，不是出自屠户、酿酒家或烙面师的恩惠，而是出于他们自利的打算。……他受着一只看不见的手的指导，去尽力达到一个并非他本意想要达到的目的。",
+          "orig": "It is not from the benevolence of the butcher, the brewer, or the baker, that we expect our dinner, but from their regard to their own interest. … He is in this, as in many other cases, led by an invisible hand to promote an end which was no part of his intention.",
+          "orig_lang": "en",
+          "source_ref": "Adam Smith (1776), The Wealth of Nations, Book I Ch. 2 & Book IV Ch. 2",
+          "citation_url": "https://plato.stanford.edu/entries/smith-moral-political/"
+        },
+        "reply_person_id": "person-marx",
+        "reply_claim_id": "claim-marx-24",
+        "reply_position_zh": "马克思揭示「看不见的手」正是商品拜物教的生动写照：在私人劳动盲目分裂的社会里，人与人的合作关系只能通过物与物的市场价格波动在生产者背后强行贯彻。",
+        "reply_quote": {
+          "zh": "商品形式在人们面前把人们本身劳动的社会性质反映成劳动产品本身的物的性质，反映成这些物的天然的社会属性，从而把生产者同总劳动的社会关系反映成存在于生产者之外的物与物之间的社会关系。",
+          "orig": "Das Geheimnisvolle der Warenform besteht also einfach darin, daß sie den Menschen die gesellschaftlichen Charaktere ihrer eignen Arbeit als gegenständliche Charaktere der Arbeitsprodukte selbst … zurückspiegelt.",
+          "orig_lang": "de",
+          "source_ref": "MEGA² II/5, S. 44 / 《资本论》第一卷第一章第四节 (1867)",
+          "citation_url": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm"
+        },
+        "paradigm_shift_note": "马克思指出古典经济学把18世纪市民社会的孤立个人当作自然起点，犯了「鲁滨逊故事」的非历史错觉；自由平等的市场表象背后恰恰掩盖着生产领域的不平等支配。",
+        "related_work_ids": ["work-capital-v1", "work-grundrisse"],
+        "related_concept_ids": ["concept-commodity-fetishism", "concept-alienation"]
+      },
+      {
+        "id": "ex-09-ricardo-dual-labor",
+        "proposition_zh": "劳动价值论：抽象数量化的「劳动时间」，还是劳动二重性与价值形式？",
+        "stance": "critical_inherit",
+        "opponent_person_id": "person-ricardo",
+        "opponent_claim_id": "claim-ricardo-01",
+        "opponent_position_zh": "大卫·李嘉图彻底贯彻「劳动时间决定交换价值」，却只关心价值的量的规定，从未追问：为什么人类劳动必须表现为商品的「价值」形式？",
+        "opponent_quote": {
+          "zh": "商品的价值，或者说这个商品所能交换的任何其他商品的量，取决于生产它所必需的相对劳动量，而不取决于付给这种劳动的报酬的多少。",
+          "orig": "The value of a commodity, or the quantity of any other commodity for which it will exchange, depends on the relative quantity of labour which is necessary for its production, and not on the greater or less compensation which is paid for that labour.",
+          "orig_lang": "en",
+          "source_ref": "David Ricardo (1817), On the Principles of Political Economy and Taxation, Ch. 1 §1",
+          "citation_url": "https://www.marxists.org/reference/subject/economics/ricardo/tax/index.htm"
+        },
+        "reply_person_id": "person-marx",
+        "reply_claim_id": "claim-marx-22",
+        "reply_position_zh": "马克思自豪地将「劳动二重性（具体劳动 vs 抽象劳动）」确立为理解政治经济学的枢纽，说明价值绝非物的天然属性，而是资本主义私人劳动社会化的特定历史形式。",
+        "reply_quote": {
+          "zh": "商品中包含的劳动的这种二重性，是首先由我批判地证明了的。这一点是理解政治经济学的枢纽，因此，在这里要较详细地加以说明。",
+          "orig": "Diese zwieschlächtige Natur der in der Ware enthaltenen Arbeit ist zuerst von mir kritisch nachgewiesen worden. Da dieser Punkt der Springpunkt ist, um den sich das Verständnis der politischen Ökonomie dreht, soll er hier näher beleuchtet werden.",
+          "orig_lang": "de",
+          "source_ref": "MEGA² II/5, S. 23 / 《资本论》第一卷第一章第二节 (1867)",
+          "citation_url": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm"
+        },
+        "paradigm_shift_note": "正是因为区分了具体劳动与抽象劳动、使用价值与价值，马克思才能进一步论证：货币不是人为便利发明，而是商品内在矛盾的必然结晶。",
+        "related_work_ids": ["work-capital-v1", "work-1859-preface"],
+        "related_concept_ids": ["concept-commodity-dual-labor", "concept-labor-theory-of-value"]
+      },
+      {
+        "id": "ex-10-ricardo-labor-power-surplus",
+        "proposition_zh": "利润与剥削之谜：资本与劳动如何既等价交换又产生剩余？",
+        "stance": "critique_surpass",
+        "opponent_person_id": "person-ricardo",
+        "opponent_claim_id": "claim-ricardo-02",
+        "opponent_position_zh": "李嘉图敏锐看到工资与利润反向对立，但因把工人出卖的对象误作「劳动」本身，始终无法在等价交换原则内解释资本家为何能赚取利润。",
+        "opponent_quote": {
+          "zh": "利润的高低恰好取决于工资的高低；利润不可能在不降低工资的情况下普遍提高，因为资本家与工人共同瓜分的是既定的新创造价值。",
+          "orig": "Profits depend on high or low wages, wages on the price of necessaries… There can be no rise in the value of labour without a fall of profits.",
+          "orig_lang": "en",
+          "source_ref": "David Ricardo (1817), On the Principles of Political Economy and Taxation, Ch. 6",
+          "citation_url": "https://www.marxists.org/reference/subject/economics/ricardo/tax/index.htm"
+        },
+        "reply_person_id": "person-marx",
+        "reply_claim_id": "claim-marx-25",
+        "reply_position_zh": "马克思区分「劳动」与「劳动力」一举解开百年死结：资本家按等价买下「劳动力商品」，而劳动力在生产中创造的价值远大于其自身再生产价值。",
+        "reply_quote": {
+          "zh": "货币占有者必须在市场上找到这样一种商品，它的使用价值本身具有成为价值源泉的独特属性……这就是劳动能力或劳动力。……资本家按劳动力的日价值支付，却占有它全天的使用价值。",
+          "orig": "Um aus dem Verbrauch einer Ware Wert herauszuziehn, müßte unser Geldbesitzer so glücklich sein, innerhalb der Zirkulationssphäre, auf dem Markt, eine Ware zu entdecken, deren Gebrauchswert selbst die eigentümliche Beschaffenheit besäße, Quelle von Wert zu sein… das Arbeitsvermögen oder die Arbeitskraft.",
+          "orig_lang": "de",
+          "source_ref": "MEGA² II/5, S. 120 / 《资本论》第一卷第四章第三节 (1867)",
+          "citation_url": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm"
+        },
+        "paradigm_shift_note": "恩格斯在海格特公墓悼词中将「剩余价值规律的发现」誉为马克思一生两大科学发现之一：它证明资本主义剥削不是违背市场公平的偶然欺诈，而是严格遵循等价交换法权的结构性结果。",
+        "related_work_ids": ["work-capital-v1", "work-grundrisse", "work-value-price-profit"],
+        "related_concept_ids": ["concept-surplus-value", "concept-capital-accumulation"]
+      },
+      {
+        "id": "ex-11-primitive-accumulation-crisis",
+        "proposition_zh": "资本起源：节俭勤勉的田园牧歌，还是血泪交织的原始积累？",
+        "stance": "critique_surpass",
+        "opponent_person_id": "person-adam-smith",
+        "opponent_claim_id": "claim-smith-01",
+        "opponent_position_zh": "古典政治经济学把资本最初积累描绘为古代勤劳节俭者储蓄致富、懒惰者挥霍成贫的「田园诗」故事，将贫富分化归因于个人美德。",
+        "opponent_quote": {
+          "zh": "一国国民每年的劳动，本来就是供给他们每年消费的一切生活必需品和便利品的源泉；资本的增加直接来源于节俭，而非勤劳本身。",
+          "orig": "The annual labour of every nation is the fund which originally supplies it with all the necessaries and conveniences of life… Capitals are increased by parsimony, and diminished by prodigality and misconduct.",
+          "orig_lang": "en",
+          "source_ref": "Adam Smith (1776), The Wealth of Nations, Intro & Book II Ch. 3",
+          "citation_url": "https://plato.stanford.edu/entries/smith-moral-political/"
+        },
+        "reply_person_id": "person-marx",
+        "reply_claim_id": "claim-marx-26",
+        "reply_position_zh": "马克思以英国圈地运动、血腥立法与美洲非洲殖民掠夺档案，彻底击碎「节俭起家」神话，揭示原始积累本质是暴力剥夺生产者与生产资料相分离的历史。",
+        "reply_quote": {
+          "zh": "这种原始积累在政治经济学中所起的作用，同原罪在神学中所起的作用几乎是一样的。……如果按照奥日埃的说法，货币「来到世间，在一边脸上带着天生的血斑」，那么，资本来到世间，从头到脚，每个毛孔都滴着血和肮脏的东西。",
+          "orig": "Diese ursprüngliche Akkumulation spielt in der politischen Ökonomie ungefähr dieselbe Rolle, wie der Sündenfall in der Theologie. … kommt das Kapital von Kopf bis Zeh, aus allen Poren, blut- und schmutztriefend.",
+          "orig_lang": "de",
+          "source_ref": "MEGA² II/5, S. 574, 608 / 《资本论》第一卷第二十四章 (1867)",
+          "citation_url": "https://www.marxists.org/archive/marx/works/1867-c1/ch26.htm"
+        },
+        "paradigm_shift_note": "这一历史解剖为20世纪罗莎·卢森堡的反殖民资本积累论与21世纪大卫·哈维的「剥夺性积累」提供了直接源头。",
+        "related_work_ids": ["work-capital-v1", "work-capital-v3"],
+        "related_concept_ids": ["concept-capital-accumulation", "concept-late-multilinear"]
+      }
+    ]
+  },
+  {
+    "id": "debate-04-first-international-germany",
+    "order": 4,
+    "short_label": "交锋 IV · 路线大决裂",
+    "title_zh": "第一国际与德国工人运动路线之争",
+    "subtitle_zh": "直面拉萨尔国家社会主义与巴枯宁无政府主义，铸就晚年国家与革命学说",
+    "period_label": "1863–1875",
+    "era_id": "era-capital-late",
+    "overview": "1864年第一国际成立后，马克思走出书斋成为国际工人运动的思想舵手。在生命的最后二十年里，他同时在两条战线上作战：一方面反对德国拉萨尔派迷信普鲁士国家信贷与「工资铁律」的改良妥协，另一方面在1872年海牙大会上与巴枯宁派「立即废除一切国家与权威」的无政府主义决裂。",
+    "core_question": "工人阶级解放究竟应依赖现存国家改良、立即消灭一切政治权威，还是通过独立工人政党打碎旧国家机器、建立高度自治的过渡公社？",
+    "participant_ids": ["person-lassalle", "person-bakunin", "person-marx", "person-engels"],
+    "exchanges": [
+      {
+        "id": "ex-12-lassalle-iron-law",
+        "proposition_zh": "「工资铁律」与「自由人民国家」：依靠现存国家，还是批判改造国家？",
+        "stance": "political_rupture",
+        "opponent_person_id": "person-lassalle",
+        "opponent_claim_id": "claim-lassalle-01",
+        "opponent_position_zh": "拉萨尔宣称马尔萨斯式「工资铁律」注定工会斗争徒劳，鼓吹争取普选权并依靠普鲁士国家信贷建立生产合作社，合并草案更提出「自由人民国家」。",
+        "opponent_quote": {
+          "zh": "在当今供求关系统治下决定工资的冷酷铁律是：平均工资永远停留在某个民族习惯上维持生存和繁殖所必需的最低生活水平上。唯一出路是借助国家信贷创办工人合作社。",
+          "orig": "Das eherne ökonomische Gesetz, welches unter den heutigen Verhältnissen… den Arbeitslohn bestimmt, ist dieses: daß der durchschnittliche Arbeitslohn immer auf den notwendigen Lebensunterhalt reduziert bleibt.",
+          "orig_lang": "de",
+          "source_ref": "Ferdinand Lassalle (1863), Offenes Antwortschreiben",
+          "citation_url": "https://www.britannica.com/biography/Ferdinand-Lassalle"
+        },
+        "reply_person_id": "person-marx",
+        "reply_claim_id": "claim-marx-29",
+        "reply_position_zh": "马克思在《哥达纲领批判》痛斥拉萨尔把雇佣劳动视为自然铁律并幻想用国家补贴建成社会主义，同时在开篇即纠偏「劳动是一切财富源泉」，强调自然界与劳动同等重要。",
+        "reply_quote": {
+          "zh": "劳动不是一切财富的源泉。自然界同劳动一样也是使用价值（而物质财富就是由使用价值构成的！）的源泉，劳动本身不过是一种自然力即人的劳动力的表现。……如果我废除了雇佣劳动，当然也就废除了它的规律，不管这些规律是「铁的」还是海绵的。",
+          "orig": "Die Arbeit ist nicht die Quelle alles Reichtums. Die Natur ist ebensosehr die Quelle der Gebrauchswerte … als die Arbeit, die selbst nur die Äußerung einer Naturkraft ist, der menschlichen Arbeitskraft.",
+          "orig_lang": "de",
+          "source_ref": "MEGA² I/25, S. 9–19 / 《哥达纲领批判》(1875)",
+          "citation_url": "https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm"
+        },
+        "paradigm_shift_note": "《哥达纲领批判》不仅击碎了拉萨尔国家社会主义幻想，而且写出了马克思晚年关于「共产主义第一阶段（按劳分配）与高级阶段（各尽所能、按需分配）」的最系统构想，及生态唯物主义名句。",
+        "related_work_ids": ["work-gotha-programme", "work-value-price-profit"],
+        "related_concept_ids": ["concept-communism", "concept-state-revolution"]
+      },
+      {
+        "id": "ex-13-bakunin-state-hague",
+        "proposition_zh": "革命与国家：一夜废除一切国家，还是经由巴黎公社式自治过渡？",
+        "stance": "political_rupture",
+        "opponent_person_id": "person-bakunin",
+        "opponent_claim_id": "claim-bakunin-01",
+        "opponent_position_zh": "巴枯宁严厉警告：即使冠以「无产阶级专政」之名，任何集中化国家机器都必然蜕变为凌驾民众之上的新红色官僚统治，因此革命第一天就必须彻底废除国家与政党。",
+        "opponent_quote": {
+          "zh": "他们声称这种国家专政将是暂时的。……我们回答说，没有任何专政能有别的目的，只有自我延续。如果存在国家，就必然存在统治，从而必然存在奴役——无论它被称为「人民国家」还是无产阶级国家。",
+          "orig": "They say that this state yoke, this dictatorship, is a necessary transitional device for achieving the total liberation of the people… We reply that no dictatorship can have any other aim but that of self-perpetuation.",
+          "orig_lang": "en",
+          "source_ref": "Mikhail Bakunin (1873), Statism and Anarchy",
+          "citation_url": "https://www.marxists.org/reference/archive/bakunin/works/1873/statism-anarchy.htm"
+        },
+        "reply_person_id": "person-marx",
+        "reply_claim_id": "claim-marx-28",
+        "reply_position_zh": "马克思在《法兰西内战》与《巴枯宁〈国家制度和无政府状态〉一书摘要》中反驳道：在旧统治阶级未被解除武装前不可能凭一纸法令废除国家，但无产阶级绝非接管官僚国家，而是以巴黎公社普选、随时罢免、低薪自治的新形态取代旧国家机器。",
+        "reply_quote": {
+          "zh": "工人阶级不能简单地掌握现成的国家机器，并运用它来达到自己的目的。……公社是由巴黎各区通过普选选出的市政委员组成的。这些委员是负责任的，随时可以罢免。从公社委员起，自上至下一切公职人员，都只应领取相当于工人工资的薪金。",
+          "orig": "But the working class cannot simply lay hold of the ready-made state machinery, and wield it for its own purposes. … The Commune was formed of the municipal councillors, chosen by universal suffrage in the various wards of the town, responsible and revocable at short terms.",
+          "orig_lang": "en",
+          "source_ref": "MEGA² I/22 / 《法兰西内战》第三章 (1871)",
+          "citation_url": "https://www.marxists.org/archive/marx/works/1871/civil-war-france/ch05.htm"
+        },
+        "paradigm_shift_note": "这场海牙决裂震撼了整个20世纪社会主义史：马克思以巴黎公社的直接民主制衡回应官僚化担忧，而巴枯宁的预警在20世纪高度集权体制的历史教训中仍持续引发政治哲学深思。",
+        "related_work_ids": ["work-civil-war-france", "work-iwa-address"],
+        "related_concept_ids": ["concept-state-revolution", "concept-communism"]
+      },
+      {
+        "id": "ex-14-weston-unions",
+        "proposition_zh": "工人日常经济斗争：无益于大局，还是走向解放的必经训练？",
+        "stance": "critique_surpass",
+        "opponent_person_id": "person-owen",
+        "opponent_claim_id": "claim-marx-37",
+        "opponent_position_zh": "第一国际总委员会中的老欧文派韦斯顿（及部分机械决定论者）主张工资总额固定，罢工涨薪只会推高物价，因此工会经济斗争纯属徒劳。",
+        "opponent_quote": {
+          "zh": "工人阶级物质状况的普遍改善是不可能的；工会的罢工行动不但无法提高工人的真实工资，反而会因抬高消费品价格而损害工人自身。",
+          "orig": "Citizen Weston has maintained two propositions: 1) that the amount of national production is a fixed thing; 2) that the amount of real wages is a fixed amount, and therefore trade union action is harmful.",
+          "orig_lang": "en",
+          "source_ref": "John Weston 提案，见马克思 1865年6月总委员会报告《工资、价格和利润》第1–2节",
+          "citation_url": "https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch02.htm"
+        },
+        "reply_person_id": "person-marx",
+        "reply_claim_id": "claim-marx-37",
+        "reply_position_zh": "马克思用价值规律驳倒工资推动物价谬论，证明涨薪只压缩资本利润，并精辟界定工会的双重任务：既要反抗资本日常侵蚀，又不能把视野局限在改良雇佣制度内。",
+        "reply_quote": {
+          "zh": "如果工人在同资本的日常冲突中怯懦地让步，他们就肯定会丧失发动任何更大规模运动的能力。……他们应当抛弃「做一天公平的工作，得一天公平的工资！」这种保守的格言，而在自己的旗帜上写上革命的口号：「消灭雇佣劳动制度！」",
+          "orig": "By cowardly giving way in their everyday conflict with capital, they would certainly disqualify themselves for the initiating of any larger movement. … Instead of the conservative motto: 'A fair day's wage for a fair day's work!' they ought to inscribe on their banner the revolutionary watchword: 'Abolition of the wages system!'",
+          "orig_lang": "en",
+          "source_ref": "MEGA² I/20 / 《工资、价格和利润》第十四章 (1865)",
+          "citation_url": "https://www.marxists.org/archive/marx/works/1865/value-price-profit/index.htm"
+        },
+        "paradigm_shift_note": "马克思拒绝「坐等崩溃论」也拒绝「纯经济工联主义」，将十小时工作日法与日常劳工维权视为工人阶级的「政治经济学胜利」与自我组织学校。",
+        "related_work_ids": ["work-value-price-profit", "work-iwa-address"],
+        "related_concept_ids": ["concept-surplus-value", "concept-class-struggle"]
+      }
+    ]
+  },
+  {
+    "id": "debate-05-century-debates",
+    "order": 5,
+    "short_label": "交锋 V · 百年回响大论战",
+    "title_zh": "百年回响：20–21 世纪马克思主义内部大论战",
+    "subtitle_zh": "从帝国主义与革命民主之争，到「人本异化 vs 结构断裂」与当代空间批判",
+    "period_label": "1899–2020+",
+    "era_id": "era-capital-late",
+    "overview": "1883年马克思辞世后，其遗产从未凝固为铁板一块，而是在一个半世纪的剧变中激发出四场影响深远的内部大论战：第二国际议会道路与帝国主义革命之争、十月革命后的民主与先锋队之辩、1932年《1844手稿》出土引发的「青年与成熟马克思」大论战，以及当代关于金融化、文化与交往理性的范式重构。",
+    "core_question": "马克思思想的真正生命力究竟在何处？面对垄断金融、福利国家与全球危机，哪条理论路径最忠实于马克思的批判精神？",
+    "participant_ids": [
+      "person-kautsky",
+      "person-lenin",
+      "person-luxemburg",
+      "person-lukacs",
+      "person-gramsci",
+      "person-althusser",
+      "person-habermas",
+      "person-harvey"
+    ],
+    "exchanges": [
+      {
+        "id": "ex-15-kautsky-lenin-imperialism",
+        "proposition_zh": "一战与帝国主义：走向「超帝国主义」和平联合，还是垄断瓜分与革命？",
+        "stance": "successor_debate",
+        "opponent_person_id": "person-kautsky",
+        "opponent_claim_id": "claim-kautsky-01",
+        "opponent_position_zh": "第二国际权威考茨基认为帝国主义只是工业资本可选的「扩张政策」，列强在战后可能组建联合剥削世界的「超帝国主义」卡特尔，工人应依托议会民主渐进过渡。",
+        "opponent_quote": {
+          "zh": "从纯粹经济观点看，资本主义并非不可能经历一个新的阶段，即把卡特尔政策应用到外交政策上的「超帝国主义」阶段：各国金融资本以联合剥削世界来代替彼此间的厮杀。",
+          "orig": "From the purely economic point of view it is not impossible that capitalism will yet go through a new phase, that of the extension of the policy of the cartels to foreign policy, the phase of ultra-imperialism.",
+          "orig_lang": "en",
+          "source_ref": "Karl Kautsky (1914-09), Der Imperialismus / Ultra-imperialism (Die Neue Zeit)",
+          "citation_url": "https://www.marxists.org/archive/kautsky/1914/09/ultra-imp.htm"
+        },
+        "reply_person_id": "person-lenin",
+        "reply_claim_id": "claim-lenin-02",
+        "reply_position_zh": "列宁反驳考茨基把政治与垄断经济割裂：帝国主义不是可替换政策，而是垄断金融资本主导的必然阶段，发展不平衡使「超帝国主义」休战只能是下一次瓜分战争的间歇。",
+        "reply_quote": {
+          "zh": "帝国主义是发展到垄断组织和金融资本的统治已经确立、资本输出具有突出意义、国际托拉斯开始瓜分世界、一些最大的资本主义国家已把世界全部领土瓜分完毕这一阶段的资本主义。",
+          "orig": "Imperialism is capitalism at that stage of development at which the dominance of monopolies and finance capital is established; in which the export of capital has acquired pronounced importance; in which the division of the world among the international trusts has begun.",
+          "orig_lang": "en",
+          "source_ref": "V. I. Lenin (1916), Imperialism, the Highest Stage of Capitalism, Ch. VII",
+          "citation_url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/index.htm"
+        },
+        "paradigm_shift_note": "这场决裂永久性地将20世纪左翼划分为社会民主主义议会传统与列宁主义反帝革命传统；而21世纪全球化跨国治理的兴衰仍不断重新激活「超帝国主义 vs 大国竞争」之辩。",
+        "related_work_ids": ["work-capital-v3"],
+        "related_concept_ids": ["concept-capital-accumulation", "concept-state-revolution"]
+      },
+      {
+        "id": "ex-16-lenin-luxemburg-democracy",
+        "proposition_zh": "革命政权与民主：先锋队高度集中，还是「持不同意见者的自由」？",
+        "stance": "successor_debate",
+        "opponent_person_id": "person-lenin",
+        "opponent_claim_id": "claim-lenin-03",
+        "opponent_position_zh": "列宁在《怎么办？》与《国家与革命》中强调职业革命家先锋队对工人阶级意识的组织领导，以及十月革命后在内战危机下实行苏维埃政权的高度集中专政。",
+        "opponent_quote": {
+          "zh": "工人本来也不可能有社会民主主义的意识。这种意识只能从外面灌输进去。……无产阶级需要国家政权，需要集中的暴力组织，既用来镇压剥削者的反抗，又用来领导广大民众。",
+          "orig": "Class political consciousness can be brought to the workers only from without… The proletariat needs state power, a centralised organisation of force, both to crush the resistance of the exploiters and to lead the enormous mass of the population.",
+          "orig_lang": "en",
+          "source_ref": "V. I. Lenin (1902), What Is to Be Done?; (1917) The State and Revolution, Ch. II",
+          "citation_url": "https://www.marxists.org/archive/lenin/works/1917/staterev/index.htm"
+        },
+        "reply_person_id": "person-luxemburg",
+        "reply_claim_id": "claim-luxemburg-02",
+        "reply_position_zh": "身陷德国监狱的罗莎·卢森堡满怀热情支持十月革命，却尖锐警告取消普选、新闻与集会自由将令苏维埃生命窒息、蜕变为少数领袖与官僚的专断。",
+        "reply_quote": {
+          "zh": "只给政府支持者、只给某一个政党党员的自由——无论他们人数有多少——都不是自由。自由始终只是持不同意见者的自由。……没有普选，没有不受限制的出版和集会自由，没有自由的意见交锋，任何公共机构的生命就要逐渐灭绝。",
+          "orig": "Freiheit nur für die Anhänger der Regierung, nur für Mitglieder einer Partei — mögen sie noch so zahlreich sein — ist keine Freiheit. Freiheit ist immer Freiheit der Andersdenkenden.",
+          "orig_lang": "de",
+          "source_ref": "Rosa Luxemburg (1918), Zur russischen Revolution",
+          "citation_url": "https://www.marxists.org/archive/luxemburg/1918/russian-revolution/index.htm"
+        },
+        "paradigm_shift_note": "卢森堡与葛兰西（提出西方发达国家须打市民社会文化「阵地战」而非俄国式「运动战」）共同构成反思国家官僚主义、重申社会主义民主本义的丰碑。",
+        "related_work_ids": ["work-civil-war-france"],
+        "related_concept_ids": ["concept-state-revolution", "concept-class-struggle"]
+      },
+      {
+        "id": "ex-17-lukacs-althusser-break",
+        "proposition_zh": "存在「两个马克思」吗？人本物化总体性 vs 科学结构「认识论断裂」",
+        "stance": "successor_debate",
+        "opponent_person_id": "person-lukacs",
+        "opponent_claim_id": "claim-lukacs-01",
+        "opponent_position_zh": "卢卡奇（及后来的马尔库塞、弗洛姆）强调马克思从《1844手稿》异化到《资本论》商品拜物教的一脉相承，主张辩证总体性与无产阶级主体意识是正统核心。",
+        "opponent_quote": {
+          "zh": "商品结构的本质已经多次被指出过，它的基础是：人与人之间的关系获得物的性质，并从而获得一种「幽灵般的对象性」，这种对象性以其严格的、仿佛十全十美和合理的自律性掩盖着它的基本本质、即人与人之间的关系的一切痕迹。",
+          "orig": "Das Wesen der Warenstruktur ist bereits oft hervorgehoben worden, es beruht darauf, daß ein Verhältnis, eine Beziehung zwischen Personen den Charakter einer Dinghaftigkeit und auf diese Weise eine ‚gespenstige Gegenständlichkeit‘ erhält.",
+          "orig_lang": "de",
+          "source_ref": "György Lukács (1923), Geschichte und Klassenbewusstsein, Die Verdinglichung",
+          "citation_url": "https://plato.stanford.edu/entries/lukacs/"
+        },
+        "reply_person_id": "person-althusser",
+        "reply_claim_id": "claim-althusser-01",
+        "reply_position_zh": "阿尔都塞在《保卫马克思》中发起强烈反击，宣称1845年前后存在彻底的「认识论断裂」：成熟马克思抛弃了费尔巴哈人本主义「异化」意识形态，创立了无主体的结构科学。",
+        "reply_quote": {
+          "zh": "在马克思的著作中存在着一条清晰无误的「认识论断裂」：1845年马克思同把历史和政治建立在人的本质之上的一切理论彻底决裂，由此创立了一门以全新的科学概念（社会形态、生产力、生产关系、多元决定）为基础的历史科学。",
+          "orig": "Il existe une « coupure épistémologique » sans équivoque dans l'œuvre de Marx… En 1845, Marx rompt radicalement avec toute théorie qui fonde l'histoire et la politique sur une essence de l'homme.",
+          "orig_lang": "fr",
+          "source_ref": "Louis Althusser (1965), Pour Marx (《保卫马克思》)",
+          "citation_url": "https://plato.stanford.edu/entries/althusser/"
+        },
+        "paradigm_shift_note": "随着《大纲》（1939/1953）与 MEGA² 陆续出版，当代学界大多超越了非此即彼的二元对立：1857–1867年成熟马克思依然频繁使用「异化（Entfremdung）」概念，但已将其从早期人本哲理牢牢锚定在资本结构机制中。",
+        "related_work_ids": ["work-1844-manuscripts", "work-grundrisse", "work-capital-v1"],
+        "related_concept_ids": [
+          "concept-alienation",
+          "concept-commodity-fetishism",
+          "concept-ideology"
+        ]
+      },
+      {
+        "id": "ex-18-habermas-harvey-contemporary",
+        "proposition_zh": "21世纪批判重心：语言交往范式重构，还是全球资本「时空修复」？",
+        "stance": "successor_debate",
+        "opponent_person_id": "person-habermas",
+        "opponent_claim_id": "claim-habermas-01",
+        "opponent_position_zh": "哈贝马斯认为经典马克思主义的「生产劳动」范式已不足以解释晚期福利国家与民主法治演进，主张转向「交往行为理性」，抵御货币与权力系统对日常「生活世界」的殖民。",
+        "opponent_quote": {
+          "zh": "社会进化不仅沿着工具理性与生产力维度展开，还必须沿着道德—实践的交往学习维度重建；当代危机的症结在于以货币和行政权力为媒介的「系统」日益殖民以语言理解为纽带的「生活世界」。",
+          "orig": "Die Kolonialisierung der Lebenswelt: Die Imperative der verselbständigten Subsysteme dringen von außen — wie Kolonialherren in eine Stammesgesellschaft — in die Lebenswelt ein und erzwingen Assimilation.",
+          "orig_lang": "de",
+          "source_ref": "Jürgen Habermas (1981), Theorie des kommunikativen Handelns, Bd. 2",
+          "citation_url": "https://plato.stanford.edu/entries/habermas/"
+        },
+        "reply_person_id": "person-harvey",
+        "reply_claim_id": "claim-harvey-02",
+        "reply_position_zh": "大卫·哈维重返《资本论》与《大纲》，指出2008年后金融危机、城市绅士化、公共资产私有化与数据圈地证明资本积累矛盾非但未过时，反而以「时空修复」与「剥夺性积累」主导着21世纪全球地理。",
+        "reply_quote": {
+          "zh": "马克思所描述的「原始积累」绝非封存于资本主义前史的遥远插曲；它至今仍是新自由主义通过公共医疗住房私有化、金融危机掠夺、专利与土地圈地来维持利润的常态机制——即「剥夺性积累」。",
+          "orig": "All the features of primitive accumulation that Marx mentions have remained powerfully present within capitalism's historical geography up until now… What accumulation by dispossession does is to release a set of assets at very low cost.",
+          "orig_lang": "en",
+          "source_ref": "David Harvey (2003), The New Imperialism, Ch. 4",
+          "citation_url": "https://www.britannica.com/biography/David-Harvey"
+        },
+        "paradigm_shift_note": "哈贝马斯的规范民主维度与哈维的全球空间政治经济学（以及当代生态马克思主义对晚年《自然笔记》的新陈代谢断裂发掘）共同展示了马克思思想在21世纪的多元再生力。",
+        "related_work_ids": ["work-capital-v1", "work-zasulich-ethnological"],
+        "related_concept_ids": ["concept-capital-accumulation", "concept-late-multilinear"]
+      }
+    ]
+  }
+]

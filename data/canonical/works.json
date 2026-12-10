@@ -1,0 +1,1433 @@
+[
+  {
+    "id": "work-doctoral-dissertation",
+    "type": "work",
+    "name_zh": "《德谟克利特的自然哲学和伊壁鸠鲁的自然哲学的差别》",
+    "name_orig": "Differenz der demokritischen und epikureischen Naturphilosophie",
+    "aliases": ["博士论文", "德谟克利特与伊壁鸠鲁", "Doctoral Dissertation"],
+    "author_ids": ["person-marx"],
+    "written_year": 1841,
+    "written_period": "1840–1841",
+    "pub_year": 1902,
+    "posthumous": true,
+    "place_id": "place-berlin",
+    "era_id": "era-rhineland",
+    "mega_ref": "MEGA² I/1",
+    "summary": "马克思1841年获耶拿大学哲学博士学位的毕业论文。借古希腊两位原子论者的差异，赞颂伊壁鸠鲁原子的偶然「偏斜运动」，在必然性中为人的自由与自我意识开辟哲理空间，并题献给岳父威斯特华伦。",
+    "key_breakthroughs": [
+      "突破机械决定论，以「原子偏斜」隐喻人的主动自由与对宿命论的抗争。",
+      "提出「世界的哲学化同时也就是哲学的世界化」，预示理论走向现实批判的转向。"
+    ],
+    "concept_ids": ["concept-praxis"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1841/dr-theses/index.htm",
+      "https://www.marxists.org/chinese/marx-engels/40/index.htm"
+    ],
+    "writing_context": "1839–1841年间，马克思在柏林「博士俱乐部」与青年黑格尔派激辩后黑格尔时代哲学的出路。面对普鲁士新王腓特烈·威廉四世上台后的保守反动，他绕开日趋保守的柏林大学，将论文邮寄提交思想更开明的耶拿大学并于1841年4月15日获授哲学博士学位。",
+    "mega_history": "马克思生前仅保留部分手稿与七本《关于伊壁鸠鲁哲学的笔记》，未能付印；1902年梅林首次编入《马克思恩格斯遗著集》，1927年 MEGA¹ 与 1975年 MEGA² I/1 据现存抄本完整出版并附详细校勘注。",
+    "structure_outline": [
+      {
+        "part": "献词与序言",
+        "focus": "致敬岳父威斯特华伦，高举普罗米修斯「我痛恨一切神灵」的哲学自我意识宣言。"
+      },
+      {
+        "part": "第一部分：一般差别",
+        "focus": "推翻两千年哲学史偏见，证明伊壁鸠鲁绝非德谟克利特的拙劣抄袭者，二者在必然与偶然观上截然对立。"
+      },
+      {
+        "part": "第二部分：具体差别（原子偏斜）",
+        "focus": "剖析伊壁鸠鲁原子在直线下落中的「偏斜（Clinamen）」、排斥与天体观，从必然性缝隙中开辟人的自由。"
+      },
+      {
+        "part": "附注：哲学的世界化",
+        "focus": "探讨黑格尔总体哲学解体后的出路：哲学必须走出思辨殿堂，化为改造现实世界的批判实践。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "哲学并不隐瞒这一点。普罗米修斯的自白：「总而言之，我痛恨所有的神」，就是哲学自己的自白，是它借以反对一切天上和地上的神灵的格言，这些神灵不承认人的自我意识具有最高的神性。",
+        "orig": "Die Philosophie verheimlicht es nicht. Das Bekenntniß des Prometheus: ‚Mit Einem Wort, ich haße alle Götter‘ ist ihr eigenes Bekenntniß, ihr eigener Spruch gegen alle himmlischen und irdischen Götter, die das menschliche Selbstbewußtsein nicht als die oberste Gottheit anerkennen.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/1, S. 14 / 博士论文序言 (1841)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1841/dr-theses/index.htm"
+      },
+      {
+        "zh": "世界的哲学化同时也就是哲学的世界化，哲学的实现同时也就是它的丧失。",
+        "orig": "So ergiebt sich die Consequenz, daß das Philosophisch-Werden der Welt zugleich ein Weltlich-Werden der Philosophie, daß ihre Verwirklichung zugleich ihr Verlust ist.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/1, S. 68 / 博士论文附注 (1841)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1841/dr-theses/index.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "唯心主义青年作品，还是唯物主义隐秘伏笔？",
+        "positions": "传统苏联教科书将其定性为青年黑格尔派唯心主义习作；当代学者（如约翰·贝拉米·福斯特与米夏埃尔·海因里希）则发掘其「伊壁鸠鲁原子偏斜」与马克思终生反机械决定论及生态唯物主义之间的深层延续。"
+      }
+    ]
+  },
+  {
+    "id": "work-wood-theft",
+    "type": "work",
+    "name_zh": "《关于林木盗窃法的辩论》",
+    "name_orig": "Debatten über das Holzdiebstahlsgesetz",
+    "aliases": ["林木盗窃法", "莱茵报辩论", "Debates on the Law on Thefts of Wood"],
+    "author_ids": ["person-marx"],
+    "written_year": 1842,
+    "written_period": "1842-10",
+    "pub_year": 1842,
+    "posthumous": false,
+    "place_id": "place-cologne",
+    "era_id": "era-rhineland",
+    "mega_ref": "MEGA² I/1",
+    "summary": "发表于科隆《莱茵报》的系列政论。针对莱茵省议会将贫民捡拾枯枝定罪为盗窃的立法，尖锐揭示国家法律沦为林木私有者私人利益工具的现实，成为马克思转向经济研究的最初导火索。",
+    "key_breakthroughs": [
+      "马克思1859年自述此文使其「第一次遇到要对所谓物质利益发表意见的难事」。",
+      "动摇了黑格尔「国家代表普遍理性」的信念，看到私有财产凌驾于公共法权之上。"
+    ],
+    "concept_ids": ["concept-state-revolution", "concept-base-superstructure"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1842/10/25.htm",
+      "https://www.marxists.org/chinese/marx-engels/01/index.htm"
+    ],
+    "writing_context": "1842年10月，24岁的马克思出任科隆自由派大报《莱茵报》主编。普鲁士莱茵省第六届议会正在通过严苛法案，将世代沿袭的贫苦农民捡拾林间枯枝的习惯法权利定性为刑事「盗窃」并赋予林主私法索赔权，激起马克思连写五篇长文激烈抨击。",
+    "mega_history": "1842年10月25日至11月3日连载于《莱茵报》第298–307号；1975年收入 MEGA² I/1（第199–236页），并成为马克思1859年《政治经济学批判·序言》亲自追忆的思想转折起点。",
+    "structure_outline": [
+      {
+        "part": "一、习惯法与贫民的天然权利",
+        "focus": "辨析枯枝自然脱离活树的物理属性，捍卫底层穷人世代相传的习惯生存权。"
+      },
+      {
+        "part": "二、私利绑架国家立法",
+        "focus": "揭露省议会林木私有者把公共刑法降格为林主的「耳目手足」，摧毁法理普遍性。"
+      },
+      {
+        "part": "三、黑格尔理性国家观的初次裂缝",
+        "focus": "当法律成为私有财产的工具，年轻马克思首次遭遇「物质利益」对哲学理性的无情撞击。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "如果法律把那种甚至很难叫做违反林木条例的行为称为盗窃林木，那么法律就是在撒谎，穷人就会成为法定谎言的牺牲品。……如果林木所有者把国家机关变成自己的私产，国家理性便化为乌有。",
+        "orig": "Wenn das Gesetz eine Handlung, die kaum ein Holzfrevel ist, einen Holzdiebstahl nennt, so lügt das Gesetz, und der Arme wird einer gesetzlichen Lüge geopfert.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/1, S. 203–204 / 《莱茵报》1842年10月25日",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1842/10/25.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "自由主义法哲学批判还是早期阶级分析？",
+        "positions": "丹尼尔·本萨义德等当代学者强调，此文已触及「公地圈占（enclosure of the commons）」这一贯穿《资本论》原始积累与当代生态公地政治的核心母题。"
+      }
+    ]
+  },
+  {
+    "id": "work-critique-hegel-right",
+    "type": "work",
+    "name_zh": "《黑格尔法哲学批判》",
+    "name_orig": "Zur Kritik der Hegelschen Rechtsphilosophie",
+    "aliases": ["克罗伊茨纳赫手稿", "黑格尔法哲学批判", "Critique of Hegel's Philosophy of Right"],
+    "author_ids": ["person-marx"],
+    "written_year": 1843,
+    "written_period": "1843-03 – 1843-08",
+    "pub_year": 1927,
+    "posthumous": true,
+    "place_id": "place-bad-kreuznach",
+    "era_id": "era-rhineland",
+    "mega_ref": "MEGA² I/2",
+    "summary": "《莱茵报》遭查封后马克思在巴特克罗伊茨纳赫闭门撰写的逐段批判手稿。彻底颠倒黑格尔国家哲学，论证不是政治国家决定市民社会，而是市民社会与家庭构成政治国家的真正前提。",
+    "key_breakthroughs": [
+      "揭露黑格尔将主词与谓词颠倒的「逻辑泛神论神秘主义」。",
+      "确立「市民社会决定国家」的唯物史观原初洞见，提出真正的民主制是人民的自我规定。"
+    ],
+    "concept_ids": ["concept-base-superstructure", "concept-state-revolution"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1843/critique-hpr/index.htm",
+      "https://plato.stanford.edu/entries/marx/"
+    ],
+    "writing_context": "1843年3月普鲁士政府强行查封《莱茵报》后，马克思辞职赴巴特克罗伊茨纳赫与燕妮完婚。在数月闭门退居书房期间，他一边摘录英法美历史（《克罗伊茨纳赫笔记》），一边逐节重读并彻底批判黑格尔《法哲学原理》第261–313节关于国家法的核心段落。",
+    "mega_history": "手稿正文第一页遗失，马克思生前从未出版，仅在1844年发表了《导言》；1927年梁赞诺夫在 MEGA¹ 中首次完整发表，1982年收入 MEGA² I/2，成为研究马克思国家学说源头的头号文献。",
+    "structure_outline": [
+      {
+        "part": "一、颠倒家庭、市民社会与国家的关系",
+        "focus": "逐段解剖黑格尔第261–262节，揭示其把抽象理念作主词、现实市民社会作谓词的神秘逻辑。"
+      },
+      {
+        "part": "二、君主主权与官僚政治解剖",
+        "focus": "深刻揭露普鲁士官僚机构把国家变成私人升迁阶梯、以「官方机密」垄断权力的内在腐朽。"
+      },
+      {
+        "part": "三、真正的民主制与普选权",
+        "focus": "提出「民主制是一切国家制度的已解之谜」，探索市民社会与政治国家重新统一的路径。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "实际上，家庭和市民社会是国家的前提，它们才是真正活动着的；而在思辨的思维中这一切却是头足倒置的。",
+        "orig": "Familie und bürgerliche Gesellschaft sind die Voraussetzungen des Staats; sie sind die eigentlich Tätigen; aber in der Spekulation wird es umgekehrt.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/2, S. 8 / 《黑格尔法哲学批判》手稿 (1843)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1843/critique-hpr/index.htm"
+      },
+      {
+        "zh": "民主制是国家制度一切形式的已解之谜。在这里，国家制度不仅就其自在而言，就其本质而言，而且就其存在而言，就其现实性而言，都日益回归到自己的现实基础、现实的人、现实的人民。",
+        "orig": "Die Demokratie ist das aufgelöste Rätsel aller Verfassungen. Hier ist die Verfassung nicht nur an sich, dem Wesen nach, sondern der Existenz, der Wirklichkeit nach in ihren wirklichen Grund, den wirklichen Menschen, das wirkliche Volk stets zurückgeführt.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/2, S. 31 / 《黑格尔法哲学批判》 (1843)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1843/critique-hpr/index.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "激进民主派马克思与「国家消亡」的张力",
+        "positions": "米格尔·阿本苏尔等政治哲学家认为1843年手稿提出「反对国家的真正民主制」，与1871年《法兰西内战》巴黎公社遥相呼应；另一派则强调此稿尚受费尔巴哈方法影响，尚未引入阶级生产关系。"
+      }
+    ]
+  },
+  {
+    "id": "work-jewish-question",
+    "type": "work",
+    "name_zh": "《论犹太人问题》",
+    "name_orig": "Zur Judenfrage",
+    "aliases": ["论犹太人问题", "On the Jewish Question"],
+    "author_ids": ["person-marx"],
+    "written_year": 1843,
+    "written_period": "1843-09 – 1843-12",
+    "pub_year": 1844,
+    "posthumous": false,
+    "place_id": "place-paris",
+    "era_id": "era-paris-brussels",
+    "mega_ref": "MEGA² I/2",
+    "summary": "刊于《德法年鉴》，驳斥布鲁诺·鲍威尔关于犹太人解放的纯神学观点。严格区分现代资产阶级的「政治解放（形式公民权）」与超越利己主义市民社会的「人类解放」。",
+    "key_breakthroughs": [
+      "剖析现代国家中「公民（抽象类存在物）」与「市民（利己原子化个人）」的二重分裂。",
+      "指出仅废除宗教特权而不废除私有财产与金钱统治，无法实现彻底的人类解放。"
+    ],
+    "concept_ids": ["concept-alienation", "concept-state-revolution"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1844/jewish-question/index.htm",
+      "https://plato.stanford.edu/entries/marx/"
+    ],
+    "writing_context": "1843年秋至年底，马克思在巴特克罗伊茨纳赫与巴黎撰写本长文，针对昔日柏林挚友布鲁诺·鲍威尔的《犹太人问题》两篇文章展开商榷，并于1844年2月发表在巴黎《德法年鉴》创刊号上。",
+    "mega_history": "初刊于1844年《德法年鉴》（Deutsch-Französische Jahrbücher），为马克思思想从激进自由主义转向共产主义的关键公开文本；1982年收入 MEGA² I/2（第141–169页）。",
+    "structure_outline": [
+      {
+        "part": "第一篇：政治解放的本质与限度",
+        "focus": "反驳鲍威尔要求犹太人先放弃宗教才配获公民权的神学逻辑，剖析美国等世俗宪政国家已实现政治解放却仍保留宗教与私有制支配。"
+      },
+      {
+        "part": "公民与市民的现代二重分裂",
+        "focus": "指出《人权宣言》把人分裂为抽象平等的「政治公民」与现实利己竞争的「原子化市民」。"
+      },
+      {
+        "part": "第二篇：超越金钱统治的人类解放",
+        "focus": "把宗教批判彻底推进到现实市民社会批判，呼吁只有把社会力量收回为自身力量才实现真正的人类解放。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "政治解放本身并不就是人类解放。……政治解放一方面把人归结为市民社会的成员，归结为利己的、独立的个体，另一方面把人归结为公民，归结为法人。",
+        "orig": "Die politische Emanzipation ist allerdings ein großer Fortschritt, sie ist zwar nicht die letzte Form der menschlichen Emanzipation überhaupt, aber sie ist die letzte Form der menschlichen Emanzipation innerhalb der bisherigen Weltordnung.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/2, S. 150, 162 / 《论犹太人问题》 (1844)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1844/jewish-question/index.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "马克思是否反对现代「人权」？第二篇修辞的语境争议",
+        "positions": "学界共识指出马克思在第一篇明确肯定「政治解放是一大进步」，他批判的并非自由权利本身，而是资产阶级人权把私有财产权凌驾于人类共同解放之上；同时现代史家也严格检讨第二篇中沿用19世纪欧洲将「犹太精神」等同于商业逐利的时代修辞。"
+      }
+    ]
+  },
+  {
+    "id": "work-hegel-right-intro",
+    "type": "work",
+    "name_zh": "《〈黑格尔法哲学批判〉导言》",
+    "name_orig": "Zur Kritik der Hegelschen Rechtsphilosophie. Einleitung",
+    "aliases": ["导言", "宗教是人民的鸦片", "Introduction to Critique of Hegel"],
+    "author_ids": ["person-marx"],
+    "written_year": 1844,
+    "written_period": "1843-12 – 1844-01",
+    "pub_year": 1844,
+    "posthumous": false,
+    "place_id": "place-paris",
+    "era_id": "era-paris-brussels",
+    "mega_ref": "MEGA² I/2",
+    "summary": "刊于1844年2月《德法年鉴》的里程碑文献。从批判宗教（「人民的鸦片」）转向批判产生虚幻慰藉的现实尘世，首次公开宣示无产阶级是彻底人类解放的物质力量。",
+    "key_breakthroughs": [
+      "指出宗教既是现实苦难的表现又是对苦难的抗议，废除虚幻幸福须先改造需要幻觉的社会处境。",
+      "提出「批判的武器当然不能代替武器的批判」，理论一经掌握群众便化为物质力量。"
+    ],
+    "concept_ids": ["concept-ideology", "concept-class-struggle", "concept-praxis"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1843/critique-hpr/intro.htm",
+      "https://plato.stanford.edu/entries/marx/"
+    ],
+    "writing_context": "1843年12月至1844年1月写于巴黎，发表于1844年2月《德法年鉴》。马克思在巴黎接触到法国工人秘密社团与社会主义思潮，深感仅停留在德国哲学书斋无法解放德国，遂写下这篇极具文学感染力的革命宣言。",
+    "mega_history": "1844年2月首发于巴黎《德法年鉴》，篇幅虽短却字字千钧，1982年收入 MEGA² I/2（第170–183页），是马克思首次公开提出「无产阶级」作为彻底人类解放历史主体的文献。",
+    "structure_outline": [
+      {
+        "part": "一、宗教批判的终结与尘世批判的开端",
+        "focus": "提出名言「宗教是人民的鸦片」，阐明宗教既是现实苦难的表现又是对苦难的抗议，须把天国批判转为尘世法律与政治批判。"
+      },
+      {
+        "part": "二、批判的武器与武器的批判",
+        "focus": "论述理论只有彻底抓住人的根本、并被群众掌握，才能化为改造世界的物质力量。"
+      },
+      {
+        "part": "三、无产阶级的历史登场",
+        "focus": "指出德国彻底解放的唯一现实承担者是「带有普遍苦难的阶级」——无产阶级，哲学与无产阶级互为头脑与心脏。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "宗教里的苦难既是现实的苦难的表现，又是对这种现实的苦难的抗议。宗教是被压迫生灵的叹息，是无情世界的心境，正像它是无精神活力的制度的精神一样。宗教是人民的鸦片。",
+        "orig": "Das religiöse Elend ist in einem der Ausdruck des wirklichen Elendes und in einem die Protestation gegen das wirkliche Elend. Die Religion ist der Seufzer der bedrängten Kreatur, das Gemüt einer herzlosen Welt … Sie ist das Opium des Volks.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/2, S. 171 / 《〈黑格尔法哲学批判〉导言》 (1844)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1843/critique-hpr/intro.htm"
+      },
+      {
+        "zh": "批判的武器当然不能代替武器的批判，物质力量只能用物质力量来摧毁；但是理论一经掌握群众，也会变成物质力量。",
+        "orig": "Die Waffe der Kritik kann allerdings die Kritik der Waffen nicht ersetzen, die materielle Gewalt muß gestürzt werden durch materielle Gewalt, allein auch die Theorie wird zur materiellen Gewalt, sobald sie die Massen ergreift.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/2, S. 177 / 《〈黑格尔法哲学批判〉导言》 (1844)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1843/critique-hpr/intro.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "「鸦片」在19世纪的真实语义：止痛剂而非纯贬义毒品",
+        "positions": "考据学者普遍提醒：1840年代欧洲鸦片主要是平民止痛镇静药；马克思用此隐喻强调宗教为苦难民众提供了「无情世界的心境」与虚幻抚慰，故必须通过消除苦难本身（而非粗暴行政禁绝宗教）来超越幻觉。"
+      }
+    ]
+  },
+  {
+    "id": "work-1844-manuscripts",
+    "type": "work",
+    "name_zh": "《1844年经济学哲学手稿》",
+    "name_orig": "Ökonomisch-philosophische Manuskripte aus dem Jahre 1844",
+    "aliases": ["1844手稿", "巴黎手稿", "1844 Manuscripts", "Paris Manuscripts"],
+    "author_ids": ["person-marx"],
+    "written_year": 1844,
+    "written_period": "1844-04 – 1844-08",
+    "pub_year": 1932,
+    "posthumous": true,
+    "place_id": "place-paris",
+    "era_id": "era-paris-brussels",
+    "mega_ref": "MEGA² I/2",
+    "summary": "马克思流亡巴黎期间系统研读亚当·斯密、李嘉图与萨伊后写就的三份笔记本。首次将政治经济学批判与哲学结合，提出著名的「异化劳动」四重规定；1932年首刊后震动全球哲学界。",
+    "key_breakthroughs": [
+      "剖析资本主义劳动的四重异化：工人与产品、劳动过程、人的类本质及他人的全面疏离。",
+      "论证私有财产不是异化劳动的先验原因，反而是异化劳动的产物与后果。"
+    ],
+    "concept_ids": ["concept-alienation", "concept-communism"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1844/manuscripts/preface.htm",
+      "https://plato.stanford.edu/entries/alienation/",
+      "https://www.marxists.org/chinese/marx-engels/42/index.htm"
+    ],
+    "writing_context": "1844年4月至8月，流亡巴黎的马克思受恩格斯《国民经济学批判大纲》启发，开始系统摘录亚当·斯密、李嘉图、萨伊与詹姆斯·穆勒，并在三本手工装订的笔记本中将黑格尔辩证法、费尔巴哈人本学与政治经济学批判熔铸为一炉。",
+    "mega_history": "马克思生前未整理出版，长期沉睡于德国社民党档案馆；1932年同时在柏林（朗兹胡特/迈尔版）与莫斯科（MEGA¹ I/3）首次全文问世，立刻引发20世纪西方马克思主义「人本主义复兴」；1982年 MEGA² I/2 按「原始分栏版 + 编排阅读版」双版刊行。",
+    "structure_outline": [
+      {
+        "part": "第一手稿：工资、利润、地租与「异化劳动」",
+        "focus": "以三栏并行对照摘录古典经济学，突转升华为著名的异化劳动四重规定：劳动产品、劳动过程、类本质与人同人的全面异化。"
+      },
+      {
+        "part": "第二手稿（残篇）：私有财产的对立运动",
+        "focus": "剖析劳动与资本走向极端对立的辩证动态。"
+      },
+      {
+        "part": "第三手稿：私有财产与共产主义、金钱拜物与黑格尔辩证法批判",
+        "focus": "区分粗陋平均主义与真正作为人的本质回归的共产主义，并肯定黑格尔《精神现象学》把劳动视为人的自我创造的伟大之处。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "工人生产的财富越多，他的产品的力量和数量越大，他就越贫穷。工人创造的商品越多，他就越变成廉价的商品。物的世界的增值同人的世界的贬值成正比。",
+        "orig": "Der Arbeiter wird um so ärmer, je mehr Reichtum er produziert, je mehr seine Produktion an Macht und Umfang zunimmt. … Mit der Verwertung der Sachenwelt nimmt die Entwertung der Menschenwelt in direktem Verhältnis zu.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/2, S. 235 / 《1844年经济学哲学手稿》第一手稿",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1844/manuscripts/labour.htm"
+      },
+      {
+        "zh": "共产主义是私有财产即人的自我异化的积极的扬弃，因而是通过人并且为了人而对人的本质的真正占有。",
+        "orig": "Der Kommunismus als positive Aufhebung des Privateigentums als menschlicher Selbstentfremdung und darum als wirkliche Aneignung des menschlichen Wesens durch und für den Menschen.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/2, S. 263 / 《1844年经济学哲学手稿》第三手稿",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1844/manuscripts/comm.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "「青年马克思 vs 成熟马克思」世纪大论战",
+        "positions": "马尔库塞、弗洛姆与萨特视《1844手稿》为解锁全部马克思人道主义灵魂的钥匙；阿尔都塞则针锋相对地主张1845年后存在「认识论断裂」；当代 MEGA² 研究者（如尤尔根·罗扬、广松涉）指出手稿实为边读边写的未完开放工坊，既不能神化也不必割裂。"
+      }
+    ]
+  },
+  {
+    "id": "work-holy-family",
+    "type": "work",
+    "name_zh": "《神圣家族》",
+    "name_orig": "Die heilige Familie, oder Kritik der kritischen Kritik",
+    "aliases": ["神圣家族", "The Holy Family"],
+    "author_ids": ["person-marx", "person-engels"],
+    "written_year": 1844,
+    "written_period": "1844-09 – 1844-11",
+    "pub_year": 1845,
+    "posthumous": false,
+    "place_id": "place-paris",
+    "era_id": "era-paris-brussels",
+    "mega_ref": "MEGA² I/3",
+    "summary": "马克思与恩格斯巴黎会晤后合著的第一部公开论战著作，辛辣讽刺布鲁诺·鲍威尔兄弟把历史归结为少数「批判天才」自我意识的思辨唯心主义，捍卫人民群众的历史创造作用。",
+    "key_breakthroughs": [
+      "阐明历史活动是群众的事业，物质生产而非纯观念运动才是历史发源地。",
+      "梳理17–18世纪英法唯物主义如何合乎逻辑地通向社会主义与共产主义。"
+    ],
+    "concept_ids": ["concept-historical-materialism", "concept-class-struggle"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1845/holy-family/index.htm",
+      "https://www.marxists.org/chinese/marx-engels/02/index.htm"
+    ],
+    "writing_context": "1844年8月底马克思与恩格斯在巴黎摄政咖啡馆历史性会晤十日后，决定合写一本反击柏林青年黑格尔派领袖布鲁诺·鲍威尔兄弟及其《文学总汇报》的小册子。恩格斯留下十多页便返回巴门，马克思却越写越长，最终扩充成三百余页的论战专著。",
+    "mega_history": "1845年2月在法兰克福正式出版，署名「恩格斯与马克思」（原拟题《对批判的批判的批判》，出版商建议冠以讽刺名《神圣家族》）。列宁1895年曾逐章详作摘要，誉为向唯物史观迈进的决定性路标。",
+    "structure_outline": [
+      {
+        "part": "前四章：蒲鲁东辩护与群众史观",
+        "focus": "马克思高度评价蒲鲁东早期对私有制的追问（尚未彻底决裂），反击鲍威尔把工人群众贬为「精神敌人」的精英傲慢。"
+      },
+      {
+        "part": "第五章：欧仁·苏《巴黎的秘密》与「思辨结构的秘密」",
+        "focus": "以水果与苹果梨的著名讽刺比喻，解剖思辨唯心主义把抽象概念当作创世主的荒诞戏法。"
+      },
+      {
+        "part": "第六章：绝对批判的征战与英法唯物主义史",
+        "focus": "提出「历史活动是群众的事业」，精辟梳理培根、洛克、爱尔维修到社会主义的唯物主义血脉。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "历史活动是群众的活动，随着历史活动的深入，必将是群众队伍的扩大。……历史什么事情也没有做，它「并不拥有任何无穷尽的丰富性」，创造这一切、拥有这一切并为这一切而斗争的，不是「历史」，而正是人，现实的、活生生的人。",
+        "orig": "Die Geschichte tut nichts, sie ‚besitzt keinen ungeheuren Reichtum‘, sie ‚kämpft keine Kämpfe‘! Es ist vielmehr der Mensch, der wirkliche, lebendige Mensch, der das alles tut, besitzt und kämpft.",
+        "orig_lang": "de",
+        "source_ref": "MEW Bd. 2, S. 86, 98 / 《神圣家族》第六章 (1845)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1845/holy-family/ch06_2.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "过渡著作中的双重面孔",
+        "positions": "学者指出本书仍残存费尔巴哈「现实的人道主义」赞辞，但已首次提出物质生产是历史发源地与「无产阶级被迫自我解放」的唯物史观基本逻辑。"
+      }
+    ]
+  },
+  {
+    "id": "work-theses-feuerbach",
+    "type": "work",
+    "name_zh": "《关于费尔巴哈的提纲》",
+    "name_orig": "Thesen über Feuerbach",
+    "aliases": ["费尔巴哈提纲", "提纲十一条", "Theses on Feuerbach"],
+    "author_ids": ["person-marx"],
+    "written_year": 1845,
+    "written_period": "1845 春",
+    "pub_year": 1888,
+    "posthumous": true,
+    "place_id": "place-brussels",
+    "era_id": "era-paris-brussels",
+    "mega_ref": "MEGA² IV/3",
+    "summary": "马克思在布鲁塞尔笔记本中疾书的11条精炼哲学纲领，被恩格斯誉为「包含着新世界观的天才萌芽的第一个文献」。以「革命实践」超越一切旧唯物主义与唯心主义对立。",
+    "key_breakthroughs": [
+      "第一条与第二条：把人的感性实践确立为对象性活动与检验真理客观性的根本标准。",
+      "第六条：人的本质不是单个人所固有的抽象物，在其现实性上是一切社会关系的总和。",
+      "第十一条：哲学家们只是用不同的方式解释世界，问题在于改变世界。"
+    ],
+    "concept_ids": ["concept-praxis", "concept-historical-materialism"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1845/theses/index.htm",
+      "https://plato.stanford.edu/entries/marx/"
+    ],
+    "writing_context": "1845年2月马克思遭法国政府驱逐流亡布鲁塞尔。在准备与恩格斯合写《德意志意识形态》之际，他在一本袖珍笔记本中一气呵成写下11条极为凝练的哲学笔记，题为《1）关于费尔巴哈》，彻底清算旧唯物主义并确立新世界观坐标。",
+    "mega_history": "马克思生前从未打算公开发表；1888年恩格斯在出版《路德维希·费尔巴哈和德国古典哲学的终结》单行本时，将这11条略作文字润色作为附录首刊，誉为「包含着新世界观的天才萌芽的第一个文献」。1998年 MEGA² IV/3 完整呈现马克思1845年原始手迹版。",
+    "structure_outline": [
+      {
+        "part": "第1–2条：感性实践与真理标准",
+        "focus": "指出从前一切唯物主义的主要缺点是只从客体直观形式理解现实，而忽视感性的人的实践活动。"
+      },
+      {
+        "part": "第3–5条：环境改变与自我改变的统一",
+        "focus": "提出「教育者本人一定是受教育的」，以革命实践化解环境决定论与人的能动性悖论。"
+      },
+      {
+        "part": "第6–10条：社会关系总和与新唯物主义立足点",
+        "focus": "破除抽象孤立的「类本质」，指出人的本质在现实性上是一切社会关系的总和；新唯物主义立足点是人类社会。"
+      },
+      {
+        "part": "第11条：哲学使命的革命性转向",
+        "focus": "千古名句：「哲学家们只是用不同的方式解释世界，问题在于改变世界。」"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "从前的一切唯物主义（包括费尔巴哈的唯物主义）的主要缺点是：对对象、现实、感性，只是从客体的或者直观的形式去理解，而不是把它们当作感性的人的活动，当作实践去理解，不是从主体方面去理解。",
+        "orig": "Der Hauptmangel alles bisherigen Materialismus (den Feuerbachschen mit eingerechnet) ist, daß der Gegenstand, die Wirklichkeit, Sinnlichkeit nur unter der Form des Objekts oder der Anschauung gefaßt wird; nicht aber als sinnlich menschliche Tätigkeit, Praxis; nicht subjektiv.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² IV/3, S. 19 / 《关于费尔巴哈的提纲》第1条 (1845)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1845/theses/index.htm"
+      },
+      {
+        "zh": "哲学家们只是用不同的方式解释世界，问题在于改变世界。",
+        "orig": "Die Philosophen haben die Welt nur verschieden interpretiert, es kömmt drauf an, sie zu verändern.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² IV/3, S. 21 / 《关于费尔巴哈的提纲》第11条 (1845)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1845/theses/index.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "恩格斯1888年修改版与马克思1845年原稿的微妙差异",
+        "positions": "乔治·拉比卡与艾蒂安·巴利巴尔通过比对1845年原稿发现：恩格斯在第11条中加了一个「但是（aber）」，强化了解释与改变的对立；而马克思原稿以逗号相连，更强调批判性解释与革命性改变的内在统一。"
+      }
+    ]
+  },
+  {
+    "id": "work-german-ideology",
+    "type": "work",
+    "name_zh": "《德意志意识形态》",
+    "name_orig": "Die deutsche Ideologie",
+    "aliases": ["德意志意识形态", "The German Ideology"],
+    "author_ids": ["person-marx", "person-engels"],
+    "written_year": 1846,
+    "written_period": "1845-11 – 1846-08",
+    "pub_year": 1932,
+    "posthumous": true,
+    "place_id": "place-brussels",
+    "era_id": "era-paris-brussels",
+    "mega_ref": "MEGA² I/5",
+    "summary": "与恩格斯在布鲁塞尔合写、全面清算费尔巴哈、鲍威尔与施蒂纳的庞大手稿。首次系统阐述历史唯物主义基本原理、社会分工、所有制历史演变与意识形态批判；因无处出版而「留给老鼠的牙齿去批判」。",
+    "key_breakthroughs": [
+      "确立历史唯物主义第一前提：现实的、从事物质生活资料生产的个人。",
+      "提出意识形态「暗箱颠倒」机制与名言「统治阶级的思想在每一时代都是占统治地位的思想」。",
+      "指出共产主义不是应当确立的理想状况，而是消灭现存状况的现实的运动。"
+    ],
+    "concept_ids": ["concept-historical-materialism", "concept-ideology", "concept-communism"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1845/german-ideology/index.htm",
+      "https://www.marxists.org/chinese/marx-engels/03/index.htm",
+      "https://plato.stanford.edu/entries/marx/"
+    ],
+    "writing_context": "1845年秋至1846年夏，马克思与恩格斯在布鲁塞尔（加上魏德迈与摩西·赫斯短暂协助）共同起草一部两卷本巨著，旨在同费尔巴哈、布鲁诺·鲍威尔、麦克斯·施蒂纳以及德国「真正的社会主义」彻底清算旧哲学信仰。",
+    "mega_history": "因出版商在普鲁士审查压力下撤资，庞大手稿未能出版，马克思戏称「我们既然已经达到了我们的主要目的——自己弄清问题，就情愿把手稿留给老鼠的牙齿去批判了」。1932年 MEGA¹ I/5 首次完整拼合出版；2017年 MEGA² I/5 彻底打破传统「连贯第一章」人工拼接，如实还原各份独立手稿碎片与批注层次。",
+    "structure_outline": [
+      {
+        "part": "第一卷第一章《费尔巴哈》（唯物史观总纲）",
+        "focus": "确立「现实的个人」与物质生产第一前提，系统阐述分工、部落/古代/封建/资产阶级所有制演变与意识形态「暗箱颠倒」。"
+      },
+      {
+        "part": "第一卷第二、三章《圣布鲁诺》与《圣麦克斯》",
+        "focus": "全书篇幅最长的核心部分，逐段解构施蒂纳《唯一者及其所有物》，在论战中彻底洗净费尔巴哈人本学词藻。"
+      },
+      {
+        "part": "第二卷：批判德国「真正的社会主义」",
+        "focus": "揭露德国文人把法国工人阶级的阶级斗争文献稀释成温情脉脉的抽象「爱的哲学」。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "不是意识决定生活，而是生活决定意识。……如果在全部意识形态中，人们和他们的关系就像在照相机中一样是倒立呈像的，那么这种现象也是从人们生活的历史过程中产生的。",
+        "orig": "Nicht das Bewußtsein bestimmt das Leben, sondern das Leben bestimmt das Bewußtsein. … Wenn in der ganzen Ideologie die Menschen und ihre Verhältnisse wie in einer Camera obscura auf den Kopf gestellt erscheinen, so geht dies Phänomen ebensosehr aus ihrem historischen Lebensprozeß hervor.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/5 / 《德意志意识形态》第一卷第一章 (1845–46)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01a.htm"
+      },
+      {
+        "zh": "共产主义对我们来说不是应当确立的状况，不是现实应当与之相适应的理想。我们所称为共产主义的是那种消灭现存状况的现实的运动。",
+        "orig": "Der Kommunismus ist für uns nicht ein Zustand, der hergestellt werden soll, ein Ideal, wonach die Wirklichkeit sich zu richten haben [wird]. Wir nennen Kommunismus die wirkliche Bewegung, welche den jetzigen Zustand aufhebt.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/5 / 《德意志意识形态》第一卷第一章 (1845–46)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01a.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "MEGA² I/5 文献学革命：《费尔巴哈章》原貌重估",
+        "positions": "2017年 MEGA² I/5 证明，传统流行的完整《费尔巴哈章》实为20世纪编辑将马克思恩格斯从批施蒂纳手稿中抽出的零散段落重新编排而成；重读原貌让我们看见历史唯物主义正是在激烈思想辩难现场动态生成的。"
+      }
+    ]
+  },
+  {
+    "id": "work-poverty-philosophy",
+    "type": "work",
+    "name_zh": "《哲学的贫困》",
+    "name_orig": "Misère de la philosophie",
+    "aliases": ["哲学的贫困", "The Poverty of Philosophy"],
+    "author_ids": ["person-marx"],
+    "written_year": 1847,
+    "written_period": "1847-01 – 1847-06",
+    "pub_year": 1847,
+    "posthumous": false,
+    "place_id": "place-brussels",
+    "era_id": "era-paris-brussels",
+    "mega_ref": "MEGA² I/6",
+    "summary": "马克思直接用法文撰写发表的论战名著，逐章反驳普鲁东《贫困的哲学》。标志着马克思首次公开将历史唯物主义运用于政治经济学范畴的批判性分析。",
+    "key_breakthroughs": [
+      "论证经济范畴不是永恒不变的理性观念，而是特定历史生产关系的理论表现。",
+      "首次提出「手推磨产生的是封建主为首的社会，蒸汽磨产生的是工业资本家为首的社会」及「自在阶级」向「自为阶级」的转化。"
+    ],
+    "concept_ids": [
+      "concept-historical-materialism",
+      "concept-class-struggle",
+      "concept-labor-theory-of-value"
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1847/poverty-philosophy/index.htm",
+      "https://www.marxists.org/chinese/marx-engels/04/index.htm"
+    ],
+    "writing_context": "1846年底蒲鲁东出版两卷本《经济矛盾的体系，或贫困的哲学》，在法国工人与知识界反响巨大。流亡布鲁塞尔的马克思为捍卫历史唯物主义与李嘉图价值的科学分析，直接用法文撰写针锋相对的《哲学的贫困》，自费在巴黎与布鲁塞尔同步出版。",
+    "mega_history": "1847年7月以法文初版（Misère de la philosophie），是马克思首部公开发表、系统以唯物史观解剖政治经济学范畴的专著；1885年恩格斯主持出版德文首版并撰写著名序言，辨析马克思与洛贝尔图斯关于剩余价值的优先权争议。",
+    "structure_outline": [
+      {
+        "part": "第一章：科学的发现（使用价值、交换价值与「构成价值」）",
+        "focus": "剖析蒲鲁东混淆李嘉图劳动时间与理想平等价值的错误，揭示资本主义市场中价值决定如何通过竞争与波动强制实现。"
+      },
+      {
+        "part": "第二章：政治经济学的形而上学（七个方法论说明）",
+        "focus": "系统批判蒲鲁东滥用黑格尔「正反合」套路，阐明生产力变革生产关系（「手推磨 vs 蒸汽磨」）的历史法则。"
+      },
+      {
+        "part": "终节：罢工与工人同盟",
+        "focus": "反驳蒲鲁东与古典经济学反对罢工的偏见，提出无产阶级从客观的「自在阶级」成长为自觉的「自为阶级」。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "社会关系和生产力密切相联。随着新生产力的获得，人们改变自己的生产方式，随着生产方式即谋生的方式的改变，人们也就会改变自己的一切社会关系。手推磨产生的是封建主为首的社会，蒸汽磨产生的是工业资本家为首的社会。",
+        "orig": "Les rapports sociaux sont intimement liés aux forces productives. … Le moulin à bras vous donnera la société avec le suzerain ; le moulin à vapeur, la société avec le capitaliste industriel.",
+        "orig_lang": "fr",
+        "source_ref": "MEGA² I/6 / 《哲学的贫困》第二章第一节 (1847)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1847/poverty-philosophy/ch02.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "「手推磨/蒸汽磨」是否代表技术决定论？",
+        "positions": "分析马克思主义者 G. A. 科恩借此句论证「生产力首要性」；而罗伯特·布伦纳、艾伦·梅克辛斯·伍德等人结合全书语境指出，马克思紧接着就强调生产力本身就是社会关系与阶级斗争的产物，绝非单纯机器工具单向决定历史。"
+      }
+    ]
+  },
+  {
+    "id": "work-communist-manifesto",
+    "type": "work",
+    "name_zh": "《共产党宣言》",
+    "name_orig": "Manifest der Kommunistischen Partei",
+    "aliases": ["共产党宣言", "宣言", "Communist Manifesto"],
+    "author_ids": ["person-marx", "person-engels"],
+    "written_year": 1848,
+    "written_period": "1847-12 – 1848-01",
+    "pub_year": 1848,
+    "posthumous": false,
+    "place_id": "place-brussels",
+    "era_id": "era-paris-brussels",
+    "mega_ref": "MEGA² I/6",
+    "summary": "受共产主义者同盟第二次代表大会委托起草、1848年2月在伦敦以德文初版的科学社会主义经典纲领。以磅礴笔力刻画资产阶级席卷全球市场的革命性力量及其必然孕育自身掘墓人的内在危机。",
+    "key_breakthroughs": [
+      "阐明迄今一切有文字记载的社会历史都是阶级斗争的历史。",
+      "深刻预见资本主义全球化、生产过剩危机与「一切坚固的东西都烟消云散了」的现代性震荡。",
+      "凝练未来社会最高理想：「每个人的自由发展是一切人的自由发展的条件」。"
+    ],
+    "concept_ids": ["concept-class-struggle", "concept-communism", "concept-state-revolution"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/index.htm",
+      "https://www.marxists.org/chinese/marx-engels/04/index.htm"
+    ],
+    "writing_context": "1847年11月底，共产主义者同盟在伦敦召开第二次代表大会，委托马克思和恩格斯起草公开党纲。恩格斯先前写就问答体《共产主义原理》，马克思在布鲁塞尔反复锤炼至1848年1月底交稿，恰于法国二月革命爆发前夕在伦敦印出23页绿皮小册子。",
+    "mega_history": "1848年2月伦敦德文初版，起初印数仅千余册；1872年巴黎公社后与1883–1890年间陆续增补七篇极为珍贵的德、俄、英、波、意文序言（含马克思恩格斯亲笔自我修正，如承认公社证明不能简单掌握现成国家机器、以及1882俄文版序言对俄国农村公社的开放展望）。",
+    "structure_outline": [
+      {
+        "part": "第一章：资产者和无产者",
+        "focus": "以史诗般笔力描绘资产阶级席卷全球市场、瓦解一切等级壁垒的革命性力量，及其内生生产过剩危机与自身掘墓人的诞生。"
+      },
+      {
+        "part": "第二章：无产者和共产党人",
+        "focus": "驳斥「消灭私有制即消灭个人财产与家庭」等十项俗见，凝练「自由人联合体」终极理想。"
+      },
+      {
+        "part": "第三章：社会主义的和共产主义的文献",
+        "focus": "辛辣解剖封建、小资产阶级、德国「真正的」、保守资产阶级与批判空想社会主义五大流派。"
+      },
+      {
+        "part": "第四章：共产党人对各种反对党派的态度",
+        "focus": "阐明1848年欧洲革命前夜的国际联合战略，以「全世界无产者，联合起来！」震撼收尾。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "至今一切社会的历史都是阶级斗争的历史。……一切等级的和固定的东西都烟消云散了，一切神圣的东西都被亵渎了。人们终于不得不用冷静的眼光来看他们的生活地位、他们的相互关系。",
+        "orig": "Die Geschichte aller bisherigen Gesellschaft ist die Geschichte von Klassenkämpfen. … Alles Ständische und Stehende verdampft, alles Heilige wird entweiht.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/6 / 《共产党宣言》第一章 (1848)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm"
+      },
+      {
+        "zh": "代替那存在着阶级和阶级对立的资产阶级旧社会的，将是这样一个联合体，在那里，每个人的自由发展是一切人的自由发展的条件。",
+        "orig": "An die Stelle der alten bürgerlichen Gesellschaft mit ihren Klassen und Klassengegensätzen tritt eine Assoziation, worin die freie Entwicklung eines jeden die Bedingung für die freie Entwicklung aller ist.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/6 / 《共产党宣言》第二章 (1848)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch02.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "现代性与全球化的最早预言，还是过于乐观的两极分化图景？",
+        "positions": "马歇尔·伯曼在《一切坚固的东西都烟消云散了》中盛赞《宣言》是剖析现代性体验的文学巅峰；当代社会学家也指出19世纪末以来中间阶层的壮大与福利国家缓冲修正了《宣言》关于两大阶级迅速绝对两极化的早期预判。"
+      }
+    ]
+  },
+  {
+    "id": "work-wage-labour-capital",
+    "type": "work",
+    "name_zh": "《雇佣劳动与资本》",
+    "name_orig": "Lohnarbeit und Kapital",
+    "aliases": ["雇佣劳动与资本", "Wage Labour and Capital"],
+    "author_ids": ["person-marx"],
+    "written_year": 1849,
+    "written_period": "1847-12 演讲 / 1849-04 连载",
+    "pub_year": 1849,
+    "posthumous": false,
+    "place_id": "place-cologne",
+    "era_id": "era-revolution-soho",
+    "mega_ref": "MEGA² I/7",
+    "summary": "基于1847年底在布鲁塞尔德意志工人协会的讲演、于1849年4月连载于《新莱茵报》的通俗经济学名篇。深刻指出资本不是一堆机器或原料，而是一种特定的资产阶级社会生产关系。",
+    "key_breakthroughs": [
+      "经典比喻：纺纱机本身不是资本，只有在特定社会关系下它才成为资本。",
+      "（恩格斯1891年再版导言特别指出）本书写作时尚用「劳动的出卖」，1857年后马克思将其严格精确化为「劳动力的出卖」。"
+    ],
+    "concept_ids": ["concept-surplus-value", "concept-capital-accumulation"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1847/wage-labour/index.htm",
+      "https://www.marxists.org/chinese/marx-engels/06/index.htm"
+    ],
+    "writing_context": "原为1847年12月马克思在布鲁塞尔德意志工人协会面向手工业工人所作的通俗经济学系列演讲；1849年4月德国革命陷入反革命围剿之际，马克思在科隆《新莱茵报》以头版社论连载五期，终因报纸遭查封而被迫中断。",
+    "mega_history": "1849年4月连载于《新莱茵报》；1891年恩格斯在重印单行本时，为避免误导新一代工人读者，将原稿中的「劳动（Arbeit）」逐处修订为马克思1857年后确立的「劳动力（Arbeitskraft）」，并在著名导言中坦诚公开了全部修订缘由。",
+    "structure_outline": [
+      {
+        "part": "一、工资的实质",
+        "focus": "戳破「工资是工人在产品中的份额」幻觉，指出工资是资本家预付来购买工人劳动能力的商品价格。"
+      },
+      {
+        "part": "二、资本是一种社会生产关系",
+        "focus": "以黑人/奴隶与纺纱机/资本的经典类比，说明资本不是一堆工具原料，而是以雇佣劳动为前提的资产阶级社会关系。"
+      },
+      {
+        "part": "三、资本与雇佣劳动的利害对立",
+        "focus": "论证即便生产迅速扩张带来名义工资微涨，工人相对社会财富与资本支配权的处境仍会相对恶化。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "黑人就是黑人。只有在一定的关系下，他才成为奴隶。纺纱机是纺棉花的机器。只有在一定的关系下，它才成为资本。脱离了这种关系，它也就不是资本了，就像黄金本身并不是货币、砂糖并不是砂糖的价格一样。",
+        "orig": "Ein Neger ist ein Neger. In bestimmten Verhältnissen wird er erst zum Sklaven. Eine Baumwollspinnmaschine ist eine Maschine zum Baumwollspinnen. Nur in bestimmten Verhältnissen wird sie zu Kapital.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/7 / 《雇佣劳动与资本》第三节 (1849)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1847/wage-labour/ch05.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "恩格斯1891年文本修订的文献学价值",
+        "positions": "恩格斯在1891年导言中示范了高超的学术诚实：明确告知读者「这并不是马克思1849年写下的原话，而是他若在1891年修订时必会采用的精确术语」，使本书成为追踪马克思经济学术语演化的绝佳双版本标本。"
+      }
+    ]
+  },
+  {
+    "id": "work-class-struggles-france",
+    "type": "work",
+    "name_zh": "《1848年至1850年的法兰西阶级斗争》",
+    "name_orig": "Die Klassenkämpfe in Frankreich 1848 bis 1850",
+    "aliases": ["法兰西阶级斗争", "Class Struggles in France"],
+    "author_ids": ["person-marx"],
+    "written_year": 1850,
+    "written_period": "1850-01 – 1850-11",
+    "pub_year": 1850,
+    "posthumous": false,
+    "place_id": "place-london",
+    "era_id": "era-revolution-soho",
+    "mega_ref": "MEGA² I/10",
+    "summary": "初刊于流亡伦敦后创办的《新莱茵报·政治经济评论》。马克思首次运用历史唯物主义逐月剖析一场刚刚发生的重大当代政治革命，揭示金融贵族、工业资产阶级、小资产阶级与无产阶级的复杂博弈。",
+    "key_breakthroughs": [
+      "将1848年革命与1847年欧洲商业危机及马铃薯疫病联系起来，展示政治剧变背后的经济脉动。",
+      "首次提出「革命是历史的火车头」及「无产阶级专政」的政治过渡构想。"
+    ],
+    "concept_ids": ["concept-class-struggle", "concept-state-revolution"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1850/class-struggles-france/index.htm",
+      "https://www.marxists.org/chinese/marx-engels/07/index.htm"
+    ],
+    "writing_context": "1848年欧洲革命失败、马克思流亡伦敦后的第一部重磅政治史分析。1850年1月至10月连载于他在伦敦创办的德文杂志《新莱茵报·政治经济评论》，旨在向全欧工人总结法国从二月革命、六月起义到小资产阶级与秩序党博弈的血泪教训。",
+    "mega_history": "1850年连载时无总标题；1895年恩格斯辞世前夕整理单行本定名《1848年至1850年的法兰西阶级斗争》，并写下震动整个第二国际的《1895年导言》（讨论普选权与合法斗争，曾遭德国党报删节，直至1924年恢复完整原貌）。",
+    "structure_outline": [
+      {
+        "part": "一、1848年六月失败与金融贵族统治",
+        "focus": "剖析七月王朝如何作为「法国国家财富开采股份公司」引发革命，以及六月起义成为现代资产阶级与无产阶级首次决战。"
+      },
+      {
+        "part": "二、1849年6月13日与小资产阶级幻灭",
+        "focus": "揭示制宪议会与山岳党小资产阶级民主派在武装反革命面前的软弱动摇。"
+      },
+      {
+        "part": "三、经济繁荣与革命退潮的辩证关联",
+        "focus": "指出1850年经济复苏与加利福尼亚金矿发现暂时平息了商业危机，在普遍繁荣期不可能凭主观意志发动新革命。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "革命是历史的火车头。……在这种普遍繁荣的情况下，即在资产阶级社会的生产力正以在资产阶级关系范围内一般可能的速度蓬勃发展的时候，也就谈不到什么真正的革命。只有在现代生产力和资产阶级生产方式这两个要素互相矛盾的时候，这种革命才有可能。",
+        "orig": "Die Revolutionen sind die Lokomotiven der Geschichte. … Eine neue Revolution ist nur möglich im Gefolge einer neuen Krisis. Sie ist aber auch ebenso sicher wie diese.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/10, S. 184, 467 / 《法兰西阶级斗争》 (1850)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1850/class-struggles-france/ch03.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "恩格斯1895年导言与「和平议会道路」争论",
+        "positions": "伯恩施坦等改良派援引恩格斯1895年导言宣称旧式街垒起义已过时；而MEGA²完整校勘本表明，恩格斯原稿反对的是少数人盲动，并未放弃在反动派破坏宪政时的革命抵抗权利。"
+      }
+    ]
+  },
+  {
+    "id": "work-18th-brumaire",
+    "type": "work",
+    "name_zh": "《路易·波拿巴的雾月十八日》",
+    "name_orig": "Der achtzehnte Brumaire des Louis Bonaparte",
+    "aliases": ["雾月十八日", "Eighteenth Brumaire"],
+    "author_ids": ["person-marx"],
+    "written_year": 1852,
+    "written_period": "1851-12 – 1852-03",
+    "pub_year": 1852,
+    "posthumous": false,
+    "place_id": "place-london",
+    "era_id": "era-revolution-soho",
+    "mega_ref": "MEGA² I/11",
+    "summary": "马克思历史政治分析的文学与理论巅峰。剖析1851年12月路易·波拿巴政变如何借小农孤立分散的社会基础凌驾于各阶级之上，建立相对自主的军事官僚国家机器。",
+    "key_breakthroughs": [
+      "名句「人们自己创造自己的历史，但并不是在自己选定的条件下创造」，精辟平衡主体能动性与历史结构约束。",
+      "突破简单经济决定论，揭示行政官僚国家机器在阶级均势下的「相对自主性」（波拿巴主义）。"
+    ],
+    "concept_ids": [
+      "concept-base-superstructure",
+      "concept-state-revolution",
+      "concept-historical-materialism"
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/index.htm",
+      "https://www.marxists.org/chinese/marx-engels/08/index.htm"
+    ],
+    "writing_context": "1851年12月2日，法国总统路易·波拿巴发动政变解散议会、称帝复辟。马克思在伦敦索霍区贫病交加之中，仅用三个月（1851年12月—1852年3月）便挥就这部兼具莎士比亚式冷峻讽刺与手术刀般社会学深度的不朽名篇，寄给纽约战友魏德迈发表。",
+    "mega_history": "1852年5月首刊于纽约德文刊物《革命》第一期；1869年马克思亲作修订在汉堡再版，在序言中犀利对比自己与维克多·雨果、蒲鲁东关于政变著作的方法论差异，1985年收入 MEGA² I/11。",
+    "structure_outline": [
+      {
+        "part": "第一章：历史重演与历史条件约束",
+        "focus": "以「第一次是悲剧，第二次是闹剧」与「人们在既定条件下创造历史」定调，解剖革命借用古代亡灵装束的心理机制。"
+      },
+      {
+        "part": "第二至六章：从宪法共和国到秩序党自毁",
+        "focus": "追踪资产阶级议会党派如何在恐惧无产阶级中一步步亲手交出新闻自由、普选权与行政权，最终把权力拱手让给冒险家波拿巴。"
+      },
+      {
+        "part": "第七章：波拿巴主义、官僚国家机器与小农社会基础",
+        "focus": "剖析法国数百万孤立分散的小农如同「一袋马铃薯」无法自主代表自己，催生出貌似凌驾一切阶级的庞大行政军事国家。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "黑格尔在某个地方说过，一切伟大的世界历史事变和人物，可以说都出现两次。他忘记补充一点：第一次是作为悲剧出现，第二次是作为笑剧出现。……人们自己创造自己的历史，但是他们并不是随心所欲地创造，并不是在他们自己选定的条件下创造，而是在直接碰到的、既定的、从过去承继下来的条件下创造。",
+        "orig": "Die Menschen machen ihre eigene Geschichte, aber sie machen sie nicht aus freien Stücken, nicht unter selbstgewählten, sondern unter unmittelbar vorgefundenen, gegebenen und überlieferten Umständen.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/11, S. 96–97 / 《路易·波拿巴的雾月十八日》第一章 (1852)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/ch01.htm"
+      },
+      {
+        "zh": "这个行政权有庞大的官僚机构和军事机构，有复杂而巧妙的国家机器……所有一切变革都是使这个机器更加完备，而不是把它毁坏。",
+        "orig": "Alle Umwälzungen vervollkommneten diese Maschine statt sie zu brechen.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/11, S. 179 / 《路易·波拿巴的雾月十八日》第七章 (1852)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1852/18th-brumaire/ch07.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "国家相对自主性（波拿巴主义）与现代威权政治学",
+        "positions": "普兰查斯、密里本德与斯考切波都将《雾月十八日》奉为打破「工具论国家观」的最高范本：证明马克思深谙行政官僚机器、意识形态代表与多派系阶级联盟之间的复杂非对称互动。"
+      }
+    ]
+  },
+  {
+    "id": "work-grundrisse",
+    "type": "work",
+    "name_zh": "《1857–1858年经济学手稿》（《大纲》）",
+    "name_orig": "Grundrisse der Kritik der politischen Ökonomie",
+    "aliases": ["大纲", "Grundrisse", "1857-1858手稿", "政治经济学批判大纲"],
+    "author_ids": ["person-marx"],
+    "written_year": 1858,
+    "written_period": "1857-10 – 1858-05",
+    "pub_year": 1939,
+    "posthumous": true,
+    "place_id": "place-london",
+    "era_id": "era-revolution-soho",
+    "mega_ref": "MEGA² II/1",
+    "summary": "1857年全球经济危机爆发刺激马克思彻夜疾书七大册约800页手稿——《资本论》的首份宏大思想工坊。不仅系统创立剩余价值理论，还包含震撼当代的「机器论片断」与「前资本主义生产形式」。",
+    "key_breakthroughs": [
+      "首次清晰区分「劳动」与「劳动力」，完整推导剩余价值产生机制。",
+      "提出人类历史三大依赖形态：人的依赖关系 → 以物的依赖为基础的独立性 → 自由个性。",
+      "「机器论片断」预言自动化与科学知识化为「一般智力（General Intellect）」，终将撼动以直接劳动时间计量价值的根基。"
+    ],
+    "concept_ids": ["concept-surplus-value", "concept-alienation", "concept-capital-accumulation"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1857/grundrisse/index.htm",
+      "https://megadigital.bbaw.de/",
+      "https://www.marxists.org/chinese/marx-engels/30/index.htm"
+    ],
+    "writing_context": "1857年秋，欧美爆发首次真正意义上的世界性商业与金融危机。身处伦敦极度贫困中的马克思预感大变局临近，从1857年10月至1858年5月彻夜奋笔疾书，在七大本厚重笔记本中一口气写就约800页宏大草稿，试图在危机高潮前理清全部政治经济学原理。",
+    "mega_history": "生前秘藏未刊；1939–1941年由莫斯科马恩列研究院首次少量印行德文版（二战中几近绝版），1953年柏林狄茨出版社重印后轰动全球西方马克思主义学界（罗曼·罗斯多尔斯基、安东尼奥·奈格里、大卫·哈维均奉为奇书）；1976–1981年收入 MEGA² II/1。",
+    "structure_outline": [
+      {
+        "part": "《导言》（1857年8月）：政治经济学的方法",
+        "focus": "阐明「从抽象上升到具体」的科学叙述法，分析生产、分配、交换、消费的辩证统一及艺术发展与物质基础的「不平衡关系」。"
+      },
+      {
+        "part": "货币章：批驳蒲鲁东派劳动券与三大社会形态",
+        "focus": "提出著名的人类历史三形态：人的依赖关系 → 以物的依赖性为基础的独立性 → 自由个性。"
+      },
+      {
+        "part": "资本章：剩余价值创立与《前资本主义生产形式》",
+        "focus": "首次确立「劳动力」商品概念并推导剩余价值；以宏阔世界史视野考察亚细亚、古代与日耳曼公社所有制。"
+      },
+      {
+        "part": "《机器论片断》（笔记本 VI–VII）",
+        "focus": "惊人预言大工业自动化与科学知识化为「一般智力（General Intellect）」，终将令以直接劳动时间计量价值的资本主义根基崩溃。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "人的依赖关系（起初完全是自然发生的），是最初的社会形式……以物的依赖性为基础的人的独立性，是第二大形式……建立在个人全面发展和他们共同的、社会的生产能力成为从属于他们的社会财富这一基础上的自由个性，是第三个阶段。",
+        "orig": "Persönliche Abhängigkeitsverhältnisse (zuerst ganz naturwüchsig) sind die ersten Gesellschaftsformen… Persönliche Unabhängigkeit auf sachlicher Abhängigkeit gegründet ist die zweite große Form… Freie Individualität, gegründet auf die universelle Entwicklung der Individuen… ist die dritte Stufe.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² II/1.1, S. 91 / 《大纲（Grundrisse）》货币章 (1857)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1857/grundrisse/ch01.htm"
+      },
+      {
+        "zh": "固定资本的发展表明，一般社会知识，已经在多么大的程度上变成了直接的生产力，从而社会生活过程的条件本身在多么大的程度上受到一般智力的控制并按照这种智力得到改造。",
+        "orig": "Die Entwicklung des capital fixe zeigt an, bis zu welchem Grade das allgemeine gesellschaftliche Wissen, knowledge, zur unmittelbaren Produktivkraft geworden ist, und daher die Bedingungen des gesellschaftlichen Lebensprozesses selbst unter die Kontrolle des general intellect gekommen…",
+        "orig_lang": "de",
+        "source_ref": "MEGA² II/1.2, S. 582 / 《大纲》机器论片断 (1858)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1857/grundrisse/ch14.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "《大纲》与人工智能/数字资本主义时代的「一般智力」",
+        "positions": "意大利自治主义马克思主义（奈格里、维尔诺）将《机器论片断》视为超越《资本论》、直指数字认知劳动与AI自动化的预言书；另有学者（如海因里希）提醒不可跳过《资本论》的价值规律直接宣告价值论终结。"
+      }
+    ]
+  },
+  {
+    "id": "work-1859-preface",
+    "type": "work",
+    "name_zh": "《政治经济学批判》第一分册（含《序言》）",
+    "name_orig": "Zur Kritik der politischen Ökonomie",
+    "aliases": ["1859序言", "政治经济学批判", "Contribution to the Critique of Political Economy"],
+    "author_ids": ["person-marx"],
+    "written_year": 1859,
+    "written_period": "1858-08 – 1859-01",
+    "pub_year": 1859,
+    "posthumous": false,
+    "place_id": "place-london",
+    "era_id": "era-revolution-soho",
+    "mega_ref": "MEGA² II/2",
+    "summary": "在柏林公开出版的《资本论》直接先声，系统阐述商品与货币理论；其《序言》用不足千字的精准德文凝练了历史唯物主义最经典的公式，并回顾了马克思从《莱茵报》转向政治经济学的心路历程。",
+    "key_breakthroughs": [
+      "经典表述：「不是人们的意识决定人们的存在，相反，是人们的社会存在决定人们的意识」。",
+      "以经济基础/上层建筑与生产力/生产关系矛盾解释社会革命时代，并指出资产阶级生产方式终结人类「史前时期」。"
+    ],
+    "concept_ids": [
+      "concept-historical-materialism",
+      "concept-base-superstructure",
+      "concept-commodity-dual-labor"
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm",
+      "https://plato.stanford.edu/entries/marx/",
+      "https://www.marxists.org/chinese/marx-engels/13/index.htm"
+    ],
+    "writing_context": "1858年夏马克思从《大纲》庞大手稿中提炼出关于商品与货币的两章，于1859年6月交由柏林敦克尔出版社作为「六册计划」第一分册公开发行。由于篇幅与时代压抑，本书在当时反响冷清，但马克思在1859年1月写的短短《序言》却成为全人类传诵最广的唯物史观经典。",
+    "mega_history": "1859年6月柏林初版；1867年马克思放弃分册计划并将本书核心内容大幅重写浓缩进《资本论》第一卷第一篇。1980年收入 MEGA² II/2。",
+    "structure_outline": [
+      {
+        "part": "《序言》：六册体系构想与唯物史观经典公式",
+        "focus": "自述从《莱茵报》转向政治经济学的心路，用千字德文凝练社会存在/意识、经济基础/上层建筑与生产力/生产关系矛盾。"
+      },
+      {
+        "part": "第一章：商品与劳动二重性初论",
+        "focus": "首次公开发表使用价值与交换价值、具体劳动与抽象劳动的精确区分，附带丰富的价值理论学说史评注。"
+      },
+      {
+        "part": "第二章：货币或简单流通",
+        "focus": "系统剖析价值尺度、流通手段、贮藏货币与世界货币功能，附对货币数量论的精辟学说史批判。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "不是人们的意识决定人们的存在，相反，是人们的社会存在决定人们的意识。社会的物质生产力发展到一定阶段，便同它们一直在其中运动的现存生产关系或财产关系发生矛盾。……那时社会革命的时代就到来了。",
+        "orig": "Es ist nicht das Bewußtsein der Menschen, das ihr Sein, sondern umgekehrt ihr gesellschaftliches Sein, das ihr Bewußtsein bestimmt.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² II/2, S. 100–101 / 《政治经济学批判》第一分册·序言 (1859)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm"
+      },
+      {
+        "zh": "在科学的入口处，正像在地狱的入口处一样，必须提出这样的要求：「这里必须根绝一切犹豫；这里任何怯懦都无济于事。」",
+        "orig": "Bei dem Eingang in die Wissenschaft aber, wie beim Eingang in die Hölle, muß die Forderung gestellt werden: Qui si convien lasciare ogni sospetto / Ogni viltà convien che qui sia morta.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² II/2, S. 103 / 《政治经济学批判》第一分册·序言引但丁《神曲》 (1859)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "《1859序言》简明公式与历史复杂性的张力",
+        "positions": "20世纪正统教科书常把本序言抽离语境奉为「经济决定论铁律」；马克思研究界则强调这只是马克思自称的「研究工作的总结果和指导线索（Leitfaden）」，必须同《雾月十八日》《资本论》与晚年《查苏利奇复信》互参。"
+      }
+    ]
+  },
+  {
+    "id": "work-iwa-address",
+    "type": "work",
+    "name_zh": "《国际工人协会成立宣言》",
+    "name_orig": "Inaugural Address of the International Working Men's Association",
+    "aliases": ["第一国际成立宣言", "Inaugural Address"],
+    "author_ids": ["person-marx"],
+    "written_year": 1864,
+    "written_period": "1864-10",
+    "pub_year": 1864,
+    "posthumous": false,
+    "place_id": "place-london",
+    "era_id": "era-capital-late",
+    "mega_ref": "MEGA² I/20",
+    "summary": "马克思为1864年伦敦圣马丁堂成立的第一国际起草的纲领性宣言。巧妙团结英国工会派、法国蒲鲁东派与欧陆流亡者，以英国十小时工作日法与合作工厂为例，指出「工人阶级的解放应当由工人阶级自己去争取」。",
+    "key_breakthroughs": [
+      "将十小时工作日法誉为「工人阶级政治经济学对资产阶级政治经济学的首次公开胜利」。",
+      "确立「夺取政权已成为工人阶级的伟大使命」与跨国工人阶级团结外交原则。"
+    ],
+    "concept_ids": ["concept-class-struggle", "concept-state-revolution"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1864/10/27.htm",
+      "https://www.marxists.org/chinese/marx-engels/16/index.htm"
+    ],
+    "writing_context": "1864年9月28日，英法德意波各国工人代表在伦敦圣马丁堂集会创立国际工人协会（第一国际）。沉默参会的马克思被选入总委员会并受托起草纲领，他巧具匠心地兼顾英国工会、法国蒲鲁东派与欧陆民主派诉求，用流利英文写成此宣言及共同章程。",
+    "mega_history": "1864年11月在伦敦以英文小册子首刊，旋由马克思亲自译成德文；1992年收入 MEGA² I/20，展现了成熟马克思作为国际工人运动杰出外交家与组织战略家的真实风采。",
+    "structure_outline": [
+      {
+        "part": "一、1848–1864年惊人财富增长与工人赤贫对照",
+        "focus": "援引英国首相格莱斯顿议会演说与官方蓝皮书，揭示资本主义黄金繁荣期并未消除工人饥饿。"
+      },
+      {
+        "part": "二、工人阶级政治经济学的两场伟大胜利",
+        "focus": "盛赞英国《十小时工作日法案》与工人自主创办的合作工厂，证明联合劳动优于资本专制。"
+      },
+      {
+        "part": "三、夺取政权与国际外交道德准则",
+        "focus": "提出「工人阶级的解放应当由工人阶级自己去争取」，呼吁工人掌握国际政治秘密并反对沙皇侵略与奴隶制。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "十小时工作日法案不仅是一个重大的实际成功，而且是一个原则的胜利；资产阶级政治经济学第一次在工人阶级政治经济学面前公开投降了。……夺取政权已成为工人阶级的伟大使命。",
+        "orig": "Hence the Ten Hours’ Bill was not only a great practical success; it was the victory of a principle; it was the first time that in broad daylight the political economy of the middle class succumbed to the political economy of the working class. To conquer political power has therefore become the great duty of the working classes.",
+        "orig_lang": "en",
+        "source_ref": "MEGA² I/20, S. 9–11 / 《国际工人协会成立宣言》 (1864)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1864/10/27.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "「实质坚定、形式温和」的统一战线范本",
+        "positions": "马克思致恩格斯信（1864-11-04）坦言：为了让全欧不同流派工人都能接受，「做到形式温和而内容坚定（fortiter in re, suaviter in modo）极其不易」，为理解马克思非宗派主义的政治策略提供了关键窗口。"
+      }
+    ]
+  },
+  {
+    "id": "work-value-price-profit",
+    "type": "work",
+    "name_zh": "《工资、价格和利润》",
+    "name_orig": "Value, Price and Profit",
+    "aliases": ["工资价格和利润", "Value, Price and Profit"],
+    "author_ids": ["person-marx"],
+    "written_year": 1865,
+    "written_period": "1865-05 – 1865-06",
+    "pub_year": 1898,
+    "posthumous": true,
+    "place_id": "place-london",
+    "era_id": "era-capital-late",
+    "mega_ref": "MEGA² I/20",
+    "summary": "马克思于1865年6月在第一国际总委员会以英文宣读的精炼报告（1898年由幼女埃莉诺整理出版），旨在驳斥欧文派韦斯顿关于「提高工资只会推高物价、工会罢工无益」的错误论点。",
+    "key_breakthroughs": [
+      "以极其明晰的语言提前揭示《资本论》核心秘密：工人出卖的是劳动力而非劳动，工资提升只压缩利润而不必然抬高商品价值。",
+      "辩证定位工会经济斗争：必须反抗资本日常侵蚀，但终极目标不是「做一天公平的工作得一天公平的工资」，而是废除雇佣劳动制度。"
+    ],
+    "concept_ids": ["concept-labor-theory-of-value", "concept-surplus-value"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1865/value-price-profit/index.htm",
+      "https://www.marxists.org/chinese/marx-engels/16/index.htm"
+    ],
+    "writing_context": "1865年春，第一国际总委员会成员、英国老欧文派木匠约翰·韦斯顿连续发言，声称提高工资只会导致物价同步上涨，工会罢工纯属徒劳。正在紧张定稿《资本论》的马克思于1865年6月20日与27日连续两晚用英文作长篇学术报告，彻底驳倒「工资基金说」。",
+    "mega_history": "马克思生前未将此讲稿付印（担心提前泄露《资本论》核心框架）；1898年由幼女埃莉诺·马克思从父亲遗稿中发现并整理，以《价值、价格和利润》为题在伦敦首次出版，迅速成为全世最受推崇的《资本论》导读入门经典。",
+    "structure_outline": [
+      {
+        "part": "第1–5节：反驳韦斯顿「固定工资基金」谬论",
+        "focus": "以英国1849–1859年农业与工业实证统计证明：工资增长与物价涨跌并无必然同向关系。"
+      },
+      {
+        "part": "第6–11节：价值、劳动力与剩余价值的极简精讲",
+        "focus": "提前两载以水晶般清澈的英文讲清社会必要劳动、劳动力买卖、利润与地租同源于无酬剩余劳动。"
+      },
+      {
+        "part": "第12–14节：工资与利润的阶级博弈与工会使命",
+        "focus": "指出实际工资水平由历史道德要素及劳资力量对比决定，呼唤工会在日常维权之上追求废除雇佣劳动制度。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "工资的普遍提高会引起一般利润率的降低，但总的说来不会影响商品的价格。……工人应当在自己的旗帜上写上革命的口号：「消灭雇佣劳动制度！」",
+        "orig": "A general rise in the rate of wages would result in a fall of the general rate of profit, but, broadly speaking, not affect the prices of commodities. … Instead of the conservative motto: \"A fair day’s wage for a fair day’s work!\" they ought to inscribe on their banner the revolutionary watchword: \"Abolition of the wages system!\"",
+        "orig_lang": "en",
+        "source_ref": "MEGA² I/20, S. 185–186 / 《工资、价格和利润》第14节 (1865)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1865/value-price-profit/index.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "工资历史道德要素与福利国家劳资博弈",
+        "positions": "马克思在本讲稿明确指出，劳动力价值不仅包含生理最低线，更包含各国「历史和社会的传统生活标准」，为当代劳工史与工资谈判理论提供了非机械论的坚实支点。"
+      }
+    ]
+  },
+  {
+    "id": "work-capital-v1",
+    "type": "work",
+    "name_zh": "《资本论》第一卷（资本的生产过程）",
+    "name_orig": "Das Kapital. Kritik der politischen Ökonomie. Erster Band",
+    "aliases": ["资本论", "资本论第一卷", "Das Kapital", "Capital Vol. 1"],
+    "author_ids": ["person-marx"],
+    "written_year": 1867,
+    "written_period": "1850–1867（1867-09 汉堡首版）",
+    "pub_year": 1867,
+    "posthumous": false,
+    "place_id": "place-london",
+    "era_id": "era-capital-late",
+    "mega_ref": "MEGA² II/5",
+    "summary": "马克思毕生心血的巅峰巨著，唯一一部由其本人完整定稿出版的卷册（1867年9月14日汉堡迈斯纳首版）。从资本主义社会最微小「细胞」——商品出发，层层剖析价值形式、拜物教、劳动力买卖、剩余价值生产与血泪交织的原始积累。",
+    "key_breakthroughs": [
+      "揭示商品与劳动二重性（具体劳动 vs 抽象劳动）及「商品拜物教」如何将人与人的社会关系伪装为物与物的关系。",
+      "解开核心理论之谜：资本家按等价购买劳动力商品，却通过延长工作日（绝对剩余价值）与技术提效（相对剩余价值）无偿占有剩余劳动。",
+      "以英国议会蓝皮书与圈地运动史料，剖析资本积累、产业后备军与「资本来到世间，从头到脚每个毛孔都滴着血和肮脏的东西」的原始积累。"
+    ],
+    "concept_ids": [
+      "concept-commodity-dual-labor",
+      "concept-labor-theory-of-value",
+      "concept-surplus-value",
+      "concept-commodity-fetishism",
+      "concept-capital-accumulation"
+    ],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1867-c1/index.htm",
+      "https://megadigital.bbaw.de/",
+      "https://www.marxists.org/chinese/marx-engels/23/index.htm"
+    ],
+    "writing_context": "自1843年巴黎转向政治经济学起历经24年、特别是1850年起在大英博物馆圆形阅览室忍受丧子、贫病与痈疽折磨十七载的终极结晶。1867年4月马克思亲赴汉堡将手稿交付迈斯纳出版社，9月14日初版1000册问世，是《资本论》全四卷中唯一由马克思本人定稿出版的一卷。",
+    "mega_history": "MEGA² 第二部专门呈现其生前四个极具独立学术价值的版本：1867年德文第一版（II/5）、1872–73年德文第二版（II/6，重写第一章价值形式并增著名第二版跋）、1872–75年马克思亲自大幅修订的法文版（II/7，马克思强调「具有独立科学价值」），以及1890年恩格斯整理的德文第四版（II/10，中译通行底本）。",
+    "structure_outline": [
+      {
+        "part": "第一篇（1–3章）：商品、劳动二重性、商品拜物教与货币",
+        "focus": "全书最深奥的哲学经济学开端：解剖商品细胞、价值形式推演与市场拜物教客观幻象。"
+      },
+      {
+        "part": "第二至五篇（4–16章）：货币转化为资本与绝对/相对剩余价值",
+        "focus": "告别流通领域「天赋人权伊甸园」，步入隐秘工厂生产现场，揭示劳动力买卖、工作日争夺战与机器大工业对工人的实在吸纳。"
+      },
+      {
+        "part": "第六至七篇（17–25章）：工资转化形式、资本积累一般规律与所谓原始积累",
+        "focus": "揭露工资形式如何掩盖无酬劳动；剖析资本有机构成提高制造产业后备军，并以英国圈地与殖民史写就惊心动魄的「原始积累」终章。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "资本主义生产方式占统治地位的社会的财富，表现为「庞大的商品堆积」，单个的商品表现为这种财富的元素形式。因此，我们的研究就从分析商品开始。",
+        "orig": "Der Reichtum der Gesellschaften, in welchen kapitalistische Produktionsweise herrscht, erscheint als eine ‚ungeheure Warensammlung‘, die einzelne Ware als seine Elementarform. Unsere Untersuchung beginnt daher mit der Analyse der Ware.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² II/5, S. 17 / 《资本论》第一卷第一章首句 (1867)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm"
+      },
+      {
+        "zh": "资本来到世间，从头到脚，每个毛孔都滴着血和肮脏的东西。",
+        "orig": "… kommt das Kapital von Kopf bis Zeh, aus allen Poren, blut- und schmutztriefend.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² II/5, S. 608 / 《资本论》第一卷第二十四章第六节 (1867)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1867-c1/ch26.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "「新马克思阅读（Neue Marx-Lektüre）」与货币价值形式论",
+        "positions": "20世纪后期德国巴克豪斯、莱歇尔特与海因里希等「新马克思阅读」学派依托 MEGA² 1867年初版，指出《资本论》绝非李嘉图式「实体劳动计量学」，而是一套高度精致的货币价值形式与社会关系批判理论。"
+      },
+      {
+        "title": "生态马克思主义对「新陈代谢断裂」的重发现",
+        "positions": "福斯特与斋藤幸平发掘第一卷第十三章与第三卷中的土壤养分循环论述，揭示马克思早在1867年便洞见资本主义工业农业同时破坏「一切财富的源泉：土地和工人」。"
+      }
+    ]
+  },
+  {
+    "id": "work-capital-v3",
+    "type": "work",
+    "name_zh": "《资本论》第二、三卷（资本流通与总过程手稿）",
+    "name_orig": "Das Kapital. Zweiter und Dritter Band (Manuskripte 1863–1878)",
+    "aliases": ["资本论第二卷", "资本论第三卷", "Capital Vol. 2", "Capital Vol. 3"],
+    "author_ids": ["person-marx", "person-engels"],
+    "written_year": 1865,
+    "written_period": "1863–1878 马克思手稿 / 1885 & 1894 恩格斯编纂出版",
+    "pub_year": 1894,
+    "posthumous": true,
+    "place_id": "place-london",
+    "era_id": "era-capital-late",
+    "mega_ref": "MEGA² II/4 & II/15",
+    "summary": "马克思1863–1878年间留下的庞大未定稿手稿，经恩格斯在1883–1894年间倾注十二年心血整理出版。第二卷建立社会总资本再生产图式；第三卷分析平均利润率、生息金融资本、地租与利润率趋向下降规律。",
+    "key_breakthroughs": [
+      "第二卷揭示两大部类比例失衡如何内生周期性实现危机（后激发罗莎·卢森堡《资本积累论》）。",
+      "第三卷阐发「一般利润率趋向下降规律」与虚拟信用资本膨胀，终章《阶级》手稿在最紧要处戛然而止。"
+    ],
+    "concept_ids": ["concept-capital-accumulation", "concept-class-struggle"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1894-c3/index.htm",
+      "https://megadigital.bbaw.de/",
+      "https://www.marxists.org/chinese/marx-engels/25/index.htm"
+    ],
+    "writing_context": "1863–1865年间，马克思甚至在第一卷定稿之前就已写完第三卷的主要初稿，并在1865–1878年间反反复复重写第二卷达八稿之多。因健康恶化及晚年精力投向俄国、美国经济危机与地租新材料，马克思未能亲手完成第二、三卷定稿便溘然长逝。",
+    "mega_history": "1883–1894年，恩格斯放下自身著述，耗费十余年辨认马克思极难辨识的潦草手稿，分别于1885年出版第二卷、1894年出版第三卷。1992–2008年 MEGA² II/4.2（马克思1864–65原始手稿）与 II/15（恩格斯编纂版）并行出版，令当代学界首次得以精确比对马克思原稿与恩格斯编辑加工。",
+    "structure_outline": [
+      {
+        "part": "第二卷：资本循环、周转与社会总资本再生产图式",
+        "focus": "分析货币/生产/商品资本三形态循环，以两大部类（生产资料与消费资料）平衡方程揭示经济危机的内生可能。"
+      },
+      {
+        "part": "第三卷第1–3篇：剩余价值转化为利润、平均利润率与利润率趋向下降规律",
+        "focus": "阐明价值向生产价格的转化机制，提出资本主义内在核心趋势规律及六大反作用因素。"
+      },
+      {
+        "part": "第三卷第4–7篇：商业资本、生息金融信用、地租与《阶级》未竟终章",
+        "focus": "深刻剖析虚拟信用资本如何放大投机危机，写就「必然王国与自由王国」名篇，全书在第五十二章《阶级》定义处戛然而止。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "自由王国只是在必要性和外在目的规定要做的劳动终止的地方才开始；因而按照事物的本性来说，它存在于真正物质生产领域的彼岸。……工作日的缩短是根本条件。",
+        "orig": "Das Reich der Freiheit beginnt in der Tat erst da, wo das Arbeiten, das durch Not und äußere Zweckmäßigkeit bestimmt ist, aufhört; es liegt also der Natur der Sache nach jenseits der Sphäre der eigentlichen materiellen Produktion. … Die Verkürzung des Arbeitstags ist die Grundbedingung.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² II/15, S. 794–795 / 《资本论》第三卷第四十八章",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1894-c3/ch48.htm"
+      },
+      {
+        "zh": "资本主义生产的真正限制是资本自身，这就是说：资本及其自行增殖，表现为生产的起点和终点，表现为生产的动机和目的。",
+        "orig": "Die wahre Schranke der kapitalistischen Produktion ist das Kapital selbst, ist dies: daß das Kapital und seine Selbstverwertung als Ausgangspunkt und Endpunkt, als Motiv und Zweck der Produktion erscheint.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² II/15, S. 247 / 《资本论》第三卷第十五章",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1894-c3/ch13.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "「价值转形问题」与恩格斯编辑干预之辩",
+        "positions": "自庞巴维克（1896）起，「第一卷劳动价值与第三卷生产价格的数学转换」成为百年经济学争论焦点；同时 MEGA² II/4.2 出版后，海因里希等指出马克思原稿对利润率下降规律与信用危机的态度比恩格斯整理后的章标题更为开放与未定。"
+      }
+    ]
+  },
+  {
+    "id": "work-civil-war-france",
+    "type": "work",
+    "name_zh": "《法兰西内战》",
+    "name_orig": "The Civil War in France",
+    "aliases": ["法兰西内战", "巴黎公社宣言", "Civil War in France"],
+    "author_ids": ["person-marx"],
+    "written_year": 1871,
+    "written_period": "1871-04 – 1871-05",
+    "pub_year": 1871,
+    "posthumous": false,
+    "place_id": "place-london",
+    "era_id": "era-capital-late",
+    "mega_ref": "MEGA² I/22",
+    "summary": "巴黎公社血泊覆灭两天后（1871年5月30日）马克思代表第一国际总委员会宣读的震撼宣言，使此前在欧洲鲜为人知的马克思一举闻名世界，并带来马克思国家学说最重大的自我修正。",
+    "key_breakthroughs": [
+      "明确修正《共产党宣言》旧说：「工人阶级不能简单地掌握现成的国家机器，并运用它来达到自己的目的」。",
+      "高度赞扬巴黎公社普选产生、随时可罢免、公职人员仅领工人同等工资的自治民主原则。"
+    ],
+    "concept_ids": ["concept-state-revolution", "concept-communism"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1871/civil-war-france/index.htm",
+      "https://www.marxists.org/chinese/marx-engels/17/index.htm"
+    ],
+    "writing_context": "1871年3月18日至5月28日，巴黎工人推翻凡尔赛反动政府，建立了人类历史上第一个工人阶级自治政权——巴黎公社。就在「流血周」公社覆灭仅两天后（5月30日），马克思代表第一国际总委员会用英文宣读《法兰西内战》，以炽热激愤的笔触为公社烈士立碑。",
+    "mega_history": "1871年6月在伦敦以英文小册子首刊，短短数月被译成十余种文字传遍欧美，令此前鲜为公众所知的马克思一举成为欧洲保守派口中的「红色恐怖博士」；1978年 MEGA² I/22 一并收录马克思留下的两份极为详尽的原始初稿（含国家作为社会「寄生赘瘤」的深刻论述）。",
+    "structure_outline": [
+      {
+        "part": "一至二章：普法战争、第二帝国崩塌与梯也尔背叛",
+        "focus": "揭露法兰西国防政府在普鲁士大军压境与巴黎武装工人之间宁愿投敌也不愿武装人民的阶级本质。"
+      },
+      {
+        "part": "第三章：巴黎公社的制度创举（核心章）",
+        "focus": "提出「工人阶级不能简单掌握现成国家机器」，总结公社废除常备军、实行普选可罢免、议行合一与公职人员领工人薪资等划时代设计。"
+      },
+      {
+        "part": "第四章：凡尔赛血腥屠杀与历史永存",
+        "focus": "痛斥梯也尔军队的残酷大屠杀，宣告公社原则永存不灭。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "工人阶级不能简单地掌握现成的国家机器，并运用它来达到自己的目的。……公社的真正秘密就在于：它实质上是工人阶级的政府，是生产者阶级同占有者阶级斗争的产物，是终于发现的可以使劳动在经济上获得解放的政治形式。",
+        "orig": "But the working class cannot simply lay hold of the ready-made state machinery, and wield it for its own purposes. … Its true secret was this. It was essentially a working-class government, the product of the struggle of the producing against the appropriating class, the political form at last discovered under which to work out the economical emancipation of labour.",
+        "orig_lang": "en",
+        "source_ref": "MEGA² I/22 / 《法兰西内战》第三章 (1871)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1871/civil-war-france/ch05.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "公社直接民主 vs 20世纪集权国家体制",
+        "positions": "列宁《国家与革命》与委员会共产主义者潘涅库克均奉《法兰西内战》为最高典范，但两者对「公社自治如何与现代大规模经济协调与政党领导结合」的阐释分道扬镳，成为整个20世纪社会主义政治哲学的核心悬案。"
+      }
+    ]
+  },
+  {
+    "id": "work-gotha-programme",
+    "type": "work",
+    "name_zh": "《哥达纲领批判》",
+    "name_orig": "Kritik des Gothaer Programms",
+    "aliases": ["哥达纲领批判", "Critique of the Gotha Programme"],
+    "author_ids": ["person-marx"],
+    "written_year": 1875,
+    "written_period": "1875-04 – 1875-05",
+    "pub_year": 1891,
+    "posthumous": true,
+    "place_id": "place-london",
+    "era_id": "era-capital-late",
+    "mega_ref": "MEGA² I/25",
+    "summary": "马克思针对德国爱森纳赫派与拉萨尔派合并纲领草案写就的犀利批注（1891年由恩格斯顶住党内压力公开发表）。是马克思晚年关于未来共产主义社会分配原则与过渡期国家最详尽的权威文本。",
+    "key_breakthroughs": [
+      "开篇纠偏「劳动是一切财富的源泉」：自然界和劳动一样是财富的源泉，凸显生态唯物主义洞察。",
+      "首次清晰区分共产主义第一阶段（按劳分配、仍留资产阶级法权痕迹）与高级阶段（「各尽所能，按需分配」）。",
+      "反对「自由人民国家」的拉萨尔空话，指出资本主义到共产主义之间存在革命转变时期。"
+    ],
+    "concept_ids": ["concept-communism", "concept-state-revolution"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1875/gotha/index.htm",
+      "https://www.marxists.org/chinese/marx-engels/19/index.htm"
+    ],
+    "writing_context": "1875年春，德国两支工人政党——受马克思影响的爱森纳赫派与崇拜拉萨尔的全德工人联合会——准备在哥达合并。身在伦敦的马克思看到合并纲领草案充斥着「工资铁律」「自由人民国家」「反动一帮」等拉萨尔教条，抱病逐段写下这份措辞极其尖锐的内部批判意见。",
+    "mega_history": "1875年爱森纳赫派领导人为保合并大局而将此稿雪藏；直至1891年德国社民党准备起草《爱尔福特纲领》前夕，恩格斯不顾党内高层反对，毅然将其全文公开发表在考茨基主编的《新时代》周刊上，震动整个国际社会主义运动。1985年收入 MEGA² I/25。",
+    "structure_outline": [
+      {
+        "part": "第一章：自然与劳动、按劳分配与按需分配",
+        "focus": "纠正「劳动是一切财富源泉」的生态盲区；首次科学划分共产主义第一阶段与高级阶段。"
+      },
+      {
+        "part": "第二至三章：批驳「工资铁律」与国家资助合作社",
+        "focus": "揭穿拉萨尔靠普鲁士国家信贷建成社会主义的幻想，捍卫《资本论》剩余价值逻辑与工人国际主义。"
+      },
+      {
+        "part": "第四章：过渡时期无产阶级专政与公共教育",
+        "focus": "痛批「自由人民国家」的语病，阐明未来社会中自由国家在于把国家从凌驾社会的机关变为完全服从社会的机关。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "劳动不是一切财富的源泉。自然界同劳动一样也是使用价值（而物质财富就是由使用价值构成的！）的源泉，劳动本身不过是一种自然力即人的劳动力的表现。",
+        "orig": "Die Arbeit ist nicht die Quelle alles Reichtums. Die Natur ist ebensosehr die Quelle der Gebrauchswerte (und aus solchen besteht doch wohl der sachliche Reichtum!) als die Arbeit, die selbst nur die Äußerung einer Naturkraft ist, der menschlichen Arbeitskraft.",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/25, S. 9 / 《哥达纲领批判》第一节 (1875)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm"
+      },
+      {
+        "zh": "在共产主义社会高级阶段，在迫使个人奴隶般地服从分工的情形已经消失，从而脑力劳动和体力劳动的对立也随之消失之后……社会才能在自己的旗帜上写上：各尽所能，按需分配！",
+        "orig": "In einer höheren Phase der kommunistischen Gesellschaft … erst dann kann der enge bürgerliche Rechtshorizont ganz überschritten werden und die Gesellschaft auf ihre Fahne schreiben: Jeder nach seinen Fähigkeiten, jedem nach seinen Bedürfnissen!",
+        "orig_lang": "de",
+        "source_ref": "MEGA² I/25, S. 15 / 《哥达纲领批判》第一节 (1875)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "「资产阶级法权」与平等正义理论的当代争鸣",
+        "positions": "马克思指出即使在按劳分配的第一阶段，以同一劳动尺度衡量体力和家庭负担各异的个人，在形式平等背后仍隐含事实不平等——这一深刻洞见激发了当代罗尔斯、阿马蒂亚·森与马克思主义正义论者的持续对话。"
+      }
+    ]
+  },
+  {
+    "id": "work-zasulich-ethnological",
+    "type": "work",
+    "name_zh": "《给维·伊·查苏利奇的复信》（四稿）与《人类学笔记》",
+    "name_orig": "Brief an Wera Sassulitsch (Entwürfe) & Ethnologische Exzerpthefte",
+    "aliases": ["查苏利奇复信", "人类学笔记", "Vera Zasulich Letter", "Ethnological Notebooks"],
+    "author_ids": ["person-marx"],
+    "written_year": 1881,
+    "written_period": "1879–1882",
+    "pub_year": 1924,
+    "posthumous": true,
+    "place_id": "place-london",
+    "era_id": "era-capital-late",
+    "mega_ref": "MEGA² I/25 & IV/27",
+    "summary": "当代 MEGA² 文献学发掘出的「晚年马克思」最具颠覆性遗产。包含1881年回复俄国革命家查苏利奇的四份详尽草稿，以及对摩尔根《古代社会》等人类学、非西方土地公社著作的大规模摘录。",
+    "key_breakthroughs": [
+      "明确声明《资本论》关于原始积累的概述严格限于西欧，反对将其强行普遍化为全人类必经的「一般历史哲学理论」。",
+      "探讨俄国农村公社（obshchina）在免遭资本主义瓦解且与欧洲革命呼应时，成为直接向社会主义再生支点的可能。",
+      "展现晚年马克思对印度、阿尔及利亚、拉美等世界边缘社会与性别/氏族史的深广非欧洲中心视野。"
+    ],
+    "concept_ids": ["concept-late-multilinear", "concept-historical-materialism"],
+    "citation_urls": [
+      "https://www.marxists.org/archive/marx/works/1881/zasulich/index.htm",
+      "https://www.marxists.org/archive/marx/works/1881/ethnographical-notebooks/index.htm",
+      "https://megadigital.bbaw.de/"
+    ],
+    "writing_context": "1870年代末至1882年，晚年马克思并未停止思考，反而自学俄语并把研究重心拓展至俄国农村公社、印度、阿尔及利亚、爪哇与拉美前资本主义社会，写下大量关于摩尔根《古代社会》、科瓦列夫斯基与梅因的《人类学笔记》，并于1881年四易其稿回复俄国革命家查苏利奇的焦急提问。",
+    "mega_history": "1881年查苏利奇复信与四份草稿直到1924年才由梁赞诺夫在阿姆斯特丹与莫斯科档案中发现并发表；《人类学笔记》直到1972年才由人类学家劳伦斯·克雷德首次转写出版，MEGA² IV/27 等卷正全面揭示晚年马克思的全球与生态笔记全貌。",
+    "structure_outline": [
+      {
+        "part": "一、1881年致查苏利奇复信（四份草稿与正式短函）",
+        "focus": "严格把《资本论》原始积累的「历史必然性」限定于西欧，分析俄国农村公社（土地公有与小块耕作二重性）跨越资本主义「卡夫丁峡谷」的历史契机。"
+      },
+      {
+        "part": "二、摩尔根《古代社会》摘录笔记",
+        "focus": "高度评价北美易洛魁氏族公社的平等民主与女性地位，反驳把父权私有家庭视作永恒天性的维多利亚时代偏见（后为恩格斯《起源》基础）。"
+      },
+      {
+        "part": "三、科瓦列夫斯基与菲尔笔记：反殖民公社视野",
+        "focus": "痛斥英法殖民当局强行把印度与阿尔及利亚公社土地私有化以榨取税赋，展现深厚的反欧洲中心全球史观。"
+      }
+    ],
+    "primary_quotes": [
+      {
+        "zh": "在《资本论》中所作的这一分析，其「历史必然性」明确地限于西欧各国。……如果俄国农村公社能够吸取资本主义制度所取得的一切积极成果而不必经受它的「卡夫丁峡谷」，它就可以成为俄国社会新生的支点。",
+        "orig": "Cette « fatalité historique » de ce mouvement est donc expressément restreinte aux pays de l’Europe occidentale. … Elle peut s’incorporer les acquêts positifs élaborés par le système capitaliste sans passer par ses fourches caudines.",
+        "orig_lang": "fr",
+        "source_ref": "MEGA² I/25, S. 219–242 / 《给查苏利奇的复信》及初稿 (1881)",
+        "citation_url": "https://www.marxists.org/archive/marx/works/1881/zasulich/draft-1.htm"
+      }
+    ],
+    "scholarly_debates": [
+      {
+        "title": "晚年马克思的「去欧洲中心转向」与生态公社主义",
+        "positions": "特奥多尔·沙宁（《晚年马克思与俄国道路》）、凯文·安德森（《边缘上的马克思》）与斋藤幸平（《人类世的资本论》）依托这批 MEGA² 晚年文献指出：晚年马克思已经突破了1850年代的线性进步观，走向多线历史观与生态可持续「公社共产主义」。"
+      }
+    ]
+  }
+]

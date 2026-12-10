@@ -1,0 +1,64 @@
+[
+  {
+    "id": "era-rhineland",
+    "order": 1,
+    "name_zh": "莱茵兰启蒙与哲学觉醒",
+    "name_en": "Rhineland Enlightenment & Philosophical Awakening",
+    "short_label": "青年莱茵兰",
+    "year_start": 1818,
+    "year_end": 1843,
+    "summary": "从特里尔启蒙家庭出发，历经波恩、柏林青年黑格尔派洗礼与耶拿博士论文，在科隆《莱茵报》首次直面「所谓物质利益」，并于巴特克罗伊茨纳赫完成对黑格尔国家观的根本颠倒。",
+    "color": "#8b2635",
+    "key_place_ids": [
+      "place-trier",
+      "place-bonn",
+      "place-berlin",
+      "place-jena",
+      "place-cologne",
+      "place-bad-kreuznach"
+    ]
+  },
+  {
+    "id": "era-paris-brussels",
+    "order": 2,
+    "name_zh": "巴黎转向与历史唯物主义奠基",
+    "name_en": "The Paris Turn & Foundations of Historical Materialism",
+    "short_label": "巴黎·布鲁塞尔",
+    "year_start": 1843,
+    "year_end": 1848,
+    "summary": "在巴黎研读古典政治经济学并历史性会晤恩格斯，写就《1844年手稿》；流亡布鲁塞尔期间通过《关于费尔巴哈的提纲》《德意志意识形态》《哲学的贫困》与《共产党宣言》，完成历史唯物主义的科学奠基。",
+    "color": "#5b3a8c",
+    "key_place_ids": ["place-paris", "place-brussels", "place-manchester"]
+  },
+  {
+    "id": "era-revolution-soho",
+    "order": 3,
+    "name_zh": "1848 革命风暴与伦敦流亡深耕",
+    "name_en": "1848 Revolutions & The London Exile Workshop",
+    "short_label": "革命·索霍深耕",
+    "year_start": 1848,
+    "year_end": 1863,
+    "summary": "1848年革命爆发后返科隆主编《新莱茵报》；失败后永久流亡伦敦，在索霍区极度贫病中靠《纽约每日论坛报》通讯维生，潜心大英博物馆阅览室写就《雾月十八日》《大纲》与《1859序言》。",
+    "color": "#b85328",
+    "key_place_ids": ["place-cologne", "place-london"]
+  },
+  {
+    "id": "era-capital-late",
+    "order": 4,
+    "name_zh": "《资本论》、第一国际与晚年全球视野",
+    "name_en": "Das Kapital, First International & Late Global Turn",
+    "short_label": "资本论·晚年视野",
+    "year_start": 1864,
+    "year_end": 1883,
+    "summary": "领导第一国际十载并同巴枯宁派展开海牙决裂；1867年出版《资本论》第一卷；借巴黎公社与《哥达纲领批判》深化国家学说；晚年钻研俄国公社与《人类学笔记》，拒斥欧洲中心单线决定论。",
+    "color": "#2d5478",
+    "key_place_ids": [
+      "place-london",
+      "place-hamburg",
+      "place-the-hague",
+      "place-karlsbad",
+      "place-algiers",
+      "place-highgate"
+    ]
+  }
+]
