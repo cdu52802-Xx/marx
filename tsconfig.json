@@ -6,10 +6,22 @@
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
-    "lib": ["ES2022", "DOM"],
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "jsxImportSource": "preact",
     "types": ["vite/client", "node"],
     "noEmit": true,
     "allowImportingTsExtensions": true
   },
-  "include": ["src", "tests", "e2e", "*.ts", "*.config.ts"]
+  "include": [
+    "src",
+    "scripts/validate-data.ts",
+    "scripts/build-atlas-data.ts",
+    "scripts/verify-citations.ts",
+    "scripts/compress-cshapes.ts",
+    "tests",
+    "e2e",
+    "*.ts",
+    "*.config.ts"
+  ]
 }
