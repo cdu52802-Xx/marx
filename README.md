@@ -1,80 +1,50 @@
-# Marx
+# Marx Atlas · 马克思思想史典籍与时空星图（v3）
 
-> 0 代码 PM 在 vibe coding 模式下的第一个产品。当前阶段：仅有结构骨架，产品方向待定。
+> 面向哲学、政治经济学与社会科学研究者及进阶读者的交互式马克思（1818–1883）思想史可视化知识库。
+> 视觉定调：**19 世纪欧洲历史批判典籍编辑风 × The Pudding 叙事信息图**。
 
-## 目录说明
+- 在线主站：https://cdu52802-xx.github.io/marx/
+- 历史阶段存档：https://cdu52802-xx.github.io/marx/m3-archive/
+- 早期风格调研：https://cdu52802-xx.github.io/marx/styles/
 
-| 目录 / 文件 | 用途 |
-|---|---|
-| `docs/` | 需求、PRD、设计稿、决策记录（跟代码一起进 git） |
-| `src/` | 代码（具体结构由项目类型决定，未来再加） |
-| `.gitignore` | 忽略列表（IDE 临时文件、AI 工具配置、密钥等） |
-| `README.md` | 这个文件 |
+## 四大深度专题（v3）
 
-## 跨电脑协作
+1. **分层语义星图 × 策展精读门户**：首屏聚焦马克思星核 + 5 大时代引力星团 + 15 颗核心星标，点击星团平滑潜入该时代全量网络，支持切换「全图星盘」；底部内置 3 条跨镜头策展精读路线。
+2. **19 世纪西欧精绘流亡图与生平编年**：基于 `d3.geoConicConformal` 兰伯特等角圆锥投影精绘西欧—中欧核心流亡区（伦敦–曼彻斯特–巴黎–布鲁塞尔–海牙–莱茵兰–柏林），配国家地理风「1882 阿尔及尔疗养」北非独立插图框、32 件考证生平编年、13 站自动「生平导览」与严格锁定 `1818–1883` 的四时代 CShapes 欧洲历史国界。
+3. **五大思想交锋剧场 + 可选 45° 谱系海报**：默认呈现马克思思想史五大决定性交锋（黑格尔与青年黑格尔派 / 蒲鲁东与空想社会主义 / 斯密与李嘉图 / 拉萨尔与巴枯宁 / 20–21 世纪百年回响）的 18 组双栏中德原典对垒卡；一键可切换至经典 45° 共线弧线海报（带折叠图例）。
+4. **典籍、书信与概念精读库**：三联杂志级精读馆藏——**23 部原典著作**（写作背景、MEGA² 版本史、结构导读、中德直引与学界争议）、**10 封里程碑书信**、**14 个核心概念与 45 张后来者旁注卡**，并在阅读/剧场页自动隐藏底部时间轴；支持从任意人物抽屉一键「展开全幅精读 ↗」与 `Ctrl/⌘K` 跨语种全文检索。
 
-- **这台电脑**（Claude 主力机）：`F:\AI\projects\Marx\`
-- **另一台电脑**（Codex 主力机）：在那台运行 `gh repo clone cdu52802-Xx/marx`，建议放在 `<盘>:\AI\projects\Marx\`
-- **同步靠 GitHub**：每次开工 `git pull`，每次收工 `git push`
+## 权威数据与质量门禁
 
-## 规则
+十二张规范表位于 `data/canonical/`，经 `scripts/validate-data.ts`（Zod v4 八重门禁）与 `scripts/verify-citations.ts`（实网 HTTP 验链，174 条唯一外部链接 **0 条 404 死链**）校验后编译至 `public/data/marx-atlas.json`：
 
-- AI 工具的本地配置（`.claude/` `.codex/` 等）**不入库**
-- 密钥、`.env`、token **绝不入库**
-- 上述都已在 `.gitignore` 里管着，照常 commit 即可
+- **45** 策展人物 · **23** 精读著作 · **10** 核心书信 · **32** 生平大事 · **15** 历史城址
+- **14** 核心概念 · **45** 后来者旁注 · **93** 原典主张 · **5** 大交锋（18 组双栏对垒）· **146** 条双语原典直引
 
-## M1 项目骨架（已上线）
-
-线上：https://cdu52802-xx.github.io/marx/
-
-### 本地开发命令
+## 本地开发与校验命令
 
 ```bash
-npm install                       # 首次
-npx playwright install chromium   # 首次（e2e 需要）
-
-npm run dev              # 本地开发 server (localhost:5173/marx/)
-npm run build            # 生产构建到 dist/
-npm run preview          # 本地预览 build 产物 (localhost:4173/marx/)
-
-npm test                 # vitest 单元测试
-npm run e2e              # Playwright e2e 测试
-npm run lint             # ESLint
-npm run format           # Prettier 格式化
+npm install                   # 安装依赖
+npm run dev                   # 启动本地开发服务 (http://localhost:5173/marx/)
+npm run data:validate         # 运行 Zod v4 八重权威学术与反脏数据门禁
+npm run data:verify-links     # 对全库外部引文执行真实 HTTP 验链并输出报告
+npm run data:build            # 编译 data/canonical/ → public/data/marx-atlas.json
+npm run typecheck             # TypeScript 全仓严格类型检查 (tsc --noEmit)
+npm run lint                  # ESLint 零告警检查 (--max-warnings=0)
+npm test                      # Vitest 单元测试
+npm run build                 # 编译数据并执行 Vite 生产构建到 dist/
+npm run preview               # 本地预览生产构建 (http://localhost:4173/marx/)
 ```
 
-### 文件路径约定（项目级，跟 AGENTS.md 一致）
+## 目录约定与双机协作
 
 | 路径 | 用途 |
 |---|---|
-| `docs/` | 需求 / PRD / 决策记录 / 阶段 takeaway |
-| `specs/` | spec-first 工作流的 design doc |
-| `plans/` | implementation plans（implementation 子任务清单） |
-| `src/` | TypeScript 源码 |
-| `tests/` | vitest 单元测试 |
-| `e2e/` | Playwright e2e 测试 |
-| `.github/workflows/` | GitHub Actions CI/CD |
+| `data/canonical/` | 12 张权威规范源数据（单一事实来源） |
+| `src/` | Preact + TypeScript + D3 模块化前端源码（`shell/`、`lenses/`、`lib/`、`state/`、`design/`） |
+| `scripts/` | 八重数据门禁、静态编译、实网 HTTP 验链与 CShapes 压缩脚本 |
+| `tests/` & `e2e/` | Vitest 单元测试与 Playwright E2E 校验规格 |
+| `docs/`、`specs/`、`plans/` | PRD、设计规格书、施工计划、验链证据与阶段复盘 |
 
-### 当前 milestone 进度
-
-- [x] **M1** 项目骨架 + Hello World deploy（2026-05-07）
-- [x] **M2** 数据 schema + SPARQL 阶段 A（2026-05-08）
-- [ ] **M3** 数据采集阶段 B + C（plan 待写）
-- [ ] **M4** 关系图主视图 + 共享元素（plan 待写）
-- [ ] **M5** 地理图画中画副视图（plan 待写）
-- [ ] **M6** UI/UX 优化 + 验证 + ship（plan 待写）
-
-详见 [`specs/2026-05-07-marx-star-map-design.md`](specs/2026-05-07-marx-star-map-design.md)
-
-## M2 数据 schema + SPARQL 阶段 A（已上线）
-
-线上数据从 Wikidata 拉的关系骨架：39 节点（35 人 + 4 著作）+ 42 关系。视觉落 design doc § 7 v1.1 A 学术编辑（牛皮纸背景 + 墨黑节点 + 中文衬线 label）。
-
-### 数据采集
-
-```bash
-npm run fetch:skeleton                    # 拉 Wikidata SPARQL，覆盖 src/data/nodes_skeleton.json
-MARX_USE_CACHE=1 npm run fetch:skeleton   # 方案 b 离线缓存（中国大陆 wikidata 不通时走这条）
-```
-
-详见 [`scripts/README.md`](scripts/README.md)。
+- 双机协作铁律：开工先 `git pull`，收工必 `git push`；中文 commit message 统一走 `git commit -F <文件>`；本地 AI 配置与密钥绝不入库。
+- 第三方地理与学术数据署名详见 [`docs/CITATIONS.md`](docs/CITATIONS.md)。

@@ -1,0 +1,3048 @@
+@import './tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-serif);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* 典籍手工棉纸 / 星尘微肌理层（明暗双主题自适应，克制氛围深度，不干扰对比度） */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.16;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='grain'><feTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.14 0 0 0 0 0.11 0 0 0 0 0.08 0 0 0 0.05 0'/></filter><rect width='100%' height='100%' filter='url(%23grain)'/></svg>");
+}
+
+/* 键盘焦点无障碍（WCAG AA） */
+*:focus {
+  outline: none;
+}
+*:focus-visible {
+  outline: 2px solid var(--accent-marx);
+  outline-offset: 2px;
+}
+
+/* 自定义典籍滚动条 */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(130, 121, 109, 0.35);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 38, 53, 0.55);
+}
+
+/* ============================================================
+ * CSS Grid 三行零遮挡应用壳（终结 10+ Fixed 浮层冲突）
+ * ============================================================ */
+
+.atlas-shell {
+  display: grid;
+  grid-template-rows: var(--masthead-h) minmax(0, 1fr) var(--timeline-h);
+  grid-template-columns: 1fr;
+  height: 100dvh;
+  width: 100vw;
+  overflow: hidden;
+  background: var(--bg-canvas);
+  transition: background-color var(--dur-theme) ease;
+}
+
+.atlas-shell[data-theme='nocturne'] {
+  background: var(--nocturne-bg);
+  color: var(--nocturne-ink);
+}
+
+.atlas-loading-state {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 17px;
+  color: var(--ink-secondary);
+}
+
+.atlas-shell[data-theme='nocturne'] .atlas-loading-state {
+  color: var(--nocturne-ink-soft);
+}
+
+.atlas-loading-ring {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(201, 169, 110, 0.25);
+  border-top-color: var(--brass-gold);
+  animation: atlas-spin 0.9s linear infinite;
+}
+
+@keyframes atlas-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* === Row 1 · 顶部博物馆报头 Masthead === */
+
+.atlas-masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 0 22px;
+  background: rgba(250, 247, 240, 0.95);
+  border-bottom: 1px solid var(--rule-hairline);
+  backdrop-filter: blur(16px);
+  z-index: 30;
+  min-width: 0;
+  transition:
+    background-color var(--dur-theme) ease,
+    border-color var(--dur-theme) ease;
+}
+
+.atlas-shell[data-theme='nocturne'] .atlas-masthead {
+  background: var(--nocturne-glass-strong);
+  border-bottom: 1px solid var(--nocturne-border);
+  box-shadow: 0 8px 28px rgba(4, 7, 13, 0.45);
+}
+
+.masthead-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex-shrink: 0;
+}
+
+.masthead-title-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.masthead-seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: 1.5px solid var(--accent-marx);
+  background: rgba(181, 43, 50, 0.06);
+  color: var(--accent-marx);
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 700;
+  flex-shrink: 0;
+  box-shadow: inset 0 0 0 2px rgba(250, 247, 240, 0.7);
+  transition: all var(--dur-theme) ease;
+}
+
+.atlas-shell[data-theme='nocturne'] .masthead-seal {
+  border-color: var(--brass-gold);
+  background: rgba(201, 169, 110, 0.08);
+  color: #e9d4a6;
+  box-shadow: inset 0 0 0 2px rgba(10, 14, 22, 0.75);
+}
+
+.masthead-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--ink-primary);
+  letter-spacing: 0.03em;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.atlas-shell[data-theme='nocturne'] .masthead-title {
+  color: #f4ece0;
+}
+
+.masthead-subtitle {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  color: var(--brass-antique);
+  letter-spacing: 0.14em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.atlas-shell[data-theme='nocturne'] .masthead-subtitle {
+  color: rgba(201, 169, 110, 0.72);
+}
+
+/* 四镜头导航 */
+.lens-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 100%;
+}
+
+.lens-tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 100%;
+  padding: 0 15px;
+  background: transparent;
+  border: none;
+  color: var(--ink-secondary);
+  font-family: var(--font-serif);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    color var(--dur-fast) ease,
+    background var(--dur-fast) ease;
+}
+
+.lens-tab:hover {
+  color: var(--ink-primary);
+}
+
+.lens-tab[aria-selected='true'] {
+  color: var(--ink-primary);
+  font-weight: 700;
+}
+
+.lens-tab[aria-selected='true']::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 0;
+  height: 2.5px;
+  background: var(--accent-marx);
+}
+
+.lens-tab[aria-selected='true']::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 6px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--accent-marx);
+  transform: translateX(-50%);
+}
+
+.atlas-shell[data-theme='nocturne'] .lens-tab {
+  color: var(--nocturne-ink-muted);
+}
+
+.atlas-shell[data-theme='nocturne'] .lens-tab:hover {
+  color: var(--nocturne-ink);
+}
+
+.atlas-shell[data-theme='nocturne'] .lens-tab[aria-selected='true'] {
+  color: #fffaf0;
+  background: radial-gradient(
+    ellipse 85% 65% at 50% 100%,
+    rgba(212, 66, 78, 0.24),
+    transparent 75%
+  );
+}
+
+.atlas-shell[data-theme='nocturne'] .lens-tab[aria-selected='true']::after {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--nocturne-crimson),
+    #e8c78a,
+    var(--nocturne-crimson),
+    transparent
+  );
+  height: 2px;
+  left: 8px;
+  right: 8px;
+}
+
+.atlas-shell[data-theme='nocturne'] .lens-tab[aria-selected='true']::before {
+  bottom: -2px;
+  width: 6px;
+  height: 6px;
+  background: #ff8e7a;
+  box-shadow: 0 0 10px 2px rgba(212, 66, 78, 0.85);
+}
+
+.masthead-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.search-trigger-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding: 0 13px;
+  border-radius: 999px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--rule-hairline);
+  color: var(--ink-secondary);
+  font-family: var(--font-serif);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all var(--dur-fast) ease;
+}
+
+.search-trigger-btn:hover {
+  border-color: var(--accent-marx);
+  color: var(--ink-primary);
+}
+
+.atlas-shell[data-theme='nocturne'] .search-trigger-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: var(--nocturne-border);
+  color: var(--nocturne-ink-soft);
+}
+
+.atlas-shell[data-theme='nocturne'] .search-trigger-btn:hover {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: var(--nocturne-border-strong);
+  color: #fffaf0;
+}
+
+.search-kbd {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  padding: 1.5px 6px;
+  border-radius: 4px;
+  border: 1px solid var(--rule-hairline);
+  background: var(--bg-canvas);
+  color: var(--ink-muted);
+}
+
+.atlas-shell[data-theme='nocturne'] .search-kbd {
+  border-color: rgba(201, 169, 110, 0.28);
+  background: rgba(10, 14, 22, 0.65);
+  color: var(--brass-gold);
+}
+
+.icon-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--ink-secondary);
+  font-family: var(--font-serif);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all var(--dur-fast) ease;
+}
+
+.icon-action-btn:hover {
+  color: var(--accent-marx);
+  border-color: var(--rule-hairline);
+  background: var(--bg-elevated);
+}
+
+.atlas-shell[data-theme='nocturne'] .icon-action-btn {
+  color: var(--nocturne-ink-soft);
+}
+
+.atlas-shell[data-theme='nocturne'] .icon-action-btn:hover {
+  color: #f5e2ba;
+  border-color: var(--nocturne-border);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* === Row 2 · 主舞台 Workspace === */
+
+.atlas-workspace {
+  position: relative;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+  display: flex;
+}
+
+.lens-stage {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  animation: stage-fade-in 220ms var(--ease-editorial);
+}
+
+@keyframes stage-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* === 局部画布悬浮工具栏（锚定在 lens-stage 内，绝不撞顶栏/底栏） === */
+
+.canvas-toolbar {
+  position: absolute;
+  top: 14px;
+  left: 16px;
+  z-index: 15;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  max-width: calc(100% - 32px);
+}
+
+.toolbar-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  background: rgba(252, 250, 244, 0.94);
+  border: 1px solid var(--rule-hairline);
+  box-shadow: 0 2px 8px rgba(28, 25, 23, 0.06);
+  backdrop-filter: blur(4px);
+}
+
+.filter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--ink-secondary);
+  font-family: var(--font-ui);
+  font-size: 12px;
+  cursor: pointer;
+  transition: all var(--dur-fast) ease;
+}
+
+.filter-pill:hover {
+  background: var(--bg-hover);
+  color: var(--ink-primary);
+}
+
+.filter-pill[aria-pressed='true'] {
+  background: var(--bg-chrome);
+  border-color: var(--rule-strong);
+  color: var(--ink-primary);
+  font-weight: 500;
+}
+
+.filter-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.canvas-zoom-box {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  z-index: 15;
+  display: flex;
+  align-items: center;
+  background: rgba(252, 250, 244, 0.95);
+  border: 1px solid var(--rule-hairline);
+  box-shadow: 0 2px 8px rgba(28, 25, 23, 0.08);
+}
+
+.canvas-zoom-btn {
+  width: 30px;
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: var(--ink-primary);
+  cursor: pointer;
+  transition:
+    background var(--dur-fast) ease,
+    color var(--dur-fast) ease;
+}
+
+.canvas-zoom-btn:hover {
+  background: var(--bg-hover);
+  color: var(--accent-marx);
+}
+
+.canvas-zoom-val {
+  min-width: 44px;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-secondary);
+  border-left: 1px solid var(--rule-hairline);
+  border-right: 1px solid var(--rule-hairline);
+  padding: 0 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.canvas-legend {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  z-index: 15;
+  padding: 10px 14px;
+  background: rgba(252, 250, 244, 0.94);
+  border: 1px solid var(--rule-hairline);
+  box-shadow: 0 2px 10px rgba(28, 25, 23, 0.08);
+  font-size: 11.5px;
+  color: var(--ink-secondary);
+  min-width: 156px;
+}
+
+.canvas-legend-title {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 12px;
+  color: var(--accent-marx);
+  margin-bottom: 6px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--rule-hairline);
+}
+
+.canvas-legend-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+}
+
+/* 画布通用悬浮卡片 Tooltip */
+.canvas-tooltip {
+  position: absolute;
+  pointer-events: none;
+  z-index: 25;
+  max-width: 280px;
+  padding: 8px 12px;
+  background: rgba(28, 25, 23, 0.94);
+  color: var(--ink-inverse);
+  border-left: 3px solid var(--accent-marx);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+  font-family: var(--font-serif);
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+.canvas-tooltip-kicker {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: #d8c39e;
+  letter-spacing: 0.06em;
+  margin-bottom: 2px;
+}
+
+.canvas-tooltip-title {
+  font-weight: 600;
+  font-size: 13.5px;
+}
+
+.canvas-tooltip-sub {
+  margin-top: 3px;
+  font-size: 11.5px;
+  color: #d6d0c6;
+}
+
+/* === 统一右侧《编辑档案抽屉》 === */
+
+.dossier-drawer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: var(--drawer-w);
+  max-width: 100%;
+  background: #fcfaf4;
+  background-color: #fcfaf4;
+  opacity: 1;
+  border-left: 1px solid var(--rule-strong);
+  box-shadow: var(--shadow-drawer);
+  z-index: 60;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  animation: drawer-slide-in var(--dur-drawer-in) var(--ease-editorial);
+}
+
+@keyframes drawer-slide-in {
+  from {
+    transform: translateX(24px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.dossier-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--rule-hairline);
+  background: var(--bg-chrome);
+}
+
+.dossier-header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.dossier-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  background: var(--bg-surface);
+  border: 1px solid var(--rule-hairline);
+  color: var(--ink-secondary);
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+  cursor: pointer;
+}
+
+.dossier-back-btn:hover {
+  border-color: var(--accent-marx);
+  color: var(--accent-marx);
+}
+
+.dossier-kicker {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dossier-close-btn {
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: var(--ink-secondary);
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    color 0.15s ease;
+}
+
+.dossier-close-btn:hover {
+  color: var(--accent-marx);
+  transform: rotate(90deg);
+}
+
+.dossier-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 22px 24px 32px;
+}
+
+.dossier-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ink-primary);
+}
+
+.dossier-orig {
+  margin-top: 4px;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 14.5px;
+  color: var(--ink-muted);
+}
+
+.dossier-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin: 14px 0 18px;
+  padding: 8px 0;
+  border-top: 1px solid var(--rule-hairline);
+  border-bottom: 1px solid var(--rule-hairline);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.dossier-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.dossier-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--rule-strong);
+  color: var(--ink-primary);
+  font-family: var(--font-ui);
+  font-size: 12px;
+  cursor: pointer;
+  transition: all var(--dur-fast) ease;
+}
+
+.dossier-action-btn:hover {
+  background: var(--accent-marx);
+  border-color: var(--accent-marx);
+  color: var(--ink-inverse);
+}
+
+.dossier-section-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0 10px;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--accent-marx);
+}
+
+.dossier-section-head::before {
+  content: '';
+  width: 20px;
+  height: 1px;
+  background: var(--accent-marx);
+  flex-shrink: 0;
+}
+
+.dossier-quote {
+  margin: 0;
+  padding: 8px 14px;
+  border-left: 3.5px solid var(--accent-marx);
+  background: rgba(139, 38, 53, 0.045);
+  font-size: 15px;
+  line-height: 1.72;
+  color: var(--ink-primary);
+}
+
+.dossier-paragraph {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 1.74;
+  color: var(--ink-primary);
+}
+
+.dossier-bullet-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--ink-primary);
+}
+
+.dossier-bullet-list li {
+  margin-bottom: 6px;
+}
+
+.dossier-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.dossier-link-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--rule-hairline);
+  color: var(--ink-primary);
+  font-family: var(--font-serif);
+  font-size: 12.5px;
+  cursor: pointer;
+  text-align: left;
+  transition: all var(--dur-fast) ease;
+}
+
+.dossier-link-chip:hover {
+  border-color: var(--accent-marx);
+  color: var(--accent-marx);
+  background: var(--bg-hover);
+}
+
+.dossier-successor-card {
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  background: var(--bg-canvas);
+  border-left: 2.5px solid var(--entity-concept);
+}
+
+.dossier-successor-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.dossier-successor-name {
+  font-weight: 600;
+  font-size: 13.5px;
+  color: var(--ink-primary);
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: inherit;
+}
+
+.dossier-successor-name:hover {
+  color: var(--accent-marx);
+  text-decoration: underline;
+}
+
+.dossier-successor-year {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.dossier-citations {
+  margin-top: 22px;
+  padding-top: 12px;
+  border-top: 1px dotted var(--rule-strong);
+}
+
+.citation-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0 8px 6px 0;
+  padding: 2px 7px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-secondary);
+  background: var(--bg-chrome);
+  border: 1px solid var(--rule-hairline);
+  text-decoration: none;
+}
+
+.citation-link:hover {
+  color: var(--accent-marx);
+  border-color: var(--accent-marx);
+}
+
+/* === Row 3 · 底部四时期时空游标 === */
+
+.atlas-timeline {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 20px;
+  background: var(--bg-chrome);
+  border-top: 1px solid var(--rule-hairline);
+  z-index: 30;
+}
+
+.tl-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.tl-play-btn {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-surface);
+  border: 1.5px solid var(--accent-marx);
+  color: var(--accent-marx);
+  cursor: pointer;
+  transition: all var(--dur-fast) ease;
+}
+
+.tl-play-btn:hover,
+.tl-play-btn[aria-pressed='true'] {
+  background: var(--accent-marx);
+  color: var(--ink-inverse);
+}
+
+.tl-scope-btn {
+  height: 34px;
+  padding: 0 10px;
+  background: var(--bg-surface);
+  border: 1px solid var(--rule-hairline);
+  color: var(--ink-secondary);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--dur-fast) ease;
+}
+
+.tl-scope-btn:hover {
+  border-color: var(--accent-marx);
+  color: var(--accent-marx);
+}
+
+.tl-track-wrap {
+  position: relative;
+  flex: 1 1 auto;
+  height: 54px;
+  cursor: ew-resize;
+  user-select: none;
+  touch-action: none;
+}
+
+/* === ⌘K 命令搜索浮层 === */
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(28, 25, 23, 0.42);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 72px 16px 24px;
+}
+
+.command-palette {
+  width: 640px;
+  max-width: 100%;
+  max-height: min(76vh, 640px);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule-strong);
+  box-shadow: var(--shadow-modal);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.command-input-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--rule-hairline);
+}
+
+.command-input {
+  flex: 1 1 auto;
+  border: none;
+  background: transparent;
+  font-family: var(--font-serif);
+  font-size: 16px;
+  color: var(--ink-primary);
+}
+
+.command-input::placeholder {
+  color: var(--ink-muted);
+  font-style: italic;
+}
+
+.command-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 10px 0;
+}
+
+.command-section-head {
+  padding: 6px 18px 4px;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 12px;
+  color: var(--accent-marx);
+  letter-spacing: 0.05em;
+}
+
+.command-explore-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 6px 18px 12px;
+}
+
+.command-result-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 8px 18px;
+  background: transparent;
+  border: none;
+  border-left: 2.5px solid transparent;
+  text-align: left;
+  cursor: pointer;
+  font-family: var(--font-serif);
+}
+
+.command-result-row:hover,
+.command-result-row[data-active='true'] {
+  background: var(--bg-hover);
+  border-left-color: var(--accent-marx);
+}
+
+.command-type-tag {
+  font-family: var(--font-ui);
+  font-size: 10.5px;
+  padding: 1px 6px;
+  color: var(--ink-inverse);
+  flex-shrink: 0;
+}
+
+/* === 镜头 2：生平编年 + 历史地图双栏 === */
+
+.chronicle-atlas-layout {
+  display: grid;
+  grid-template-columns: 370px minmax(0, 1fr);
+  height: 100%;
+  width: 100%;
+}
+
+.chronicle-atlas-layout.panel-collapsed {
+  grid-template-columns: 0px minmax(0, 1fr);
+}
+
+.chronicle-sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  background: var(--bg-surface);
+  border-right: 1px solid var(--rule-hairline);
+  overflow: hidden;
+  transition: opacity 0.2s ease;
+}
+
+.chronicle-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--rule-hairline);
+  background: var(--bg-chrome);
+}
+
+.tour-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  background: var(--accent-marx);
+  border: 1px solid var(--accent-marx);
+  color: var(--ink-inverse);
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.tour-btn:hover {
+  opacity: 0.9;
+}
+
+.chronicle-list {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 10px 14px 24px;
+}
+
+.chronicle-era-head {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 7px 10px;
+  margin: 10px 0 8px;
+  background: var(--bg-chrome);
+  border-left: 3px solid var(--accent-marx);
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.chronicle-event-card {
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--rule-hairline);
+  border-left: 3px solid transparent;
+  cursor: pointer;
+  font-family: var(--font-serif);
+  transition: all var(--dur-fast) ease;
+}
+
+.chronicle-event-card:hover {
+  border-color: var(--rule-strong);
+  background: var(--bg-surface);
+}
+
+.chronicle-event-card.active {
+  border-left-color: var(--accent-marx);
+  background: var(--bg-surface);
+  box-shadow: 0 2px 10px rgba(139, 38, 53, 0.1);
+}
+
+.tour-caption-bar {
+  position: absolute;
+  left: 172px;
+  right: 20px;
+  bottom: 16px;
+  z-index: 22;
+  max-width: 540px;
+  margin: 0 auto;
+  padding: 14px 18px;
+  background: #fcfaf4;
+  border: 1px solid var(--accent-marx);
+  border-top: 3px solid var(--accent-marx);
+  box-shadow: var(--shadow-paper);
+}
+
+/* === 镜头 4：概念词典与百年回响 === */
+
+.compendium-layout {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  height: 100%;
+  width: 100%;
+  background: var(--bg-canvas);
+}
+
+.compendium-index {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  background: var(--bg-surface);
+  border-right: 1px solid var(--rule-hairline);
+}
+
+.compendium-reader {
+  height: 100%;
+  overflow-y: auto;
+  padding: 36px clamp(24px, 5vw, 72px) 64px;
+}
+
+.compendium-article {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.compendium-card {
+  width: 100%;
+  text-align: left;
+  padding: 11px 14px;
+  border: none;
+  border-bottom: 1px solid var(--rule-hairline);
+  border-left: 3px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  font-family: var(--font-serif);
+  transition: background 0.15s ease;
+}
+
+.compendium-card:hover {
+  background: var(--bg-hover);
+}
+
+.compendium-card.active {
+  background: var(--bg-canvas);
+  border-left-color: var(--entity-concept);
+}
+
+.successor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.successor-feature-card {
+  padding: 16px 18px;
+  background: var(--bg-surface);
+  border: 1px solid var(--rule-hairline);
+  border-top: 2.5px solid var(--entity-concept);
+  box-shadow: 0 2px 10px rgba(28, 25, 23, 0.04);
+}
+
+/* === 移动端与平板响应式 === */
+
+@media (max-width: 1200px) {
+  .masthead-subtitle {
+    display: none;
+  }
+  .lens-tab {
+    padding: 0 10px;
+    font-size: 13.5px;
+  }
+  .search-trigger-btn span.search-placeholder-text {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .chronicle-atlas-layout {
+    grid-template-columns: 300px minmax(0, 1fr);
+  }
+  .compendium-layout {
+    grid-template-columns: 260px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --masthead-h: 92px;
+    --timeline-h: 62px;
+  }
+  .atlas-masthead {
+    flex-wrap: wrap;
+    padding: 6px 12px 0;
+    gap: 4px;
+    align-content: space-between;
+  }
+  .lens-nav {
+    order: 3;
+    width: 100%;
+    height: 38px;
+    overflow-x: auto;
+    border-top: 1px solid var(--rule-hairline);
+  }
+  .lens-tab {
+    padding: 0 10px;
+    font-size: 13px;
+  }
+  .search-trigger-btn span.search-placeholder-text,
+  .search-kbd {
+    display: none;
+  }
+  .chronicle-atlas-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: 42% 58%;
+  }
+  .chronicle-sidebar {
+    border-right: none;
+    border-bottom: 1px solid var(--rule-hairline);
+  }
+  .compendium-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: 170px minmax(0, 1fr);
+  }
+  .compendium-index {
+    border-right: none;
+    border-bottom: 1px solid var(--rule-hairline);
+  }
+  .dossier-drawer {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 74dvh;
+    border-left: none;
+    border-top: 2px solid var(--accent-marx);
+  }
+  .canvas-legend {
+    display: none;
+  }
+}
+
+/* ============================================================
+ * Marx Atlas v3 · 典籍探索门户 & 四大深度专题增量样式
+ * ============================================================ */
+
+/* 上下文感知壳层：精读 / 交锋剧场 / 全幅人物视图自动隐藏底部时间轴，释放 100% 垂直阅读空间 */
+.atlas-shell.no-timeline {
+  grid-template-rows: var(--masthead-h) minmax(0, 1fr);
+}
+
+.atlas-shell.has-path-banner {
+  grid-template-rows: var(--masthead-h) auto minmax(0, 1fr) var(--timeline-h);
+}
+
+.atlas-shell.has-path-banner.no-timeline {
+  grid-template-rows: var(--masthead-h) auto minmax(0, 1fr);
+}
+
+.tl-scope-badge {
+  display: inline-flex;
+  align-items: center;
+  height: 34px;
+  padding: 0 11px;
+  background: var(--bg-surface);
+  border: 1px solid var(--accent-marx);
+  color: var(--accent-marx);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* === 原典直引 vs 学者导读 严格双层视觉隔离 === */
+
+.primary-quote-box {
+  margin: 14px 0;
+  padding: 14px 16px 12px;
+  background: var(--bg-quote);
+  border: 1px solid var(--rule-hairline);
+  border-left: 3.5px solid var(--accent-marx);
+  box-shadow: 0 1px 6px rgba(28, 25, 23, 0.04);
+}
+
+.primary-quote-box.compact {
+  margin: 12px 0;
+  padding: 11px 14px 10px;
+}
+
+.primary-quote-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.primary-quote-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1.5px 7px;
+  color: var(--ink-inverse);
+  font-family: var(--font-ui);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.primary-quote-lang {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--ink-muted);
+  letter-spacing: 0.05em;
+}
+
+.primary-quote-zh {
+  margin: 0 0 8px;
+  font-family: var(--font-serif);
+  font-size: 14.5px;
+  line-height: 1.78;
+  color: var(--ink-primary);
+  font-weight: 500;
+}
+
+.primary-quote-box.compact .primary-quote-zh {
+  font-size: 13.5px;
+  line-height: 1.68;
+}
+
+.primary-quote-orig {
+  margin: 0 0 10px;
+  padding-top: 7px;
+  border-top: 1px dashed var(--rule-hairline);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 13px;
+  line-height: 1.62;
+  color: var(--ink-secondary);
+}
+
+.primary-quote-box.compact .primary-quote-orig {
+  font-size: 12px;
+}
+
+.primary-quote-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.primary-quote-ref {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--ink-muted);
+}
+
+.primary-quote-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--accent-marx);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--accent-marx);
+}
+
+.primary-quote-link:hover {
+  color: var(--accent-marx-dark);
+  border-bottom-style: solid;
+}
+
+.editorial-note-box {
+  margin: 12px 0;
+  padding: 12px 14px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--rule-hairline);
+  border-top: 2px solid var(--rule-strong);
+  font-size: 13.5px;
+  line-height: 1.72;
+  color: var(--ink-primary);
+}
+
+.editorial-note-kicker {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+/* 抽屉顶部「展开全幅精读 ↗」按钮 */
+.dossier-expand-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  background: var(--accent-marx);
+  border: 1px solid var(--accent-marx);
+  color: var(--ink-inverse);
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity var(--dur-fast) ease;
+}
+
+.dossier-expand-btn:hover {
+  opacity: 0.88;
+}
+
+.dossier-action-btn.primary {
+  background: var(--accent-marx);
+  border-color: var(--accent-marx);
+  color: var(--ink-inverse);
+}
+
+.dossier-action-btn.primary:hover {
+  background: var(--accent-marx-dark);
+  border-color: var(--accent-marx-dark);
+}
+
+/* === 全幅杂志精读覆层 === */
+
+.full-reader-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 48;
+  background: var(--bg-canvas);
+  display: flex;
+  flex-direction: column;
+  animation: stage-fade-in 200ms var(--ease-editorial);
+}
+
+.full-reader-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 24px;
+  background: var(--bg-chrome);
+  border-bottom: 1px solid var(--rule-hairline);
+  flex-shrink: 0;
+}
+
+.full-reader-scroll {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 34px clamp(24px, 6vw, 80px) 72px;
+}
+
+.full-reader-article {
+  max-width: 840px;
+  margin: 0 auto;
+}
+
+.full-reader-card-btn {
+  text-align: left;
+  padding: 14px 16px;
+  background: var(--bg-surface);
+  border: 1px solid var(--rule-hairline);
+  border-top: 2.5px solid var(--entity-work);
+  cursor: pointer;
+  font-family: var(--font-serif);
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.full-reader-card-btn:hover {
+  border-color: var(--accent-marx);
+  box-shadow: 0 4px 14px rgba(28, 25, 23, 0.08);
+}
+
+/* === 策展精读路线步进横幅 === */
+
+.path-stepper-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 8px 20px;
+  background: var(--bg-surface);
+  border-top: 2.5px solid var(--accent-marx);
+  border-bottom: 1px solid var(--rule-strong);
+  z-index: 28;
+  min-width: 0;
+}
+
+.path-stepper-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.path-stepper-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  color: var(--ink-inverse);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.path-stepper-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  font-size: 13px;
+}
+
+.path-stepper-text strong {
+  color: var(--ink-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.path-stepper-note {
+  font-size: 12px;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.path-stepper-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.path-stepper-dots {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-right: 4px;
+}
+
+.path-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid var(--rule-strong);
+  background: var(--bg-canvas);
+  padding: 0;
+  cursor: pointer;
+}
+
+.path-dot.active {
+  width: 18px;
+  border-radius: 4px;
+  border-color: transparent;
+}
+
+/* === 专题 1：分层语义星图 × 策展路线入口 === */
+
+.const-paths-dock {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 14px;
+  z-index: 16;
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.const-paths-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  flex: 1 1 auto;
+  max-width: 920px;
+  margin-left: 130px;
+  pointer-events: auto;
+}
+
+.const-path-card {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  text-align: left;
+  padding: 9px 12px;
+  background: rgba(252, 250, 244, 0.96);
+  border: 1px solid var(--rule-hairline);
+  border-left: 3.5px solid var(--accent-marx);
+  box-shadow: 0 3px 12px rgba(28, 25, 23, 0.08);
+  cursor: pointer;
+  font-family: var(--font-serif);
+  transition:
+    transform 0.16s var(--ease-editorial),
+    border-color 0.16s ease;
+}
+
+.const-path-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-marx);
+}
+
+.const-path-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--ink-muted);
+}
+
+.const-path-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+/* === 专题 2：19 世纪西欧精绘地图 + 阿尔及尔插图框 + 四时代政区条 === */
+
+.map-era-bar {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  z-index: 16;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 6px;
+  background: rgba(252, 250, 244, 0.95);
+  border: 1px solid var(--rule-hairline);
+  box-shadow: 0 2px 8px rgba(28, 25, 23, 0.07);
+}
+
+.map-era-btn {
+  padding: 3px 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink-secondary);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.map-era-btn:hover {
+  background: var(--bg-hover);
+  color: var(--ink-primary);
+}
+
+.map-era-btn.active {
+  background: var(--accent-marx);
+  color: var(--ink-inverse);
+  font-weight: 600;
+}
+
+.algiers-inset-box {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  z-index: 16;
+  width: 214px;
+  background: rgba(252, 250, 244, 0.97);
+  border: 1.5px solid var(--rule-strong);
+  box-shadow: 0 4px 16px rgba(28, 25, 23, 0.12);
+  cursor: pointer;
+  text-align: left;
+  padding: 0;
+  overflow: hidden;
+  transition:
+    border-color 0.16s ease,
+    transform 0.16s ease;
+}
+
+.algiers-inset-box:hover {
+  border-color: var(--accent-marx);
+  transform: translateY(-2px);
+}
+
+.algiers-inset-box.active {
+  border-color: var(--accent-marx);
+  box-shadow:
+    0 0 0 2px rgba(139, 38, 53, 0.2),
+    0 6px 18px rgba(28, 25, 23, 0.14);
+}
+
+.algiers-inset-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 9px;
+  background: var(--bg-chrome);
+  border-bottom: 1px solid var(--rule-hairline);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--accent-marx);
+  font-weight: 600;
+}
+
+/* === 专题 3：五大思想交锋剧场（Side-by-Side Confrontation Theatre） === */
+
+.debate-theatre-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  background: var(--bg-canvas);
+  overflow: hidden;
+}
+
+.debate-theatre-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 20px;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--rule-hairline);
+  flex-shrink: 0;
+}
+
+.debate-topic-tabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  min-width: 0;
+}
+
+.debate-topic-tab {
+  padding: 6px 12px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--rule-hairline);
+  color: var(--ink-secondary);
+  font-family: var(--font-serif);
+  font-size: 13px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.debate-topic-tab:hover {
+  border-color: var(--accent-marx);
+  color: var(--ink-primary);
+}
+
+.debate-topic-tab.active {
+  background: var(--accent-marx);
+  border-color: var(--accent-marx);
+  color: var(--ink-inverse);
+  font-weight: 600;
+}
+
+.debate-mode-switch {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--rule-strong);
+  background: var(--bg-canvas);
+  flex-shrink: 0;
+}
+
+.debate-mode-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border: none;
+  background: transparent;
+  color: var(--ink-secondary);
+  font-family: var(--font-ui);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.debate-mode-btn.active {
+  background: var(--ink-primary);
+  color: var(--ink-inverse);
+  font-weight: 500;
+}
+
+.debate-theatre-scroll {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 28px clamp(20px, 4.5vw, 60px) 64px;
+}
+
+.debate-theatre-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.debate-hero {
+  padding: 22px 26px;
+  background: var(--bg-surface);
+  border: 1px solid var(--rule-hairline);
+  border-top: 3.5px solid var(--accent-marx);
+  margin-bottom: 24px;
+  box-shadow: 0 2px 12px rgba(28, 25, 23, 0.04);
+}
+
+.confrontation-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--rule-hairline);
+  margin-bottom: 24px;
+  box-shadow: 0 2px 12px rgba(28, 25, 23, 0.05);
+}
+
+.confrontation-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 20px;
+  background: var(--bg-chrome);
+  border-bottom: 1px solid var(--rule-hairline);
+}
+
+.confrontation-stance-pill {
+  padding: 2px 9px;
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-inverse);
+  white-space: nowrap;
+}
+
+.confrontation-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.confrontation-col {
+  padding: 18px 20px;
+}
+
+.confrontation-col.opponent {
+  border-right: 1px solid var(--rule-hairline);
+  background: rgba(246, 241, 231, 0.45);
+}
+
+.confrontation-col.reply {
+  background: var(--bg-surface);
+}
+
+.confrontation-speaker {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.confrontation-speaker-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: left;
+}
+
+.confrontation-speaker-btn:hover {
+  text-decoration: underline;
+}
+
+.confrontation-foot {
+  padding: 14px 20px;
+  background: var(--bg-canvas);
+  border-top: 1px solid var(--rule-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* === 专题 4：三联典籍、书信与概念精读库 === */
+
+.library-shelf-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-bottom: 1px solid var(--rule-strong);
+  background: var(--bg-chrome);
+}
+
+.library-shelf-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 10px 6px;
+  border: none;
+  border-bottom: 2.5px solid transparent;
+  background: transparent;
+  color: var(--ink-secondary);
+  font-family: var(--font-serif);
+  font-size: 12.5px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.library-shelf-tab:hover {
+  background: var(--bg-hover);
+  color: var(--ink-primary);
+}
+
+.library-shelf-tab.active {
+  background: var(--bg-surface);
+  color: var(--accent-marx);
+  border-bottom-color: var(--accent-marx);
+  font-weight: 700;
+}
+
+.work-outline-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.work-outline-card {
+  padding: 12px 14px;
+  background: var(--bg-surface);
+  border: 1px solid var(--rule-hairline);
+  border-left: 3px solid var(--entity-work);
+}
+
+.scholarly-debate-card {
+  padding: 14px 16px;
+  margin: 10px 0;
+  background: var(--bg-surface);
+  border: 1px solid var(--rule-hairline);
+  border-left: 3px solid var(--entity-person);
+}
+
+@media (max-width: 1024px) {
+  .const-paths-cards {
+    margin-left: 0;
+    grid-template-columns: 1fr;
+    max-width: 360px;
+  }
+  .confrontation-columns {
+    grid-template-columns: 1fr;
+  }
+  .confrontation-col.opponent {
+    border-right: none;
+    border-bottom: 1px solid var(--rule-hairline);
+  }
+}
+
+@media (max-width: 768px) {
+  .const-paths-dock {
+    display: none;
+  }
+  .algiers-inset-box {
+    width: 168px;
+  }
+  .map-era-bar {
+    top: auto;
+    bottom: 16px;
+    left: 12px;
+    right: auto;
+  }
+}
+
+/* ============================================================
+ * Marx Atlas v3.5 · 双调博物馆光影动线 · 高定视觉体系
+ * Nocturne Observatory × Prussian Cartography × British Library
+ * ============================================================ */
+
+/* === 1. 暗展厅光学磨砂玻璃悬浮件（星图 + 西欧流亡图 + 45° 海报） === */
+
+.atlas-shell[data-theme='nocturne'] .lens-stage[data-lens='constellation'] {
+  background: radial-gradient(ellipse 68% 62% at 50% 48%, #172030 0%, #0d121c 56%, #070a10 100%);
+}
+
+.atlas-shell[data-theme='nocturne'] .toolbar-group {
+  background: var(--nocturne-glass);
+  border: 1px solid var(--nocturne-border);
+  border-radius: 999px;
+  padding: 4px 8px;
+  box-shadow: 0 10px 30px rgba(3, 6, 12, 0.45);
+  backdrop-filter: blur(16px);
+}
+
+.atlas-shell[data-theme='nocturne'] .filter-pill {
+  color: var(--nocturne-ink-soft);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+
+.atlas-shell[data-theme='nocturne'] .filter-pill:hover {
+  background: rgba(201, 169, 110, 0.12);
+  color: #fffaf0;
+}
+
+.atlas-shell[data-theme='nocturne'] .filter-pill[aria-pressed='true'] {
+  background: rgba(201, 169, 110, 0.18);
+  border-color: rgba(201, 169, 110, 0.52);
+  color: #fffaf0;
+}
+
+.atlas-shell[data-theme='nocturne'] .dossier-back-btn {
+  background: rgba(201, 169, 110, 0.14);
+  border-color: var(--nocturne-border-strong);
+  color: #f5e5c4;
+  border-radius: 999px;
+}
+
+.atlas-shell[data-theme='nocturne'] .dossier-back-btn:hover {
+  background: rgba(212, 66, 78, 0.28);
+  border-color: var(--nocturne-crimson);
+  color: #fff;
+}
+
+.atlas-shell[data-theme='nocturne'] .canvas-zoom-box {
+  background: var(--nocturne-glass);
+  border: 1px solid var(--nocturne-border);
+  border-radius: 999px;
+  padding: 2px 4px;
+  box-shadow: 0 8px 24px rgba(3, 6, 12, 0.48);
+  backdrop-filter: blur(14px);
+}
+
+.atlas-shell[data-theme='nocturne'] .canvas-zoom-btn {
+  color: var(--nocturne-ink-soft);
+  border-radius: 50%;
+}
+
+.atlas-shell[data-theme='nocturne'] .canvas-zoom-btn:hover {
+  background: rgba(201, 169, 110, 0.16);
+  color: #fffaf0;
+}
+
+.atlas-shell[data-theme='nocturne'] .canvas-zoom-val {
+  color: var(--brass-gold);
+  border-color: rgba(201, 169, 110, 0.22);
+}
+
+.atlas-shell[data-theme='nocturne'] .canvas-legend {
+  background: var(--nocturne-glass);
+  border: 1px solid var(--nocturne-border);
+  color: var(--nocturne-ink-soft);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 12px 32px rgba(3, 6, 12, 0.5);
+}
+
+.atlas-shell[data-theme='nocturne'] .canvas-legend-title {
+  color: var(--brass-gold);
+  border-bottom-color: var(--nocturne-border);
+}
+
+.atlas-shell[data-theme='nocturne'] .canvas-tooltip {
+  background: rgba(11, 16, 25, 0.94);
+  border: 1px solid var(--nocturne-border-strong);
+  border-left: 3px solid var(--nocturne-crimson);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(14px);
+}
+
+/* 暗展厅底部 3 张策展精读路线玻璃卡 */
+.atlas-shell[data-theme='nocturne'] .const-paths-cards {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.atlas-shell[data-theme='nocturne'] .const-path-card {
+  background: var(--nocturne-card);
+  border: 1px solid var(--nocturne-border);
+  border-left: 1px solid var(--nocturne-border);
+  border-top: 2px solid var(--nocturne-crimson);
+  border-radius: 8px;
+  padding: 11px 15px;
+  box-shadow: 0 12px 32px rgba(3, 6, 12, 0.45);
+  backdrop-filter: blur(16px);
+  transition:
+    transform 0.2s var(--ease-editorial),
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.atlas-shell[data-theme='nocturne'] .const-path-card:hover {
+  transform: translateY(-3px);
+  background: var(--nocturne-card-hover);
+  border-color: var(--nocturne-border-strong);
+  box-shadow:
+    0 16px 36px rgba(3, 6, 12, 0.58),
+    0 0 20px rgba(212, 66, 78, 0.16);
+}
+
+.atlas-shell[data-theme='nocturne'] .const-path-meta {
+  color: var(--nocturne-ink-muted);
+}
+
+.atlas-shell[data-theme='nocturne'] .const-path-title {
+  color: #f6f0e4;
+  font-size: 13.5px;
+  letter-spacing: 0.02em;
+}
+
+/* 暗展厅策展路线步进条 */
+.atlas-shell[data-theme='nocturne'] .path-stepper-bar {
+  background: rgba(13, 18, 28, 0.94);
+  border-top: 2px solid var(--nocturne-crimson);
+  border-bottom: 1px solid var(--nocturne-border);
+  color: var(--nocturne-ink);
+}
+
+.atlas-shell[data-theme='nocturne'] .path-stepper-text strong {
+  color: #faf5ea;
+}
+
+.atlas-shell[data-theme='nocturne'] .path-stepper-note {
+  color: var(--nocturne-ink-soft);
+}
+
+/* === 2. 西欧流亡地图暗金悬浮件与左侧编年栏 === */
+
+.atlas-shell[data-theme='nocturne'] .chronicle-sidebar {
+  background: #0e1420;
+  border-right: 1px solid var(--nocturne-border);
+  color: var(--nocturne-ink);
+}
+
+.atlas-shell[data-theme='nocturne'] .chronicle-header {
+  background: rgba(18, 26, 39, 0.95);
+  border-bottom: 1px solid var(--nocturne-border);
+  color: var(--nocturne-ink);
+}
+
+.atlas-shell[data-theme='nocturne'] .chronicle-era-head {
+  background: #141d2d;
+  border-left-color: var(--brass-gold);
+  color: #f4ece0;
+}
+
+.atlas-shell[data-theme='nocturne'] .chronicle-event-card {
+  background: rgba(20, 29, 44, 0.65);
+  border-color: rgba(201, 169, 110, 0.16);
+  color: var(--nocturne-ink);
+}
+
+.atlas-shell[data-theme='nocturne'] .chronicle-event-card:hover {
+  background: rgba(28, 40, 60, 0.85);
+  border-color: var(--nocturne-border-strong);
+}
+
+.atlas-shell[data-theme='nocturne'] .chronicle-event-card.active {
+  background: rgba(181, 43, 50, 0.18);
+  border-color: rgba(212, 66, 78, 0.55);
+  border-left-color: var(--nocturne-crimson);
+}
+
+.atlas-shell[data-theme='nocturne'] .map-era-btn {
+  color: var(--nocturne-ink-soft);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+
+.atlas-shell[data-theme='nocturne'] .map-era-btn:hover {
+  background: rgba(201, 169, 110, 0.14);
+  color: #fff;
+}
+
+.atlas-shell[data-theme='nocturne'] .map-era-btn.active {
+  background: linear-gradient(135deg, #b52b32, #8f1d24);
+  color: #fffaf0;
+  box-shadow: 0 0 12px rgba(212, 66, 78, 0.45);
+}
+
+.atlas-shell[data-theme='nocturne'] .tour-btn {
+  border-radius: 999px;
+  padding: 5px 14px;
+  background: linear-gradient(135deg, #c1323b, #961e26);
+  border-color: rgba(255, 180, 175, 0.25);
+  box-shadow: 0 4px 14px rgba(181, 43, 50, 0.42);
+}
+
+.atlas-shell[data-theme='nocturne'] .algiers-inset-box {
+  width: 236px;
+  background: rgba(12, 18, 28, 0.94);
+  border: 1.5px solid var(--nocturne-border-strong);
+  border-radius: 8px;
+  box-shadow: 0 16px 40px rgba(3, 6, 12, 0.65);
+  backdrop-filter: blur(14px);
+}
+
+.atlas-shell[data-theme='nocturne'] .algiers-inset-box:hover,
+.atlas-shell[data-theme='nocturne'] .algiers-inset-box.active {
+  border-color: var(--nocturne-crimson);
+  box-shadow:
+    0 0 0 1px rgba(212, 66, 78, 0.45),
+    0 18px 44px rgba(3, 6, 12, 0.72);
+}
+
+.atlas-shell[data-theme='nocturne'] .algiers-inset-head {
+  background: rgba(18, 26, 39, 0.96);
+  border-bottom: 1px solid var(--nocturne-border);
+  color: #e8cfa0;
+  padding: 6px 11px;
+}
+
+.atlas-shell[data-theme='nocturne'] .tour-caption-bar {
+  background: rgba(13, 19, 30, 0.96);
+  border: 1px solid var(--nocturne-border-strong);
+  border-top: 2.5px solid var(--nocturne-crimson);
+  color: var(--nocturne-ink);
+  border-radius: 8px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(16px);
+}
+
+/* === 3. 博物馆黄铜与朱砂编年光轨标尺 === */
+
+.atlas-timeline {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 22px;
+  background: var(--bg-surface);
+  border-top: 1px solid var(--rule-hairline);
+  z-index: 30;
+  transition:
+    background-color var(--dur-theme) ease,
+    border-color var(--dur-theme) ease;
+}
+
+.atlas-shell[data-theme='nocturne'] .atlas-timeline {
+  background: var(--nocturne-glass-strong);
+  border-top: 1px solid var(--nocturne-border);
+  backdrop-filter: blur(18px);
+}
+
+.atlas-shell[data-theme='nocturne'] .tl-play-btn {
+  border-radius: 50%;
+  background: rgba(201, 169, 110, 0.08);
+  border: 1px solid var(--nocturne-border-strong);
+  color: #e9d4a6;
+}
+
+.atlas-shell[data-theme='nocturne'] .tl-play-btn:hover,
+.atlas-shell[data-theme='nocturne'] .tl-play-btn[aria-pressed='true'] {
+  background: var(--nocturne-crimson);
+  border-color: var(--nocturne-crimson);
+  color: #fff;
+  box-shadow: 0 0 14px var(--nocturne-crimson-glow);
+}
+
+.atlas-shell[data-theme='nocturne'] .tl-scope-btn,
+.atlas-shell[data-theme='nocturne'] .tl-scope-badge {
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--nocturne-border);
+  color: #e6d3ad;
+}
+
+.atlas-shell[data-theme='nocturne'] .tl-scope-btn:hover {
+  border-color: var(--nocturne-crimson);
+  color: #fff;
+}
+
+.tl-track-wrap {
+  position: relative;
+  flex: 1 1 auto;
+  height: 60px;
+  cursor: ew-resize;
+  user-select: none;
+  touch-action: none;
+}
+
+.tl-readout-pill {
+  position: absolute;
+  top: 2px;
+  transform: translateX(-50%);
+  padding: 1.5px 9px;
+  border-radius: 999px;
+  background: var(--accent-marx);
+  color: #fffaf0;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  pointer-events: none;
+  letter-spacing: 0.04em;
+  box-shadow: 0 2px 10px rgba(181, 43, 50, 0.35);
+}
+
+.atlas-shell[data-theme='nocturne'] .tl-readout-pill {
+  background: linear-gradient(135deg, #c73540, #9a2029);
+  border: 1px solid rgba(255, 210, 175, 0.3);
+  box-shadow: 0 0 14px rgba(212, 66, 78, 0.55);
+}
+
+.tl-rail {
+  position: absolute;
+  left: 22px;
+  right: 22px;
+  top: 26px;
+  height: 3px;
+  border-radius: 2px;
+  background: rgba(156, 125, 70, 0.26);
+  overflow: hidden;
+}
+
+.atlas-shell[data-theme='nocturne'] .tl-rail {
+  background: rgba(201, 169, 110, 0.25);
+}
+
+.tl-era-segment {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-right: 1px solid rgba(250, 247, 240, 0.45);
+}
+
+.atlas-shell[data-theme='nocturne'] .tl-era-segment {
+  border-right-color: rgba(10, 14, 22, 0.85);
+}
+
+.tl-progress {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, var(--accent-marx), #d67a54);
+}
+
+.atlas-shell[data-theme='nocturne'] .tl-progress {
+  background: linear-gradient(90deg, #b82c38, #e66155, #e7c27c);
+}
+
+.tl-playhead-jewel {
+  position: absolute;
+  top: 27.5px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #e6555e;
+  border: 2px solid #fff7eb;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  box-shadow:
+    0 0 0 3px rgba(212, 66, 78, 0.28),
+    0 0 14px rgba(212, 66, 78, 0.85);
+}
+
+.tl-tick {
+  position: absolute;
+  top: 24.5px;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+.tl-tick-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--rule-strong);
+  margin-bottom: 5px;
+}
+
+.tl-tick.is-key .tl-tick-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--brass-antique);
+}
+
+.atlas-shell[data-theme='nocturne'] .tl-tick-dot {
+  background: rgba(201, 169, 110, 0.45);
+}
+
+.atlas-shell[data-theme='nocturne'] .tl-tick.is-key .tl-tick-dot {
+  background: #e5c687;
+}
+
+.tl-tick-year {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  line-height: 1;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.tl-tick.is-key .tl-tick-year {
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.atlas-shell[data-theme='nocturne'] .tl-tick-year {
+  color: var(--nocturne-ink-muted);
+}
+
+.atlas-shell[data-theme='nocturne'] .tl-tick.is-key .tl-tick-year {
+  color: #f4ead6;
+}
+
+.tl-tick-cap {
+  margin-top: 2px;
+  font-family: var(--font-ui);
+  font-size: 9px;
+  line-height: 1;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  opacity: 0.78;
+}
+
+.atlas-shell[data-theme='nocturne'] .tl-tick-cap {
+  color: rgba(201, 169, 110, 0.72);
+}
+
+/* === 4. 大英图书馆明亮精读厅：五大思想交锋剧场重构 === */
+
+.debate-gallery-layout {
+  display: grid;
+  grid-template-columns: 288px minmax(0, 1fr);
+  height: 100%;
+  width: 100%;
+  background: var(--bg-canvas);
+  overflow: hidden;
+}
+
+.debate-rail {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #f5f0e6;
+  border-right: 1px solid var(--rule-hairline);
+  overflow-y: auto;
+}
+
+.debate-rail-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 20px 14px;
+  border-bottom: 1px solid var(--rule-hairline);
+}
+
+.debate-rail-kicker {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--ink-muted);
+}
+
+.debate-rail-item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  padding: 16px 20px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(200, 188, 166, 0.45);
+  border-left: 3.5px solid transparent;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.debate-rail-item:hover {
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.debate-rail-item.active {
+  background: var(--bg-canvas);
+  border-left-color: var(--accent-marx);
+}
+
+.debate-rail-num {
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink-muted);
+  flex-shrink: 0;
+  min-width: 24px;
+}
+
+.debate-rail-item.active .debate-rail-num {
+  color: var(--accent-marx);
+}
+
+.debate-rail-title {
+  font-family: var(--font-serif);
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  line-height: 1.35;
+}
+
+.debate-rail-sub {
+  margin-top: 3px;
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+.debate-rail-footer {
+  margin-top: auto;
+  padding: 16px 18px;
+  border-top: 1px solid var(--rule-hairline);
+  background: rgba(250, 247, 240, 0.6);
+}
+
+.debate-mode-pinned {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  z-index: 22;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(20, 18, 16, 0.08);
+  background: rgba(250, 247, 240, 0.94);
+  backdrop-filter: blur(10px);
+}
+
+.debate-stage-scroll {
+  height: 100%;
+  overflow-y: auto;
+  padding: 58px clamp(26px, 4.5vw, 64px) 72px;
+  background:
+    radial-gradient(ellipse 65% 40% at 80% 4%, rgba(201, 169, 110, 0.08), transparent 65%),
+    var(--bg-canvas);
+}
+
+.debate-stage-inner {
+  max-width: 1020px;
+  margin: 0 auto;
+}
+
+/* 不对称博物馆展览 Hero（左超大宋体标题 × 右定制铜版蚀刻画） */
+.debate-editorial-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(260px, 0.92fr);
+  gap: 28px;
+  align-items: center;
+  padding-bottom: 26px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--rule-hairline);
+}
+
+.debate-hero-title {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.2vw, 40px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--ink-primary);
+}
+
+.debate-hero-latin {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 17px;
+  color: var(--ink-secondary);
+  margin-bottom: 14px;
+}
+
+.debate-etching-frame {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.debate-etching-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  mix-blend-mode: multiply;
+  filter: contrast(1.06) brightness(1.02);
+  -webkit-mask-image: radial-gradient(ellipse 94% 92% at 50% 50%, #000 76%, transparent 100%);
+  mask-image: radial-gradient(ellipse 94% 92% at 50% 50%, #000 76%, transparent 100%);
+}
+
+/* 剧场双栏原典正反对垒卡（普鲁士蓝 vs 威尼斯朱砂红 + 超大装饰引号） */
+.confrontation-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--rule-hairline);
+  border-radius: 10px;
+  margin-bottom: 28px;
+  box-shadow: 0 6px 26px -10px rgba(20, 18, 16, 0.08);
+  overflow: hidden;
+}
+
+.confrontation-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 14px 24px;
+  background: linear-gradient(90deg, rgba(201, 169, 110, 0.14), rgba(250, 247, 240, 0.7));
+  border-bottom: 1px solid var(--rule-hairline);
+}
+
+.confrontation-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 18px;
+  padding: 20px 24px;
+}
+
+.confrontation-col {
+  position: relative;
+  padding: 18px 20px;
+  border-radius: 8px;
+}
+
+.confrontation-col.opponent {
+  border-right: none;
+  background: #f8f5ee;
+  border: 1px solid rgba(30, 58, 95, 0.16);
+}
+
+.confrontation-col.reply {
+  background: #fdf9f6;
+  border: 1.5px solid rgba(181, 43, 50, 0.38);
+  box-shadow: 0 4px 18px rgba(181, 43, 50, 0.06);
+}
+
+.confrontation-quote-glyph {
+  position: absolute;
+  top: 10px;
+  right: 16px;
+  font-family: var(--font-display);
+  font-size: 56px;
+  line-height: 1;
+  font-weight: 700;
+  opacity: 0.22;
+  pointer-events: none;
+  user-select: none;
+}
+
+.confrontation-speaker-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: none;
+  color: #fffaf0;
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.confrontation-speaker-pill:hover {
+  opacity: 0.88;
+}
+
+.confrontation-foot {
+  padding: 15px 24px 18px;
+  background: #faf6ee;
+  border-top: 1px solid var(--brass-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.synthesis-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 9px;
+  margin-right: 10px;
+  border: 1px solid var(--brass-antique);
+  border-radius: 4px;
+  background: rgba(201, 169, 110, 0.12);
+  color: #7d5c27;
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 600;
+  vertical-align: 1px;
+}
+
+/* === 5. 大英图书馆精读库（Lens 4）高洁骨白精致化 === */
+
+.compendium-layout {
+  background: var(--bg-canvas);
+}
+
+.compendium-index {
+  background: #f5f0e6;
+}
+
+.compendium-reader {
+  background:
+    radial-gradient(ellipse 60% 35% at 85% 5%, rgba(201, 169, 110, 0.08), transparent 65%),
+    var(--bg-canvas);
+}
+
+.compendium-card.active {
+  background: var(--bg-elevated);
+  box-shadow: inset 3px 0 0 var(--accent-marx);
+}
+
+.primary-quote-box {
+  border-radius: 6px;
+  background: #fbf8f1;
+  border: 1px solid rgba(156, 125, 70, 0.22);
+  border-left: 3.5px solid var(--accent-marx);
+}
+
+/* 响应式：平板与手机端交锋剧场切为顶部切换条 */
+@media (max-width: 1024px) {
+  .debate-gallery-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  .debate-rail {
+    flex-direction: row;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid var(--rule-hairline);
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+  .debate-rail-header,
+  .debate-rail-footer {
+    display: none;
+  }
+  .debate-rail-item {
+    min-width: 190px;
+    padding: 10px 14px;
+    border-bottom: none;
+    border-left: none;
+    border-bottom: 2.5px solid transparent;
+  }
+  .debate-rail-item.active {
+    border-left-color: transparent;
+    border-bottom-color: var(--accent-marx);
+  }
+  .debate-editorial-hero {
+    grid-template-columns: 1fr;
+  }
+  .confrontation-columns {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .tl-tick-cap {
+    display: none;
+  }
+}
+
+/* === 6. 45° 论战谱系海报 · 极简无框微胶囊与明/暗纸面 === */
+
+.poster-stage {
+  background: var(--bg-canvas);
+  transition: background-color 280ms ease;
+}
+
+.poster-stage.poster-dark {
+  background: #0b0e14;
+}
+
+.poster-left-rail {
+  position: absolute;
+  top: 18px;
+  left: 16px;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.poster-circle-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 253, 248, 0.92);
+  border: 1px solid rgba(156, 125, 70, 0.28);
+  color: var(--ink-primary);
+  box-shadow: 0 3px 12px rgba(20, 18, 16, 0.08);
+  backdrop-filter: blur(8px);
+  cursor: pointer;
+  transition:
+    transform 150ms ease,
+    border-color 150ms ease,
+    background-color 150ms ease;
+}
+
+.poster-circle-btn:hover {
+  transform: scale(1.06);
+  border-color: var(--accent-marx);
+  color: var(--accent-marx);
+}
+
+.poster-stage.poster-dark .poster-circle-btn {
+  background: rgba(18, 24, 36, 0.88);
+  border-color: rgba(201, 169, 110, 0.32);
+  color: #f3ede2;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+}
+
+.poster-stage.poster-dark .poster-circle-btn:hover {
+  border-color: var(--brass-gold);
+  color: #fff;
+}
+
+.poster-stage.poster-dark .debate-mode-pinned {
+  background: rgba(18, 24, 36, 0.9);
+  border-color: rgba(201, 169, 110, 0.35);
+}
+
+.poster-stage.poster-dark .debate-mode-pinned .debate-mode-btn {
+  color: #b7c0cf;
+}
+
+.poster-stage.poster-dark .debate-mode-pinned .debate-mode-btn.active {
+  background: #c42f3b;
+  color: #fffaf0;
+}
+
+.poster-bottom-legend {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  z-index: 18;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  max-width: 440px;
+  pointer-events: none;
+}
+
+.poster-focus-row,
+.poster-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  pointer-events: auto;
+}
+
+.poster-micro-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3.5px 10px;
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.9);
+  border: 1px solid rgba(156, 125, 70, 0.25);
+  color: var(--ink-secondary);
+  font-family: var(--font-ui);
+  font-size: 11px;
+  box-shadow: 0 2px 8px rgba(20, 18, 16, 0.05);
+  backdrop-filter: blur(8px);
+  cursor: pointer;
+  transition: all 140ms ease;
+}
+
+.poster-micro-pill:hover {
+  border-color: var(--accent-marx);
+  color: var(--ink-primary);
+}
+
+.poster-micro-pill.active {
+  background: var(--ink-primary);
+  border-color: var(--ink-primary);
+  color: #faf7f0;
+  font-weight: 500;
+}
+
+.poster-micro-pill.poster-arc-pill:not(.active) {
+  opacity: 0.45;
+}
+
+.poster-micro-pill.poster-arc-pill.active {
+  background: rgba(255, 253, 248, 0.96);
+  border-color: rgba(156, 125, 70, 0.48);
+  color: var(--ink-primary);
+}
+
+.poster-micro-pill.poster-clear-pill {
+  background: #fff5f5;
+  border-color: rgba(181, 43, 50, 0.45);
+  color: var(--accent-marx);
+  font-weight: 600;
+}
+
+.poster-micro-pill.poster-dossier-pill {
+  background: var(--accent-marx);
+  border-color: var(--accent-marx);
+  color: #fffaf0;
+  font-weight: 500;
+}
+
+.poster-stage.poster-dark .poster-micro-pill {
+  background: rgba(18, 24, 36, 0.86);
+  border-color: rgba(201, 169, 110, 0.28);
+  color: #c8d0dc;
+}
+
+.poster-stage.poster-dark .poster-micro-pill.active {
+  background: #e5c687;
+  border-color: #e5c687;
+  color: #10141c;
+}
+
+.poster-stage.poster-dark .poster-micro-pill.poster-arc-pill.active {
+  background: rgba(24, 32, 48, 0.94);
+  border-color: rgba(201, 169, 110, 0.55);
+  color: #f5efe3;
+}
+
+.poster-stage.poster-dark .poster-micro-pill.poster-clear-pill {
+  background: rgba(196, 47, 59, 0.22);
+  border-color: rgba(240, 90, 101, 0.55);
+  color: #ff9ea5;
+}
+
+.poster-colophon {
+  margin-top: 2px;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-family: var(--font-serif);
+  font-size: 11.5px;
+  color: var(--ink-muted);
+  text-shadow: 0 1px 4px rgba(250, 247, 240, 0.9);
+}
+
+.poster-colophon strong {
+  font-family: var(--font-display);
+  font-size: 13px;
+  color: var(--ink-primary);
+  letter-spacing: 0.04em;
+}
+
+.poster-stage.poster-dark .poster-colophon {
+  color: #8f99a8;
+  text-shadow: 0 1px 4px rgba(11, 14, 20, 0.9);
+}
+
+.poster-stage.poster-dark .poster-colophon strong {
+  color: #f3ede2;
+}
+
+@media (max-width: 768px) {
+  .poster-bottom-legend {
+    display: none;
+  }
+}

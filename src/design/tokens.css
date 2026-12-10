@@ -1,0 +1,97 @@
+/* Marx Atlas v3.5 · Museum Curatorial Dual-Mode Design Tokens
+ * 视觉定调：双调博物馆光影动线（Nocturne Brass Observatory × Prussian Deep-Sea Cartography × British Library Editorial Folio）
+ * - 暗展厅（思想星图 / 西欧流亡图 / 45° 海报）：黑曜石深空 #0B0E14 × 古铜金 #C9A96E × 威尼斯朱砂 #D13D4B
+ * - 明书房（五大交锋剧场 / 典籍精读 / 全幅精读 / 档案抽屉）：高洁骨白 #FAF7F0 × 碳黑墨 #141210 × 普鲁士蓝 #1E3A5F × 朱砂红 #B52B32
+ */
+
+:root {
+  /* === 明调大英图书馆精读厅色板（WCAG AAA） === */
+  --bg-canvas: #faf7f0;
+  --bg-surface: #fdfbf7;
+  --bg-elevated: #ffffff;
+  --bg-quote: #f7f2e7;
+  --bg-chrome: #f1ece0;
+  --bg-subtle: #e7dfd0;
+  --bg-hover: rgba(181, 43, 50, 0.06);
+  --bg-active: rgba(181, 43, 50, 0.11);
+  --bg-plum-tint: rgba(30, 58, 95, 0.07);
+
+  /* === 明调墨色层级 === */
+  --ink-primary: #141210;
+  --ink-secondary: #4e4943;
+  --ink-muted: #766f65;
+  --ink-inverse: #faf7f0;
+
+  /* === 装帧金线、栏线与层叠阴影 === */
+  --brass-gold: #c9a96e;
+  --brass-antique: #9c7d46;
+  --brass-hairline: rgba(156, 125, 70, 0.28);
+  --rule-hairline: #e4dccb;
+  --rule-strong: #c8bca6;
+  --shadow-paper: 0 2px 10px rgba(20, 18, 16, 0.05), 0 14px 36px -10px rgba(20, 18, 16, 0.11);
+  --shadow-drawer: -12px 0 42px rgba(8, 11, 18, 0.28);
+  --shadow-modal: 0 28px 72px rgba(8, 11, 18, 0.42);
+
+  /* === 暗展厅（深夜天象仪 & 普鲁士深海流亡图）色板 === */
+  --nocturne-bg: #0a0e16;
+  --nocturne-radial: #151d2b;
+  --nocturne-glass: rgba(13, 18, 28, 0.84);
+  --nocturne-glass-strong: rgba(10, 14, 22, 0.92);
+  --nocturne-card: rgba(20, 27, 40, 0.78);
+  --nocturne-card-hover: rgba(27, 36, 52, 0.92);
+  --nocturne-border: rgba(201, 169, 110, 0.24);
+  --nocturne-border-strong: rgba(201, 169, 110, 0.46);
+  --nocturne-ink: #f3ede2;
+  --nocturne-ink-soft: #c7bfb0;
+  --nocturne-ink-muted: #8f99a8;
+  --nocturne-crimson: #d4424e;
+  --nocturne-crimson-glow: rgba(212, 66, 78, 0.48);
+
+  /* === 19 世纪普鲁士海洋测绘色板 === */
+  --sea-deep: #132232;
+  --sea-mid: #1a2e43;
+  --sea-shallow: #223b54;
+  --land-ivory: #efe7d5;
+  --land-prussia: #eae0ca;
+  --land-france: #f4eee0;
+  --land-uk: #e7decb;
+  --land-stroke: #7a6952;
+
+  /* === 品牌与七类实体馆藏墨色 === */
+  --accent-marx: #b52b32;
+  --accent-marx-dark: #8c1e24;
+  --entity-person: #1e3a5f;
+  --entity-work: #254e70;
+  --entity-letter: #8c522d;
+  --entity-event: #c2572b;
+  --entity-concept: #2e6349;
+  --entity-place: #8e7045;
+  --entity-claim: #563985;
+
+  /* === 思想关系语义色 === */
+  --rel-agree: #46764c;
+  --rel-disagree: #b52b32;
+  --rel-influence: #64459c;
+  --rel-extends: #827664;
+
+  /* === 博物馆展示衬线 × 宋体字体栈（严禁 Inter / Roboto / Arial / Space Grotesk） === */
+  --font-display:
+    'Cormorant Garamond', 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', Georgia, serif;
+  --font-serif:
+    'Source Serif 4', 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  --font-ui: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+
+  /* === 动效节奏 === */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 170ms;
+  --dur-mid: 280ms;
+  --dur-theme: 360ms;
+  --dur-drawer-in: 300ms;
+  --dur-drawer-out: 180ms;
+
+  /* === 布局尺寸 === */
+  --masthead-h: 62px;
+  --timeline-h: 72px;
+  --drawer-w: 448px;
+}
